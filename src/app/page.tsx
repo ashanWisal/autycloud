@@ -152,15 +152,14 @@ const Home = async () => {
           />{" "}
           <Advantages
             advantagesExplaination="APIs enable your products or services to interact with other products or services, leading to significant time and cost savings. By making your APIs accessible to partners or the public, you can achieve several benefits:
-        Generate new revenue streams or enhance existing ones.
-        Extend the reach of your brand.
-        Foster innovation and efficiency by collaborating with a global network.
-        If you require integration of your website with other systems, don't hesitate to reach out to us!
         "
             advantagesTitle=" API integration"
             advantagesImage={Dashboard}
             className="flex-row-reverse"
-
+            additional1="Generate new revenue streams or enhance existing ones."
+            additional2=" Extend the reach of your brand."
+            additional3=" Foster innovation and efficiency by collaborating with a global network."
+            advantagesPara="If you require integration of your website with other systems, don't hesitate to reach out to us!"
             // advantagesTag="Team Work"
           />
           <Advantages

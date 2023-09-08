@@ -25,7 +25,7 @@ const Faq = () => {
             <Accordion defaultActiveKey="0" flush className="space-y-3">
               <Accordion.Item className="border-0" eventKey="0">
                 <Accordion.Header className="border-1 faq-accordion-header border-gray-300 rounded-xl text-black font-semibold">
-                  Which operating systems does your software support?
+                  Which operating systems does dummy Text software support?
                 </Accordion.Header>
                 <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed

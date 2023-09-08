@@ -1,6 +1,6 @@
 'use client'
 import React, { useState } from "react";
-import Logo from "../../../app/public/home-images/autoupscale (2).png";
+import Logo from "../../../public/home-images/autoupscale-logo.png";
 import Link from "next/link";
 import Image from "next/image";
 import Button from "../button";

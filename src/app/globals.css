@@ -3,9 +3,7 @@
 @tailwind utilities;
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap");
 
-.pricing-plan-wrap:nth-child(2)::after {
-  content: "";
-}
+
 
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));

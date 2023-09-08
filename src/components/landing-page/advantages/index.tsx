@@ -34,7 +34,7 @@ const Advantages = (props: AdvantagesProps) => {
                         <div className='w-1/2 flex items-center text-sm font-semibold text-gray-700 '> <Check className='text-blue-500 text-3xl inline-block' />Embedded analytics</div>
                     </div>
                 </div>
-                <div className='lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3'>
+                <div className='lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3 m-0'>
                    {props?.advantagesImage && 
                     <Image className='w-100' src={props?.advantagesImage}  alt='' />
                    }

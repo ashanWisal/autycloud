@@ -4,7 +4,7 @@ import Dashboard from "../public/home-images/dashboard.png";
 import IntregationImage from "../public/home-images/image(4).png";
 import Dashboard2 from "../public/home-images/dashboard-2.png";
 import Button from "@/components/landing-page/button";
-import Vos from "../public/home-images/vos.png";
+import Vos from "@/public/home-images/vos.png";
 import Reporting from "../public/home-images/reporting.png";
 import Task from "../public/home-images/task.png";
 import FeatureIcon from "../public/home-images/feature-icon-1.png";
@@ -33,7 +33,7 @@ async function getData() {
 }
 const Home = async () => {
   const paymentData = await getData();
-  const payment = paymentData?.data
+  const payment = paymentData?.data;
   return (
     <>
       <div className="au-base bg-white text-black">
@@ -46,11 +46,11 @@ const Home = async () => {
             </div>
             <div className="max-w-[700px] m-auto mt-4 text-white">
               <h1 className="font-bold text-5xl  text-white">
-                CRM system for car rental business
+                CRM System For Rental Business
               </h1>
               <div className="text-sm text-white mt-2 lg:mx-0 mx-3">
-                Increase efficiency and improve your customer experience with HQ
-                Rental Software.
+                Enhance your customer experience and boost operational
+                efficiency with Auto UpScale
               </div>
               <div className="my-3">
                 <Button buttonTitle="Get Started" buttonRoute={"/"} />
@@ -112,31 +112,65 @@ const Home = async () => {
               Advantages
             </div>
             <div className="mt-2 text-4xl font-bold text-black">
-              <span>Auto UpScale Advantages</span>
+              <span>Why AutoUpScale?</span>
             </div>
             <div className="text-gray-400 mt-2">
               Enhance productivity with seamless integrations
             </div>
           </div>
           <Advantages
-            advantagesExplaination=" Our car rental software allows you to fully control the entire process, monitor the loading of each car and provide the best service for your clients. With RentSyst, you can manage reservations for any vehicle directly from your smartphone. If you are not sure if this car rental system is right for you, please try the demo version."
-            advantagesTitle=" Car Rental Software"
+            advantagesTitle="You are in a control "
+            advantagesExplaination=" It encompasses past, current, and future reservations, making the process of adding a reservation, generating a quote, or indicating car unavailability incredibly convenient with just a simple click."
             advantagesImage={Dashboard}
-            advantagesTag="Latest Tech"
           />
-
           <Advantages
             className="flex-row-reverse"
-            advantagesExplaination=" Cloud-based car rental management software unlocks new opportunities for your company. With it, you can control your car rental business, plan work, streamline routine operations and receive detailed reports. Install the CRM system and get all the functionality in one place for vehicle rental management. Managing your reservations has never been easier."
+            advantagesTitle="Enhanced statistics"
+            advantagesExplaination=" Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process."
             advantagesImage={Dashboard2}
-            advantagesTag="Team Work"
+            // advantagesTag="Team Work"
           />
-
           <Advantages
-            advantagesExplaination="We listen to your wishes and are constantly improving our cloud solution for auto business. To date, RentSyst contains all the necessary functionality, so that you can successfully manage car sharing, private car fleet, car rental and taxi fleet."
-            advantagesTitle=" Auto Business Software"
+            advantagesExplaination="Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more."
+            advantagesTitle=" Seamless rate management"
             advantagesImage={Dashboard}
-            advantagesTag="Team Work"
+            // advantagesTag="Team Work"
+          />
+          <Advantages
+            advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
+            advantagesTitle=" Streamlined fine management"
+            advantagesImage={Dashboard}
+            className="flex-row-reverse"
+
+            // advantagesTag="Team Work"
+          />{" "}
+          <Advantages
+            advantagesExplaination="With the ability to appoint multiple managers, you can oversee their responsibilities and make necessary decisions conveniently, even while relaxing on your couch, ensuring efficient management without the need for physical presence"
+            advantagesTitle="Grow your team"
+            advantagesImage={Dashboard}
+            // advantagesTag="Team Work"
+          />{" "}
+          <Advantages
+            advantagesExplaination="APIs enable your products or services to interact with other products or services, leading to significant time and cost savings. By making your APIs accessible to partners or the public, you can achieve several benefits:
+        Generate new revenue streams or enhance existing ones.
+        Extend the reach of your brand.
+        Foster innovation and efficiency by collaborating with a global network.
+        If you require integration of your website with other systems, don't hesitate to reach out to us!
+        "
+            advantagesTitle=" API integration"
+            advantagesImage={Dashboard}
+            className="flex-row-reverse"
+
+            // advantagesTag="Team Work"
+          />
+          <Advantages
+            advantagesExplaination="Easily handle vehicle check-ups, repairs, and maintenance to reduce downtime and make customers happier. Keep your rental fleet in great shape and enhance your business's dependability.
+        "
+            advantagesTitle=" 
+          Maintenance order
+          "
+            advantagesImage={Dashboard}
+            // advantagesTag="Team Work"
           />
         </div>
         <div className="text-center pt-28 lg:mx-0 mx-8">

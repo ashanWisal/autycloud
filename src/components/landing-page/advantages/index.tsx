@@ -14,9 +14,9 @@ const Advantages = (props: AdvantagesProps) => {
     return (
         <>
             <div className={`lg:flex  mt-5 lg:space-x-3 md:space-x-3  space-y-5 md:flex ${props?.className}`}>
-                <div className='lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3' >
+                <div className='lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 ' >
                     <div className=' bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold '>{props?.advantagesTag}</div>
-                    <div className="mt-2 text-4xl font-bold text-black">
+                    <div className="mt-2  lg:text-4xl text-3xl font-bold text-black">
                         {props?.advantagesTitle}
                     </div>
                     <div className='text-gray-400 mt-3'>
@@ -34,7 +34,7 @@ const Advantages = (props: AdvantagesProps) => {
                         <div className='w-1/2 flex items-center text-sm font-semibold text-gray-700 '> <Check className='text-blue-500 text-3xl inline-block' />Embedded analytics</div>
                     </div>
                 </div>
-                <div className='lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3 m-0'>
+                <div className='lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0'>
                    {props?.advantagesImage && 
                     <Image className='w-100' src={props?.advantagesImage}  alt='' />
                    }

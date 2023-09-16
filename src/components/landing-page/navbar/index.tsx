@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import React, { useState } from "react";
 import Logo from "../../../public/home-images/autoupscale-logo.png";
 import Link from "next/link";
@@ -10,9 +10,9 @@ const Navbar = () => {
   const [mobileShow, setMobileShow] = useState<Boolean>(false);
   return (
     <>
-      <nav className=" px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ">
+      <nav className="res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ">
         <div>
-          <Image src={Logo} width={200} alt="" />
+          <Image className="res-width" src={Logo} width={200} alt="" />
         </div>
         <div className="menu">
           <ul className="flex space-x-8 text-white text-sm justify-center items-center">
@@ -23,7 +23,13 @@ const Navbar = () => {
               <Link href={"/"}>Roadmap</Link>
             </li>
             <li>
-              <Link href={"/"}>ChangeLog</Link>
+              <Link href={"/"}>Pricing</Link>
+            </li>
+            <li>
+              <Link href={"/"}>Privacy Policy</Link>
+            </li>
+            <li>
+              <Link href={"/"}>Service Policy</Link>
             </li>
             <li>
               <Link href={"/"}>Blog</Link>
@@ -31,7 +37,19 @@ const Navbar = () => {
             <li>
               <Link href={"/"}>Contact</Link>
             </li>
-            <Button buttonTitle="Demo Version" buttonRoute={"/"} />
+            {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
+         <div className="flex space-x-3">
+         <Button
+                  buttonTitle="Login"
+                  className="text-white"
+                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/login"}
+                />
+                   <Button
+                  buttonTitle="Sign up"
+                  className="text-white"
+                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/signup"}
+                />
+         </div>
           </ul>
         </div>
       </nav>
@@ -59,7 +77,10 @@ const Navbar = () => {
           </div>
         </div>
         {!!Boolean(mobileShow) && (
-          <div className=" text-center w-full left-0 " style={{transitionDuration:".5s"}}>
+          <div
+            className=" text-center w-full left-0 "
+            style={{ transitionDuration: ".5s" }}
+          >
             <div className="menu bg-white text-black">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
                 <li className="">
@@ -68,8 +89,14 @@ const Navbar = () => {
                 <li className="">
                   <Link href={"/"}>Roadmap</Link>
                 </li>
-                <li className="">
-                  <Link href={"/"}>ChangeLog</Link>
+                <li>
+                  <Link href={"/"}>Pricing</Link>
+                </li>
+                <li>
+                  <Link href={"/"}>Privacy Policy</Link>
+                </li>
+                <li>
+                  <Link href={"/"}>Service Policy</Link>
                 </li>
                 <li className="">
                   <Link href={"/"}>Blog</Link>
@@ -77,7 +104,16 @@ const Navbar = () => {
                 <li className="">
                   <Link href={"/"}>Contact</Link>
                 </li>
-                <Button buttonTitle="Demo Version" className="text-white" buttonRoute={"/"} />
+                <Button
+                  buttonTitle="Login"
+                  className="text-white"
+                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/login"}
+                />
+                   <Button
+                  buttonTitle="Sign up"
+                  className="text-white"
+                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/signup"}
+                />
               </ul>
             </div>
           </div>

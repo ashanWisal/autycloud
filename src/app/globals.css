@@ -57,3 +57,14 @@ a{
 color: inherit !important;
 
 }
+
+  @media only screen and (min-width: 1024px) and (max-width: 1274px)  {
+.res-pad{
+padding-left: 10px !important;
+padding-right: 10px !important;
+}
+.res-width{
+  width: 132px !important;
+}
+  
+}

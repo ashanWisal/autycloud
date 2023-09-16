@@ -227,7 +227,7 @@ const Home = async () => {
         </div>
         <PaymentSubscription payment={payment} />
 
-        <div className="lg:mx-28 mx-8 pt-28">
+        {/* <div className="lg:mx-28 mx-8 pt-28">
           <div className="lg:flex grid justify-between items-end lg:space-y-0 space-y-7">
             <div className="text-left ">
               <div className="mt-2 text-4xl font-bold text-black">
@@ -262,7 +262,7 @@ const Home = async () => {
               blogDate="Jul 3, 2023"
             />
           </div>
-        </div>
+        </div> */}
 
         <Faq />
         <div className="lg:mx-28 pt-28 mx-8">

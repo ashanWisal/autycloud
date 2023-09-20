@@ -21,7 +21,7 @@ const Advantages = (props: AdvantagesProps) => {
         className={`lg:flex  mt-5 lg:space-x-3 md:space-x-3  space-y-5 md:flex ${props?.className}`}
       >
         <div className="lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 ">
-          <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold ">
+          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold ">
             {props?.advantagesTag}
           </div>
           <div className="mt-2  lg:text-4xl text-3xl font-bold text-black">

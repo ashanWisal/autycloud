@@ -15,6 +15,9 @@ const config: Config = {
       },
     },
   },
+  custom: {
+    'color': '#5236FF',
+  },
   plugins: [],
 }
 export default config

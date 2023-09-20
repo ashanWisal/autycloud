@@ -1,62 +1,116 @@
-import React, { useState } from "react";
+"use client";
+import React, { useEffect, useState } from "react";
 import { Check } from "react-bootstrap-icons";
 import { PlanEntity } from "../../../../models/plans/plans.entity";
-  export interface PaymentSubscriptionProps {
-    payment?: PlanEntity[];
-  }
-const PaymentSubscription = (props : PaymentSubscriptionProps) => {
+import Link from "next/link";
+import axios from "axios";
+
+const PaymentSubscription = () => {
+  const [payment, setPayment] = useState<PlanEntity[]>([]);
+  const [showPalns, setShowPalns] = useState<Boolean>(true);
+  useEffect(() => {
+    const getPayments = async () => {
+      const paymentData = await axios.get(
+        `${process.env.BACKEND_BASE_URL}/api/plans`
+      );
+      setPayment(paymentData?.data?.data);
+    };
+    getPayments();
+  }, []);
+
   return (
-    <div className="lg:mx-28 mx-8 pt-28">
-      <div className="text-left lg:w-1/2 w-full space-y-6 mr-5">
-        <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold">
-          {" "}
-          Pricing
-        </div>
+    <div className="pt-28">
+      <div className="text-center w-full space-y-6 mr-5">
         <div className="mt-2 text-4xl font-bold text-black">
-          <span>Find the Right Plan for You</span>
+          Chose Your Plan
         </div>
-        <div className="text-gray-400 my-4">
-          Simple Pricing for Your Convenience
+        <div className="text-gray-400 my-4 text-[15px] font-[400]">
+          If you need more info about our pricing, please check{" "}
+          <span className="text-blue-500">Pricing Guidelines.</span>
         </div>
       </div>
-
-      <div className="lg:flex   grid   responsive-payment-card lg:border-[1px] xl:border-[1px] 2xl:[border-1px] border-gray-300 rounded-lg lg:space-y-0 space-y-3 ">
-        {props?.payment?.map((p , index) => {
+      <div className="w-full text-center my-5">
+        <div className="inline-block border-1 border-gray-100 rounded-md px-2 py-2">
+          <div className="flex space-x-2 ">
+            <button
+              onClick={() => {
+                setShowPalns(true);
+              }}
+              className={`px-4  rounded-md text-gray-600 text-[15px] py-2 ${
+                showPalns && "bg-[#dbdfe9]"
+              }`}
+            >
+              Monthly
+            </button>
+            <button
+              onClick={() => {
+                setShowPalns(false);
+              }}
+              className={`px-4  rounded-md text-gray-600 text-[15px] py-2 ${
+                !showPalns && "bg-[#dbdfe9]"
+              }`}
+            >
+              Yearly
+            </button>
+          </div>
+        </div>
+      </div>
+      <div className="row g-10">
+        {payment?.map((p, index) => {
           return (
-            <div key={index} className="lg:w-1/4 lg:border-[0px]  md:m-auto sm:m-auto xs:m-auto  md:border-[1px] sm:border-[1px] xs:border-[1px]  rounded-lg  lg:rounded-none border-gray-300 md:w-1/2 w-full hover:shadow-lg payment-card">
-              <div className="">
-                <div className="lg:border-r  border-gray-300 p-1 payment-section">
-                  <div className="px-4 space-y-2">
-                    <div className="sub_heading text-black mt-2 font-semibold text-lg">
-                      {p?.plan_name}
+            <>
+              <div className="col-xl-3 " key={index}>
+                <div className="d-flex h-100 align-items-center">
+                  <div className="w-100 d-flex flex-column flex-center rounded-3 bg-light bg-opacity-75 pt-16 pb-16 px-10">
+                    <div className="mb-7 text-center">
+                      <h1 className="text-dark mb-3 fw-bolder text-[23px]">
+                        {p?.plan_name}
+                      </h1>
+
+                      <div className="text-gray-400 text-sm mb-3">
+                        {p?.sub_line}
+                      </div>
+
+                      <div>
+                        <span className="text-sm mx-1 text-[#3e97ff]">£</span>
+                        <span className="text-4xl text-[#3e97ff] font-bold">
+                          {p?.price
+                            ? showPalns
+                              ? p?.price
+                              : p?.price * 12
+                            : "0"}
+                        </span>
+                        <span className="text-sm mx-2 text-gray-400">{!showPalns ? '/Year' : '/Mon'}</span>
+                      </div>
                     </div>
-                    <div className="flex">
-                      <div className="font-extrabold text-3xl">£{p?.price}</div>
-                      <div className="my-auto text-gray-400">/monthly</div>
-                    </div>
-                    <div className="text-gray-400 ">{p?.sub_line}</div>
-                    <div className="box">
-                      {p?.features?.map((f , index) => {
+
+                    <div className="w-100 mb-10">
+                      {p?.features?.map((f, index) => {
                         return (
-                          <div
-                            key={index}
-                            className="text-gray-700 border-b border-gray-300 py-1 payment-features flex"
-                          >
-                            <Check className="text-blue-500 text-3xl inline-block" />{" "}
-                            <div className="inline-block font-semibold">{f}</div>
-                          </div>
+                          <>
+                            <div
+                              className="d-flex align-items-center justify-between mb-3"
+                              key={index}
+                            >
+                              <span className="text-gray-800 text-[14px]">
+                                {f}
+                              </span>
+                              <span className="bg-[#9ddbba] rounded-full">
+                                <Check className="text-green-600" />
+                              </span>
+                            </div>
+                          </>
                         );
                       })}
                     </div>
-                    <div className="my-3">
-                      <button className="w-100 text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
-                        Get Started
-                      </button>
-                    </div>
+
+                    <button className="m-auto px-3 py-2 rounded-lg text-sm inline-block text-white bg-[#3e97ff]">
+                      <Link href={"/"}>Select</Link>
+                    </button>
                   </div>
                 </div>
               </div>
-            </div>
+            </>
           );
         })}
       </div>

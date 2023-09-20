@@ -24,22 +24,14 @@ import FreeTrials from "@/components/landing-page/free-trials";
 import Footer from "@/components/landing-page/footer";
 import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
-async function getData() {
-  const res = await fetch(`${process.env.BACKEND_BASE_URL}/api/plans`);
-  if (!res.ok) {
-    throw new Error("Failed to fetch data");
-  }
-  return res.json();
-}
+
 const Home = async () => {
-  const paymentData = await getData();
-  const payment = paymentData?.data;
+
   return (
     <>
-      <div className="au-base bg-white text-black">
+      <div className=" au-base bg-white text-black">
         <div className="bg-[#5236FF] pb-72  relative">
           <Navbar />
-
           <div className="py-5  text-center">
             <div className="bg-white text-[#5236FF] inline-block text-xs px-2 py-[2px] rounded-xl font-semibold">
               CRM Systen
@@ -63,15 +55,17 @@ const Home = async () => {
             </div>
           </div>
         </div>
-        <div className="lg:pt-48 md:pt-48 pt-32 lg:mx-28 mx-8">
+
+          <div className="max-w-[1200px] mx-auto">
+          <div className="lg:pt-48 md:pt-48 pt-32  ">
           <div className="text-center pb-5">
             <div>
-              <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold">
+              <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
                 Features
               </div>
               <div className="mt-2 text-4xl font-bold text-black">
                 <span>Explore our</span>{" "}
-                <span className="text-[#5236ff]"> Amazing</span>{" "}
+                <span className="text-[#5236FF]"> Amazing</span>{" "}
                 <span>features</span>
               </div>
               <div className="text-gray-400 mt-2">
@@ -80,7 +74,7 @@ const Home = async () => {
                 simplify your life
               </div>
             </div>
-            <div className="mt-5 lg:flex  grid md:grid-cols-2  space-x-3mx-8 md:text-center lg:space-y-0 ">
+            <div className="mt-5 lg:flex items-start  grid md:grid-cols-2  space-x-3  md:text-center lg:space-y-0 ">
               <FeatureBox
                 featureBoxTitle="Cloud CRM System"
                 featureBoxIcon={FeatureIcon}
@@ -90,7 +84,7 @@ const Home = async () => {
               <FeatureBox
                 featureBoxIcon={Vos}
                 featureBoxTitle="VOS System"
-                fetureBoxExplaination="Full vehicle control with Telematics"
+                fetureBoxExplaination="Complete Fleet Control with Advanced Telematics System"
               />
               <FeatureBox
                 featureBoxIcon={Task}
@@ -106,9 +100,9 @@ const Home = async () => {
           </div>
         </div>
 
-        <div className="lg:mx-28 mx-8">
+        <div className="">
           <div className="text-center pt-5 ">
-            <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold">
+            <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
               Advantages
             </div>
             <div className="mt-2 text-4xl font-bold text-black">
@@ -172,8 +166,8 @@ const Home = async () => {
             // advantagesTag="Team Work"
           />
         </div>
-        <div className="text-center pt-28 lg:mx-0 mx-8">
-          <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-bold">
+        <div className="text-center pt-28 lg:mx-0 ">
+          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-bold">
             INTEGRATIONS
           </div>
           <div className="mt-2 lg:text-4xl text-2xl font-bold text-black">
@@ -189,9 +183,9 @@ const Home = async () => {
           </button>
         </div>
 
-        <div className="lg:mx-28 mx-8">
+        <div className=" ">
           <div className="text-center pt-28">
-            <div className=" bg-[#ebecff] text-[#5236ff] inline-block text-sx rounded-xl px-3 font-semibold">
+            <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
               TESTIMONIALS
             </div>
             <div className="mt-2 text-4xl font-bold text-black">
@@ -225,49 +219,12 @@ const Home = async () => {
             />
           </div>
         </div>
-        <PaymentSubscription payment={payment} />
-
-        {/* <div className="lg:mx-28 mx-8 pt-28">
-          <div className="lg:flex grid justify-between items-end lg:space-y-0 space-y-7">
-            <div className="text-left ">
-              <div className="mt-2 text-4xl font-bold text-black">
-                <span>News from our team</span>
-              </div>
-              <div className="text-gray-400 mt-2">
-                We are currently working on the features below.
-              </div>
-            </div>
-            <div>
-              <button className="text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
-                Check Our Blog
-                <TbMathGreater className="inline-block text-xs mx-3 text-gray-600 mb-1" />
-              </button>
-            </div>
-          </div>
-
-          <div className=" lg:flex grid grid-cols-1 lg:space-x-6 space-y-6 lg:space-y-0 mt-5">
-            <Blog
-              blogImage={BlogImageOne}
-              blogTitle="Enhanging Your Audio Experience "
-              blogDate="Jul 7, 2023"
-            />
-            <Blog
-              blogImage={BlogImageTwo}
-              blogTitle="Amplify Your Podcast with Saturation: Streamline & Enhance "
-              blogDate="Jul 3, 2023"
-            />
-            <Blog
-              blogImage={BlogImageThree}
-              blogTitle="A Beginner's Guide to Starting Your Own Podcast"
-              blogDate="Jul 3, 2023"
-            />
-          </div>
-        </div> */}
-
+        <PaymentSubscription />
         <Faq />
-        <div className="lg:mx-28 pt-28 mx-8">
+        <div className=" pt-28 ">
           <FreeTrials />
         </div>
+          </div>
         <Footer />
       </div>
     </>

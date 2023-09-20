@@ -16,9 +16,7 @@ const Faq = () => {
               We have compiled common questions to provide you with more
               information and enhance your overall experience.
             </div>
-            <div className="text-white">
-              <Button buttonTitle="Ask Something Else" />
-            </div>
+           
           </div>
 
           <div className=" faq-section lg:w-1/2 w-full">

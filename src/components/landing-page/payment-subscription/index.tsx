@@ -72,8 +72,8 @@ const PaymentSubscription = () => {
                       </div>
 
                       <div>
-                        <span className="text-sm mx-1 text-[#3e97ff]">£</span>
-                        <span className="text-4xl text-[#3e97ff] font-bold">
+                        <span className="text-sm mx-1 text-[#5236ff]">£</span>
+                        <span className="text-4xl text-[#5236ff] font-bold">
                           {p?.price
                             ? showPalns
                               ? p?.price
@@ -104,7 +104,7 @@ const PaymentSubscription = () => {
                       })}
                     </div>
 
-                    <button className="m-auto px-3 py-2 rounded-lg text-sm inline-block text-white bg-[#3e97ff]">
+                    <button className="m-auto px-3 py-2 rounded-lg text-sm inline-block text-white bg-[#5236ff]">
                       <Link href={"/"}>Select</Link>
                     </button>
                   </div>

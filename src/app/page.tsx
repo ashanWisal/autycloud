@@ -26,16 +26,13 @@ import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
 
 const Home = async () => {
-
   return (
     <>
       <div className=" au-base bg-white text-black">
         <div className="bg-[#5236FF] pb-72  relative">
           <Navbar />
           <div className="py-5  text-center">
-            <div className="bg-white text-[#5236FF] inline-block text-xs px-2 py-[2px] rounded-xl font-semibold">
-              CRM Systen
-            </div>
+          
             <div className="max-w-[700px] m-auto mt-4 text-white">
               <h1 className="font-bold text-5xl  text-white">
                 CRM System For Rental Business
@@ -56,175 +53,227 @@ const Home = async () => {
           </div>
         </div>
 
-          <div className="max-w-[1200px] mx-auto">
+        <div className="max-w-[1200px] mx-auto">
           <div className="lg:pt-48 md:pt-48 pt-32  ">
-          <div className="text-center pb-5">
-            <div>
-              <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
-                Features
+            <div className="text-center pb-5">
+              <div>
+                <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
+                  Features
+                </div>
+                <div className="mt-2 text-4xl font-bold text-black">
+                  <span>Explore our</span>{" "}
+                  <span className="text-[#5236FF]"> Amazing</span>{" "}
+                  <span>features</span>
+                </div>
+                <div className="text-gray-400 mt-2">
+                  Discover a world of incredible possibilities with our
+                  extraordinary features, designed to enhance your experience
+                  and simplify your life
+                </div>
               </div>
-              <div className="mt-2 text-4xl font-bold text-black">
-                <span>Explore our</span>{" "}
-                <span className="text-[#5236FF]"> Amazing</span>{" "}
-                <span>features</span>
-              </div>
-              <div className="text-gray-400 mt-2">
-                Discover a world of incredible possibilities with our
-                extraordinary features, designed to enhance your experience and
-                simplify your life
-              </div>
-            </div>
-            <div className="mt-5 lg:flex items-start  grid md:grid-cols-2  space-x-3  md:text-center lg:space-y-0 ">
-              <FeatureBox
-                featureBoxTitle="Cloud CRM System"
-                featureBoxIcon={FeatureIcon}
-                fetureBoxExplaination="Cloud CRM system for all types of car rental business"
-              />
+              <div className="mt-5 lg:flex items-start  grid md:grid-cols-2  space-x-3  md:text-center lg:space-y-0 ">
+                <FeatureBox
+                  featureBoxTitle="Cloud CRM System"
+                  featureBoxIcon={FeatureIcon}
+                  fetureBoxExplaination="Cloud CRM system for all types of car rental business"
+                />
 
-              <FeatureBox
-                featureBoxIcon={Vos}
-                featureBoxTitle="VOS System"
-                fetureBoxExplaination="Complete Fleet Control with Advanced Telematics System"
-              />
-              <FeatureBox
-                featureBoxIcon={Task}
-                featureBoxTitle="Task Manager"
-                fetureBoxExplaination="Improved planner for efficient operation of your company"
-              />
-              <FeatureBox
-                featureBoxIcon={Reporting}
-                featureBoxTitle="Reporting Management"
-                fetureBoxExplaination="Detailed reporting and document management in one place"
-              />
+                <FeatureBox
+                  featureBoxIcon={Vos}
+                  featureBoxTitle="VOS System"
+                  fetureBoxExplaination="Complete Fleet Control with Advanced Telematics System"
+                />
+                <FeatureBox
+                  featureBoxIcon={Task}
+                  featureBoxTitle="Task Manager"
+                  fetureBoxExplaination="Improved planner for efficient operation of your company"
+                />
+                <FeatureBox
+                  featureBoxIcon={Reporting}
+                  featureBoxTitle="Reporting Management"
+                  fetureBoxExplaination="Detailed reporting and document management in one place"
+                />
+              </div>
             </div>
           </div>
-        </div>
 
-        <div className="">
-          <div className="text-center pt-5 ">
-            <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
-              Advantages
+          <div className="">
+            <div className="text-center pt-5 ">
+              <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
+                Advantages
+              </div>
+              <div className="mt-2 text-4xl font-bold text-black">
+                <span>Why AutoUpScale?</span>
+              </div>
+              <div className="text-gray-400 mt-2">
+                Enhance productivity with seamless integrations
+              </div>
             </div>
-            <div className="mt-2 text-4xl font-bold text-black">
-              <span>Why AutoUpScale?</span>
+            <Advantages
+              advantagesTitle="You are in a Control "
+              advantagesExplaination=" It encompasses past, current, and future reservations, making the process of adding a reservation, generating a quote, or indicating car unavailability incredibly convenient with just a simple click."
+              advantagesImage={Dashboard}
+              optionsOne="
+              Organise your data
+              "
+              optionsTwo="
+               Always in sync
+               "
+              optionsThree="               
+               Work with any team
+               "
+              optionsFour="
+               Embedded analytics      
+               "
+            />
+            <Advantages
+              className="flex-row-reverse"
+              advantagesTitle="Enhanced Statistics"
+              advantagesExplaination=" Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process."
+              advantagesImage={Dashboard2}
+              optionsOne="
+                Organise your data
+                "
+              optionsTwo="
+                Enhance custom report
+                "
+              optionsThree="               
+                Store your data in Cloud
+                "
+              optionsFour="
+                Custom dashboard
+               "
+              // advantagesTag="Team Work"
+            />
+            <Advantages
+              advantagesExplaination="Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more."
+              advantagesTitle=" Seamless Rate Management"
+              advantagesImage={Dashboard}
+              optionsOne="
+              Set your own price
+              "
+              optionsTwo="
+               Custom               
+               "
+              optionsThree="               
+               Hourly
+               "
+              optionsFour="
+               Monthly               
+               "
+              // advantagesTag="Team Work"
+            />
+            <Advantages
+              advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
+              advantagesTitle=" Streamlined Fine Management"
+              advantagesImage={Dashboard}
+              className="flex-row-reverse"
+              optionsOne="Violation tracking"
+              optionsTwo="Seamless integration with invoices"
+              optionsThree="Fine Management "
+              optionsFour="Invoices Management"
+              // advantagesTag="Team Work"
+            />
+            <Advantages
+              advantagesExplaination="With the ability to appoint multiple managers, you can oversee their responsibilities and make necessary decisions conveniently, even while relaxing on your couch, ensuring efficient management without the need for physical presence"
+              advantagesTitle="Grow Your Team"
+              advantagesImage={Dashboard}
+              optionsOne="Manage users"
+              optionsTwo="Manage your team"
+              optionsThree="Manage authorization"
+              optionsFour="RBAC"
+
+              // advantagesTag="Team Work"
+            />
+            <Advantages
+              advantagesExplaination="APIs enable your products or services to interact with other products or services, leading to significant time and cost savings. By making your APIs accessible to partners or the public, you can achieve several benefits:
+        "
+              advantagesTitle=" API Integration"
+              advantagesImage={Dashboard}
+              className="flex-row-reverse"
+              additional1="Generate new revenue streams or enhance existing ones."
+              additional2=" Extend the reach of your brand."
+              additional3=" Foster innovation and efficiency by collaborating with a global network."
+              advantagesPara="If you require integration of your website with other systems, don't hesitate to reach out to us!"
+              optionsOne="Public API"
+              optionsTwo="Integrated portals"
+              optionsThree="New revenue streams"
+              optionsFour="Enhance the reach"
+              // advantagesTag="Team Work"
+            />
+            <Advantages
+              advantagesExplaination="Easily handle vehicle check-ups, repairs, and maintenance to reduce downtime and make customers happier. Keep your rental fleet in great shape and enhance your business's dependability.
+        "
+              advantagesTitle=" 
+          Maintenance Order
+          "
+              advantagesImage={Dashboard}
+              // advantagesTag="Team Work"
+              optionsOne="Maintenance management"
+              optionsTwo="Service management"
+              optionsThree="Track expenses"
+              optionsFour="Maintenance notification"
+            />
+          </div>
+          <div className="text-center pt-28 lg:mx-0 ">
+            <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-bold">
+              INTEGRATIONS
+            </div>
+            <div className="mt-2 lg:text-4xl text-2xl font-bold text-black">
+              <span>Seamless Harmony: Integrating with Top Tools</span>
             </div>
             <div className="text-gray-400 mt-2">
               Enhance productivity with seamless integrations
             </div>
-          </div>
-          <Advantages
-            advantagesTitle="You are in a control "
-            advantagesExplaination=" It encompasses past, current, and future reservations, making the process of adding a reservation, generating a quote, or indicating car unavailability incredibly convenient with just a simple click."
-            advantagesImage={Dashboard}
-          />
-          <Advantages
-            className="flex-row-reverse"
-            advantagesTitle="Enhanced statistics"
-            advantagesExplaination=" Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process."
-            advantagesImage={Dashboard2}
-            // advantagesTag="Team Work"
-          />
-          <Advantages
-            advantagesExplaination="Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more."
-            advantagesTitle=" Seamless rate management"
-            advantagesImage={Dashboard}
-            // advantagesTag="Team Work"
-          />
-          <Advantages
-            advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
-            advantagesTitle=" Streamlined fine management"
-            advantagesImage={Dashboard}
-            className="flex-row-reverse"
-
-            // advantagesTag="Team Work"
-          />{" "}
-          <Advantages
-            advantagesExplaination="With the ability to appoint multiple managers, you can oversee their responsibilities and make necessary decisions conveniently, even while relaxing on your couch, ensuring efficient management without the need for physical presence"
-            advantagesTitle="Grow your team"
-            advantagesImage={Dashboard}
-            // advantagesTag="Team Work"
-          />{" "}
-          <Advantages
-            advantagesExplaination="APIs enable your products or services to interact with other products or services, leading to significant time and cost savings. By making your APIs accessible to partners or the public, you can achieve several benefits:
-        "
-            advantagesTitle=" API integration"
-            advantagesImage={Dashboard}
-            className="flex-row-reverse"
-            additional1="Generate new revenue streams or enhance existing ones."
-            additional2=" Extend the reach of your brand."
-            additional3=" Foster innovation and efficiency by collaborating with a global network."
-            advantagesPara="If you require integration of your website with other systems, don't hesitate to reach out to us!"
-            // advantagesTag="Team Work"
-          />
-          <Advantages
-            advantagesExplaination="Easily handle vehicle check-ups, repairs, and maintenance to reduce downtime and make customers happier. Keep your rental fleet in great shape and enhance your business's dependability.
-        "
-            advantagesTitle=" 
-          Maintenance order
-          "
-            advantagesImage={Dashboard}
-            // advantagesTag="Team Work"
-          />
-        </div>
-        <div className="text-center pt-28 lg:mx-0 ">
-          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-bold">
-            INTEGRATIONS
-          </div>
-          <div className="mt-2 lg:text-4xl text-2xl font-bold text-black">
-            <span>Seamless Harmony: Integrating with Top Tools</span>
-          </div>
-          <div className="text-gray-400 mt-2">
-            Enhance productivity with seamless integrations
-          </div>
-          <Image src={IntregationImage} alt="" className="w-full" />
-          <button className="text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
-            All Intregtions{" "}
-            <TbMathGreater className="inline-block text-xs mx-3 text-gray-600 mb-1" />
-          </button>
-        </div>
-
-        <div className=" ">
-          <div className="text-center pt-28">
-            <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
-              TESTIMONIALS
-            </div>
-            <div className="mt-2 text-4xl font-bold text-black">
-              <span>Hear What Others Say</span>
-            </div>
-            <div className="text-gray-400 mt-2">
-              Discover what our valued clients and partners have to say about
-              their experiences working with us.
-            </div>
+            <Image src={IntregationImage} alt="" className="w-full" />
+            <button className="text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
+              All Intregtions
+              <TbMathGreater className="inline-block text-xs mx-3 text-gray-600 mb-1" />
+            </button>
           </div>
 
-          <div className=" lg:flex lg:space-x-6  mt-5 grid grid-cols-1">
-            <Testimnoials
-              TestimnoialImage={Avtar}
-              TestimnoialHeading="Demetria Gills"
-              TestimnoialSubHeading="@Demetria "
-              TestimonialComment="Playing around with @Optimind I’m back logging key thoughts, and details and soundbites from and episodes, books, meetings, articles, etc from the past week. So far, it’s a knowledge worker’s dream come true."
-            />
-            <Testimnoials
-              TestimnoialImage={AvtarTwo}
-              TestimnoialHeading="Fabrizio Reandi"
-              TestimnoialSubHeading="@Fabrizio"
-              TestimonialComment="Really, really liking @OptiMind so far. It's just the right amount of simple/fast for a personal note taking app and does most of the hard work of organizing in the background."
-            />
-            <Testimnoials
-              TestimnoialImage={AvtarThree}
-              TestimnoialHeading="Thomas Rose"
-              TestimnoialSubHeading="@Thomas "
-              TestimonialComment="All righty. I have to give a massive shout-out to @maccaw for and pioneering @OptiMind. It has already matured to a point where it
+          <div className=" ">
+            <div className="text-center pt-28">
+              <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
+                TESTIMONIALS
+              </div>
+              <div className="mt-2 text-4xl font-bold text-black">
+                <span>Hear What Others Say</span>
+              </div>
+              <div className="text-gray-400 mt-2">
+                Discover what our valued clients and partners have to say about
+                their experiences working with us.
+              </div>
+            </div>
+
+            <div className=" lg:flex lg:space-x-6  mt-5 grid grid-cols-1">
+              <Testimnoials
+                TestimnoialImage={Avtar}
+                TestimnoialHeading="Demetria Gills"
+                TestimnoialSubHeading="@Demetria "
+                TestimonialComment="Playing around with @Optimind I’m back logging key thoughts, and details and soundbites from and episodes, books, meetings, articles, etc from the past week. So far, it’s a knowledge worker’s dream come true."
+              />
+              <Testimnoials
+                TestimnoialImage={AvtarTwo}
+                TestimnoialHeading="Fabrizio Reandi"
+                TestimnoialSubHeading="@Fabrizio"
+                TestimonialComment="Really, really liking @OptiMind so far. It's just the right amount of simple/fast for a personal note taking app and does most of the hard work of organizing in the background."
+              />
+              <Testimnoials
+                TestimnoialImage={AvtarThree}
+                TestimnoialHeading="Thomas Rose"
+                TestimnoialSubHeading="@Thomas "
+                TestimonialComment="All righty. I have to give a massive shout-out to @maccaw for and pioneering @OptiMind. It has already matured to a point where it
             is a daily driver for me.  (especially perfect bits of structured data) is superb."
-            />
+              />
+            </div>
+          </div>
+          <PaymentSubscription />
+          <Faq />
+          <div className=" pt-28 ">
+            <FreeTrials />
           </div>
         </div>
-        <PaymentSubscription />
-        <Faq />
-        <div className=" pt-28 ">
-          <FreeTrials />
-        </div>
-          </div>
         <Footer />
       </div>
     </>

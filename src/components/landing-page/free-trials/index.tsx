@@ -16,7 +16,7 @@ const FreeTrials = () => {
          <div className="input mt-10  space-y-2">
             <input type="text"  placeholder="Enter your email"  className=" lg:w-1/3 w-10/12 rounded-3xl pl-5 text-white pr-16 bg-primary py-[13px] placeholder:text-white placeholder:text-sm border-1 border-[#8d85ff] focus:outline-none" />
     
-            <Button buttonTitle="Free Trial" className="text-white lg:ml-[-120px] rounded-3xl"/>
+            <Button buttonTitle="Free Trial" className="text-white  rounded-3xl py-[11px] mx-3"/>
          </div>
         </div>
       </div>

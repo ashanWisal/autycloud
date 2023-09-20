@@ -13,6 +13,11 @@ export interface AdvantagesProps {
   additional1?: string;
   additional2?: string;
   additional3?: string;
+  optionsOne?: string;
+  optionsTwo?: string;
+  optionsThree?:string;
+  optionsFour?: string;
+  
 }
 const Advantages = (props: AdvantagesProps) => {
   return (
@@ -44,24 +49,24 @@ const Advantages = (props: AdvantagesProps) => {
           <div className="flex mt-2">
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700">
               <Check className="text-blue-500 text-3xl inline-block" />
-              Organize your data
+              {props?.optionsOne}
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               {" "}
               <Check className="text-blue-500 text-3xl inline-block" />
-              Always in sync
+              {props?.optionsTwo}
             </div>
           </div>
           <div className="flex mt-2">
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               {" "}
               <Check className="text-blue-500 text-3xl inline-block" />
-              Work with any team
+              {props?.optionsThree}
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               {" "}
               <Check className="text-blue-500 text-3xl inline-block" />
-              Embedded analytics
+             {props?.optionsFour}
             </div>
           </div>
         </div>

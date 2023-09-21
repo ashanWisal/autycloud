@@ -6,33 +6,36 @@ import Image from "next/image";
 import Button from "../button";
 import { MdNoEncryption } from "react-icons/md";
 import { GiCancel, GiHamburgerMenu } from "react-icons/gi";
-const Navbar = () => {
+export interface NavbarProps{
+  bgColor?:string
+}
+const Navbar = (props : NavbarProps) => {
   const [mobileShow, setMobileShow] = useState<Boolean>(false);
   return (
     <>
-      <nav className="res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ">
+      <nav className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ${props?.bgColor}`}>
         <div>
           <Image className="res-width" src={Logo} width={200} alt="" />
         </div>
         <div className="menu">
           <ul className="flex space-x-8 text-white text-sm justify-center items-center">
             <li>
-              <Link href={"#intregation"}>Integrations</Link>
+              <Link href={"/#intregation"}>Integrations</Link>
             </li>
             <li>
-              <Link href={"#features"}>Features</Link>
+              <Link href={"/#features"}>Features</Link>
             </li>
             <li>
-              <Link href={"#pricing"}>Pricing</Link>
+              <Link href={"/#pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"#services"}>Services</Link>
+              <Link href={"/#services"}>Services</Link>
             </li>
             <li>
-              <Link href={"#testomonial"}>Testomonial</Link>
+              <Link href={"/#testomonial"}>Testomonial</Link>
             </li>
             <li>
-              <Link href={"#faqs"}>Faq</Link>
+              <Link href={"/#faqs"}>Faq</Link>
             </li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
          <div className="flex space-x-3">
@@ -85,22 +88,22 @@ const Navbar = () => {
                 </li>
                 <li className="">
                 <li>
-              <Link href={"#intregation"}>Integrations</Link>
+              <Link href={"/#intregation"}>Integrations</Link>
             </li>
             <li>
-              <Link href={"#features"}>Features</Link>
+              <Link href={"/#features"}>Features</Link>
             </li>
             <li>
-              <Link href={"#pricing"}>Pricing</Link>
+              <Link href={"/#pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"#services"}>Services</Link>
+              <Link href={"/#services"}>Services</Link>
             </li>
             <li>
-              <Link href={"#testomonial"}>Testomonial</Link>
+              <Link href={"/#testomonial"}>Testomonial</Link>
             </li>
             <li>
-              <Link href={"#faqs"}>Faq</Link>
+              <Link href={"/#faqs"}>Faq</Link>
             </li>
                 </li>
                 <Button

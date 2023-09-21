@@ -23,47 +23,26 @@ const Faq = () => {
             <Accordion defaultActiveKey="0" flush className="space-y-3">
               <Accordion.Item className="border-0" eventKey="0">
                 <Accordion.Header className="border-1 faq-accordion-header border-gray-300 rounded-xl text-black font-semibold">
-                  Which operating systems does dummy Text software support?
+                What are the benefits of autoupscale?
                 </Accordion.Header>
                 <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum
-                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-                  cupidatat non proident, sunt in culpa qui officia deserunt
-                  mollit anim id est laborum.
+                autoupscale reduce the time it takes to rent a car and the costs of hiring people to input data into paper-based records. Additionally, Our system allow rental car companies to track vehicles more efficiently and reduce fuel expenses by eliminating unnecessary travel back to the office for information or paperwork
                 </Accordion.Body>
               </Accordion.Item>
               <Accordion.Item className="border-0" eventKey="1">
                 <Accordion.Header className="border-1 faq-accordion-header border-gray-300 rounded-xl text-black font-semibold">
-                  Which operating systems does your software support?
+                How can i get my business insured more easily?
                 </Accordion.Header>
                 <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum
-                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-                  cupidatat non proident, sunt in culpa qui officia deserunt
-                  mollit anim id est laborum.
+                If you have  autoupscale, it is easy for you to show authorities that you are legit. When you have all the relevant records in place, it becomes easy for insurance companies to provide you with the same.
                 </Accordion.Body>
-              </Accordion.Item>{" "}
+              </Accordion.Item>
               <Accordion.Item className="border-0" eventKey="2">
                 <Accordion.Header className="border-1 faq-accordion-header border-gray-300 rounded-xl text-black font-semibold">
-                  Which operating systems does your software support?
+                Is it easier to track expenses?
                 </Accordion.Header>
                 <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum
-                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-                  cupidatat non proident, sunt in culpa qui officia deserunt
-                  mollit anim id est laborum.
+                Yes, with autoupscale having all the records in one place makes tracking your expenses and budget much easier. This can help with financial planning and decision-making for the future of your business.
                 </Accordion.Body>
               </Accordion.Item>
             </Accordion>

@@ -25,38 +25,34 @@ const Footer = () => {
               <div className="flex">
                 <div className="w-1/2">
                   <ul className="text-gray-300 flex flex-col justify-center space-y-3">
-                    <li>
-                      <Link href={"/"}>Blog</Link>
-                    </li>
+               
 
                     <li>
-                      <Link href={"/"}>Pricing</Link>
+                      <Link href={"/#pricing"}>Pricing</Link>
+                    </li>
+                   
+                    <li>
+                      <Link href={"/#fetures"}>Features</Link>
                     </li>
                     <li>
-                      <Link href={"/"}>Cummunity</Link>
-                    </li>
-                    <li>
-                      <Link href={"/"}>Contact</Link>
+                      <Link href={"/#services"}>Services</Link>
                     </li>
                   </ul>
                 </div>
                 <div className="w-1/2">
                   <ul className="text-gray-300 flex flex-col justify-center space-y-3">
-                    <li>
-                      <Link href={"/"}>Roadmap</Link>
-                    </li>
-
-                    <li>
-                      <Link href={"/"}>Changelog</Link>
+               
+                  <li>
+                      <Link href={"/blog"}>Blog</Link>
                     </li>
                     <li>
-                      <Link href={"/"}>Status</Link>
+                      <Link href={"/#faqs"}>Faqs</Link>
                     </li>
                     <li>
-                      <Link href={"/"}>Privacy Policy</Link>
+                      <Link href={"/term-condition"}>Terms & Conditions</Link>
                     </li>
                     <li>
-                      <Link href={"/"}>Help</Link>
+                      <Link href={"/privacy-policy"}>Privacy Policy</Link>
                     </li>
                   </ul>
                 </div>
@@ -73,7 +69,7 @@ const Footer = () => {
             <Image  className="mx-1" src={Instagram} alt="Mail"/>
             <Image  className="mx-1" src={Telegram} alt="Mail"/>
             </div>
-            <div className="flex lg:justify-start justify-center"><Image  className="mx-1" src={Mail} alt="Mail"/> hi@autoupscale.com</div>
+            <div className="flex lg:justify-start justify-center"><Image  className="mx-1" src={Mail} alt="Mail"/> support@autoupscale.com</div>
           </div>
         </div>
       </div>

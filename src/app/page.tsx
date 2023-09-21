@@ -170,8 +170,8 @@ const Home = async () => {
               className="flex-row-reverse"
               optionsOne="Violation tracking"
               optionsTwo="Seamless integration with invoices"
-              optionsThree="Fine Management "
-              optionsFour="Invoices Management"
+              optionsThree="Fine management "
+              optionsFour="Invoices management"
               // advantagesTag="Team Work"
             />
             <Advantages

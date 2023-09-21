@@ -17,25 +17,22 @@ const Navbar = () => {
         <div className="menu">
           <ul className="flex space-x-8 text-white text-sm justify-center items-center">
             <li>
-              <Link href={"/"}>Integrations</Link>
+              <Link href={"#intregation"}>Integrations</Link>
             </li>
             <li>
-              <Link href={"/"}>Roadmap</Link>
+              <Link href={"#features"}>Features</Link>
             </li>
             <li>
-              <Link href={"/"}>Pricing</Link>
+              <Link href={"#pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"/"}>Privacy Policy</Link>
+              <Link href={"#services"}>Services</Link>
             </li>
             <li>
-              <Link href={"/"}>Service Policy</Link>
+              <Link href={"#testomonial"}>Testomonial</Link>
             </li>
             <li>
-              <Link href={"/"}>Blog</Link>
-            </li>
-            <li>
-              <Link href={"/"}>Contact</Link>
+              <Link href={"#faqs"}>Faq</Link>
             </li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
          <div className="flex space-x-3">
@@ -84,25 +81,27 @@ const Navbar = () => {
             <div className="menu bg-white text-black">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
                 <li className="">
-                  <Link href={"/"}>Integrations</Link>
+                  <Link href={"#intregation"}>Integrations</Link>
                 </li>
                 <li className="">
-                  <Link href={"/"}>Roadmap</Link>
-                </li>
                 <li>
-                  <Link href={"/"}>Pricing</Link>
-                </li>
-                <li>
-                  <Link href={"/"}>Privacy Policy</Link>
-                </li>
-                <li>
-                  <Link href={"/"}>Service Policy</Link>
-                </li>
-                <li className="">
-                  <Link href={"/"}>Blog</Link>
-                </li>
-                <li className="">
-                  <Link href={"/"}>Contact</Link>
+              <Link href={"#intregation"}>Integrations</Link>
+            </li>
+            <li>
+              <Link href={"#features"}>Features</Link>
+            </li>
+            <li>
+              <Link href={"#pricing"}>Pricing</Link>
+            </li>
+            <li>
+              <Link href={"#services"}>Services</Link>
+            </li>
+            <li>
+              <Link href={"#testomonial"}>Testomonial</Link>
+            </li>
+            <li>
+              <Link href={"#faqs"}>Faq</Link>
+            </li>
                 </li>
                 <Button
                   buttonTitle="Login"

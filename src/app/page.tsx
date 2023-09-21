@@ -55,7 +55,7 @@ const Home = async () => {
 
         <div className="max-w-[1200px] mx-auto">
           <div className="lg:pt-48 md:pt-48 pt-32  ">
-            <div className="text-center pb-5">
+            <div className="text-center pb-5 " id='features'>
               <div>
                 <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
                   Features
@@ -97,7 +97,7 @@ const Home = async () => {
             </div>
           </div>
 
-          <div className="">
+          <div className="" id="services">
             <div className="text-center pt-5 ">
               <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
                 Advantages
@@ -215,7 +215,7 @@ const Home = async () => {
               optionsFour="Maintenance notification"
             />
           </div>
-          <div className="text-center pt-28 lg:mx-0 ">
+          <div id="intregation" className="text-center pt-28 lg:mx-0 ">
             <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-bold">
               INTEGRATIONS
             </div>
@@ -232,7 +232,7 @@ const Home = async () => {
             </button>
           </div>
 
-          <div className=" ">
+          <div className=" " id="testomonial">
             <div className="text-center pt-28">
               <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold">
                 TESTIMONIALS
@@ -246,7 +246,7 @@ const Home = async () => {
               </div>
             </div>
 
-            <div className=" lg:flex lg:space-x-6  mt-5 grid grid-cols-1">
+            <div className="  lg:flex lg:space-x-6  mt-5 grid grid-cols-1" id="testomonial">
               <Testimnoials
                 TestimnoialImage={Avtar}
                 TestimnoialHeading="Demetria Gills"
@@ -275,6 +275,7 @@ const Home = async () => {
           </div>
         </div>
         <Footer />
+        div
       </div>
     </>
   );

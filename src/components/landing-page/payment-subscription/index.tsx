@@ -19,7 +19,7 @@ const PaymentSubscription = () => {
   }, []);
 
   return (
-    <div className="pt-28">
+    <div className="pt-28" id="pricing">
       <div className="text-center w-full space-y-6 mr-5">
         <div className="mt-2 text-4xl font-bold text-black">
           Chose Your Plan

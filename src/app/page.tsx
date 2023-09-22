@@ -53,7 +53,8 @@ const Home = async () => {
           </div>
         </div>
 
-        <div className="max-w-[1200px] mx-auto">
+       <div className="mx-5 lg:mx-0">
+       <div className="max-w-[1200px]  mx-auto">
           <div className="lg:pt-48 md:pt-48 pt-32  ">
             <div className="text-center pb-5 " id='features'>
               <div>
@@ -274,6 +275,7 @@ const Home = async () => {
             <FreeTrials />
           </div>
         </div>
+       </div>
         <Footer />
       </div>
     </>

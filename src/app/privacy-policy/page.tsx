@@ -6,7 +6,7 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Navbar bgColor="bg-[#5236ff]" />
-      <div className="w-1/2 m-auto py-5">
+      <div className="lg:w-1/2 m-auto w-10/12 py-5">
         <h3 className="text-3xl my-3">Privacy & Policy</h3>
         <p>
           Respects your privacy and recognizes the need to protect the

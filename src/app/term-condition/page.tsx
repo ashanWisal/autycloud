@@ -6,7 +6,7 @@ const TermContion = () => {
   return (
     <>
       <Navbar bgColor="bg-[#5236ff]" />
-      <div className="w-1/2 m-auto py-5">
+      <div className="lg:w-1/2 w-10/12 m-auto  py-5">
         <h3 className="text-3xl my-3">Terms & Conditions</h3>
         <p>The use of this website is subject to the following terms of use:</p>
 

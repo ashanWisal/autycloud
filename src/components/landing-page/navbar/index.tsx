@@ -54,7 +54,7 @@ const Navbar = (props : NavbarProps) => {
         </div>
       </nav>
       <nav className=" lg:hidden block">
-        <div className="px-5 py-3 flex justify-between">
+        <div className="px-5 py-3 flex justify-between bg-[#5236FF]">
           <div className="">
             <Image src={Logo} width={200} alt="" />
           </div>
@@ -81,12 +81,9 @@ const Navbar = (props : NavbarProps) => {
             className=" text-center w-full left-0 "
             style={{ transitionDuration: ".5s" }}
           >
-            <div className="menu bg-white text-black">
+            <div className="menu bg-[#5236FF] text-white">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
-                <li className="">
-                  <Link href={"#intregation"}>Integrations</Link>
-                </li>
-                <li className="">
+              
                 <li>
               <Link href={"/#intregation"}>Integrations</Link>
             </li>
@@ -105,7 +102,6 @@ const Navbar = (props : NavbarProps) => {
             <li>
               <Link href={"/#faqs"}>Faq</Link>
             </li>
-                </li>
                 <Button
                   buttonTitle="Login"
                   className="text-white"

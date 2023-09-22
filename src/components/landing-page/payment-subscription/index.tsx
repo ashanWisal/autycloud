@@ -5,7 +5,7 @@ import { PlanEntity } from "../../../../models/plans/plans.entity";
 import Link from "next/link";
 import axios from "axios";
 
-const PaymentSubscription = () => {
+const   PaymentSubscription = () => {
   const [payment, setPayment] = useState<PlanEntity[]>([]);
   const [showPalns, setShowPalns] = useState<Boolean>(true);
   useEffect(() => {
@@ -55,7 +55,7 @@ const PaymentSubscription = () => {
           </div>
         </div>
       </div>
-      <div className="row g-10">
+      <div className="row g-10  space-y-4 lg:space-y-0 ">
         {payment?.map((p, index) => {
           return (
             <>

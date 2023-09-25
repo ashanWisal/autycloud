@@ -6,14 +6,16 @@ import Image from "next/image";
 import Button from "../button";
 import { MdNoEncryption } from "react-icons/md";
 import { GiCancel, GiHamburgerMenu } from "react-icons/gi";
-export interface NavbarProps{
-  bgColor?:string
+export interface NavbarProps {
+  bgColor?: string;
 }
-const Navbar = (props : NavbarProps) => {
+const Navbar = (props: NavbarProps) => {
   const [mobileShow, setMobileShow] = useState<Boolean>(false);
   return (
     <>
-      <nav className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ${props?.bgColor}`}>
+      <nav
+        className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ${props?.bgColor}`}
+      >
         <div>
           <Image className="res-width" src={Logo} width={200} alt="" />
         </div>
@@ -38,18 +40,22 @@ const Navbar = (props : NavbarProps) => {
               <Link href={"/#faqs"}>Faq</Link>
             </li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
-         <div className="flex space-x-3">
-         <Button
-                  buttonTitle="Login"
-                  className="text-white"
-                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/login"}
-                />
-                   <Button
-                  buttonTitle="Sign up"
-                  className="text-white"
-                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/signup"}
-                />
-         </div>
+            <div className="flex space-x-3">
+              <Button
+                buttonTitle="Login"
+                className="text-white"
+                buttonRoute={
+                  "https://develop.dtqyn5097dton.amplifyapp.com/login"
+                }
+              />
+              <Button
+                buttonTitle="Sign up"
+                className="text-white"
+                buttonRoute={
+                  "https://develop.dtqyn5097dton.amplifyapp.com/signup"
+                }
+              />
+            </div>
           </ul>
         </div>
       </nav>
@@ -83,34 +89,33 @@ const Navbar = (props : NavbarProps) => {
           >
             <div className="menu bg-[#5236FF] text-white">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
-              
                 <li>
-              <Link href={"/#intregation"}>Integrations</Link>
-            </li>
-            <li>
-              <Link href={"/#features"}>Features</Link>
-            </li>
-            <li>
-              <Link href={"/#pricing"}>Pricing</Link>
-            </li>
-            <li>
-              <Link href={"/#services"}>Services</Link>
-            </li>
-            <li>
-              <Link href={"/#testomonial"}>Testomonial</Link>
-            </li>
-            <li>
-              <Link href={"/#faqs"}>Faq</Link>
-            </li>
+                  <Link href={"/#intregation"}>Integrations</Link>
+                </li>
+                <li>
+                  <Link href={"/#features"}>Features</Link>
+                </li>
+                <li>
+                  <Link href={"/#pricing"}>Pricing</Link>
+                </li>
+                <li>
+                  <Link href={"/#services"}>Services</Link>
+                </li>
+                <li>
+                  <Link href={"/#testomonial"}>Testomonial</Link>
+                </li>
+                <li>
+                  <Link href={"/#faqs"}>Faq</Link>
+                </li>
                 <Button
                   buttonTitle="Login"
                   className="text-white"
-                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/login"}
+                  buttonRoute={"https://app.autoupscale.com/login"}
                 />
-                   <Button
+                <Button
                   buttonTitle="Sign up"
                   className="text-white"
-                  buttonRoute={"https://develop.dtqyn5097dton.amplifyapp.com/signup"}
+                  buttonRoute={"https://app.autoupscale.com/signup"}
                 />
               </ul>
             </div>

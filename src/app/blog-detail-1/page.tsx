@@ -44,7 +44,7 @@ const BlogDetail1 = () => {
             </div>
             <div className="col-xxl-8 col-xl-10 offset-xxl-2 offset-xl-1">
               <div className="blog-detail-content">
-                <p>Auto Upscale have witnessed a significant evolution in recent years, driven by technological advancements and changing consumer expectations. One pivotal element contributing to this evolution is the Auto Upscale . This software solution plays a crucial role in streamlining operations, enhancing customer experiences, and optimizing the overall efficiency of Auto Upscale. In this blog post, we'll delve into the importance of a Auto Upscale and how it can benefit your car rental business.</p>
+                <p>Auto Upscale have witnessed a significant evolution in recent years, driven by technological advancements and changing consumer expectations. One pivotal element contributing to this evolution is the Auto Upscale . This software solution plays a crucial role in streamlining operations, enhancing customer experiences, and optimizing the overall efficiency of Auto Upscale. In this blog post, we will delve into the importance of a Auto Upscale and how it can benefit your car rental business.</p>
                 <img
                   src={`https://i.pinimg.com/564x/a0/64/a1/a064a142fd72d63b70446a8d8cd944ab.jpg`}
                   alt="blog-detail"
@@ -52,7 +52,7 @@ const BlogDetail1 = () => {
                 <h2>
                 Efficient Fleet Management
                 </h2>
-                <p>Auto Upscale helps in organizing and managing your fleet of vehicles effectively. It allows you to track each vehicle's status, availability, maintenance schedules, and more. By efficiently managing your fleet, you can ensure that vehicles are properly maintained, reducing downtimes and improving customer satisfaction.</p>
+                <p>Auto Upscale helps in organizing and managing your fleet of vehicles effectively. It allows you to track each vehicle of status, availability, maintenance schedules, and more. By efficiently managing your fleet, you can ensure that vehicles are properly maintained, reducing downtimes and improving customer satisfaction.</p>
                 <h2>
                 Reservation and Booking Management
                 </h2>

@@ -44,7 +44,7 @@ const BlogDetail2 = () => {
             </div>
             <div className="col-xxl-8 col-xl-10 offset-xxl-2 offset-xl-1">
               <div className="blog-detail-content">
-                <p>In today's competitive market, a successful car rental business requires more than just a fleet of vehicles and a booking system. It demands efficiency, innovation, and a seamless customer experience. AutoUpscale is one such solution that can transform your car rental business, providing the tools and features needed to elevate your services and stand out in the crowd. This blog explores the game-chang.</p>
+                <p>In today of competitive market, a successful car rental business requires more than just a fleet of vehicles and a booking system. It demands efficiency, innovation, and a seamless customer experience. AutoUpscale is one such solution that can transform your car rental business, providing the tools and features needed to elevate your services and stand out in the crowd. This blog explores the game-chang.</p>
                 <img
                   src={`https://i.pinimg.com/564x/ee/b1/70/eeb170483ac4b20a57c6355e9fa5afd4.jpg`}
                   alt="blog-detail"

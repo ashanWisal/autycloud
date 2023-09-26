@@ -45,14 +45,14 @@ const Navbar = (props: NavbarProps) => {
                 buttonTitle="Login"
                 className="text-white"
                 buttonRoute={
-                  "https://develop.dtqyn5097dton.amplifyapp.com/login"
+                  "https://app.autoupscale.com/login"
                 }
               />
               <Button
                 buttonTitle="Sign up"
                 className="text-white"
                 buttonRoute={
-                  "https://develop.dtqyn5097dton.amplifyapp.com/signup"
+                  "https://app.autoupscale.com/signup"
                 }
               />
             </div>

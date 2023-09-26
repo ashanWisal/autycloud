@@ -24,6 +24,7 @@ import FreeTrials from "@/components/landing-page/free-trials";
 import Footer from "@/components/landing-page/footer";
 import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
+import FacebookChat from "./facebook-chat";
 
 const Home = async () => {
   return (
@@ -277,6 +278,7 @@ const Home = async () => {
         </div>
        </div>
         <Footer />
+      <FacebookChat/>
       </div>
     </>
   );

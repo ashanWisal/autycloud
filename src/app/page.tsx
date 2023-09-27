@@ -251,22 +251,24 @@ const Home = async () => {
             <div className="  lg:flex lg:space-x-6  mt-5 grid grid-cols-1" id="testomonial">
               <Testimnoials
                 TestimnoialImage={Avtar}
-                TestimnoialHeading="Demetria Gills"
-                TestimnoialSubHeading="@Demetria "
-                TestimonialComment="Playing around with @Optimind I’m back logging key thoughts, and details and soundbites from and episodes, books, meetings, articles, etc from the past week. So far, it’s a knowledge worker’s dream come true."
+                TestimnoialHeading="Justin Gills"
+                TestimnoialSubHeading="@justin "
+                TestimonialComment="As a business owner, my top priority is effective reporting and monitoring of statistics. With AutoUpScale, I have the ability to access data for each client and individual vehicle, enabling me to make informed decisions. Additionally, it provides the peace of mind of always knowing the precise location of all our vehicles, allowing for better management and restful nights"
               />
               <Testimnoials
                 TestimnoialImage={AvtarTwo}
-                TestimnoialHeading="Fabrizio Reandi"
-                TestimnoialSubHeading="@Fabrizio"
-                TestimonialComment="Really, really liking @OptiMind so far. It's just the right amount of simple/fast for a personal note taking app and does most of the hard work of organizing in the background."
+                TestimnoialHeading="Margaret"
+                TestimnoialSubHeading="@Margaret"
+                TestimonialComment="Thanks to AutoUpscale, our scalability improved significantly. We've eliminated lost orders, maintained control over transactions, and, most importantly, bid farewell to Excel spreadsheets. Our managers are now content with the system."
               />
               <Testimnoials
                 TestimnoialImage={AvtarThree}
-                TestimnoialHeading="Thomas Rose"
-                TestimnoialSubHeading="@Thomas "
-                TestimonialComment="All righty. I have to give a massive shout-out to @maccaw for and pioneering @OptiMind. It has already matured to a point where it
-            is a daily driver for me.  (especially perfect bits of structured data) is superb."
+                TestimnoialHeading="Leon Edwards"
+                TestimnoialSubHeading="@edwards "
+                TestimonialComment="
+                Auto UpsScale has been a revelation for our sales team. With real-time data and analytics, they can make informed decisions, boosting sales and customer relationships
+
+               "
               />
             </div>
           </div>

@@ -26,7 +26,7 @@ const Faq = () => {
                 What are the benefits of autoupscale?
                 </Accordion.Header>
                 <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                autoupscale reduce the time it takes to rent a car and the costs of hiring people to input data into paper-based records. Additionally, Our system allow rental car companies to track vehicles more efficiently and reduce fuel expenses by eliminating unnecessary travel back to the office for information or paperwork
+                Autoupscale reduce the time it takes to rent a car and the costs of hiring people to input data into paper-based records. Additionally, Our system allow rental car companies to track vehicles more efficiently and reduce fuel expenses by eliminating unnecessary travel back to the office for information or paperwork
                 </Accordion.Body>
               </Accordion.Item>
               <Accordion.Item className="border-0" eventKey="1">

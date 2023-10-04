@@ -43,7 +43,7 @@ const Home = async () => {
                 efficiency with Auto UpScale
               </div>
               <div className="my-3">
-                <Button buttonTitle="Get Started" buttonRoute={"/"} />
+                <Button buttonTitle="Get Started" buttonRoute={"https://app.autoupscale.com/signup"}  />
               </div>
             </div>
             <div className="pb-5">

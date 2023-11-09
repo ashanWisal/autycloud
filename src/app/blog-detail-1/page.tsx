@@ -36,7 +36,7 @@ const BlogDetail1 = () => {
             </div>
             <div className="col-xxl-12">
               <div className="blog-detail-thumb">
-                <img
+                <Image
                   src={`https://rentrax.com/wp-content/uploads/2021/11/You-can-manage-a-large-fleet-with-the-benefits-of-online-car-rental-software.jpg`}
                   alt="blog-detail"
                 />
@@ -45,7 +45,7 @@ const BlogDetail1 = () => {
             <div className="col-xxl-8 col-xl-10 offset-xxl-2 offset-xl-1">
               <div className="blog-detail-content">
                 <p>Auto Upscale have witnessed a significant evolution in recent years, driven by technological advancements and changing consumer expectations. One pivotal element contributing to this evolution is the Auto Upscale . This software solution plays a crucial role in streamlining operations, enhancing customer experiences, and optimizing the overall efficiency of Auto Upscale. In this blog post, we will delve into the importance of a Auto Upscale and how it can benefit your car rental business.</p>
-                <img
+                <Image
                   src={`https://i.pinimg.com/564x/a0/64/a1/a064a142fd72d63b70446a8d8cd944ab.jpg`}
                   alt="blog-detail"
                 />
@@ -61,7 +61,7 @@ const BlogDetail1 = () => {
                 Business Analytics and Reporting
                 </h2>
                 <p>Auto Upscale provide comprehensive analytics and reporting tools that offer insights into various aspects of your business. You can analyze rental trends, customer preferences, revenue generation, and operational performance. These insights empower you to make data-driven decisions to improve your business strategies.</p>
-                <img
+                <Image
                   src={`https://i.pinimg.com/564x/53/dd/60/53dd60dbebbbab4fe76b76eb36dc63f6.jpg`}
                   alt="blog-detail"
                 />

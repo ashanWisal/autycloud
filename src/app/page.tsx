@@ -25,6 +25,8 @@ import Footer from "@/components/landing-page/footer";
 import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
 import FacebookChat from "./facebook-chat";
+import vehicles from '../public/home-images/vehicles.png'
+
 
 const Home = async () => {
   return (
@@ -168,7 +170,7 @@ const Home = async () => {
             <Advantages
               advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
               advantagesTitle=" Streamlined Fine Management"
-              advantagesImage={Dashboard2}
+              advantagesImage={vehicles}
               className="flex-row-reverse"
               optionsOne="Violation tracking"
               optionsTwo="Seamless integration with invoices"

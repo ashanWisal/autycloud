@@ -25,6 +25,8 @@ import Footer from "@/components/landing-page/footer";
 import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
 import FacebookChat from "./facebook-chat";
+import vehicles from '../public/home-images/vehicles.png'
+
 
 const Home = async () => {
   return (
@@ -48,7 +50,7 @@ const Home = async () => {
             </div>
             <div className="pb-5">
               <div className="image absolute flex justify-center w-full">
-                <Image src={DashboardImage} width={800} alt="DashboardImage" />
+                <Image src={DashboardImage} width={800} alt="DashboardImage" className="shadow-white border-[1px] border-[#b5b6bb42] shadow-xl rounded-xl"/>
               </div>
             </div>
           </div>
@@ -168,7 +170,7 @@ const Home = async () => {
             <Advantages
               advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
               advantagesTitle=" Streamlined Fine Management"
-              advantagesImage={Dashboard}
+              advantagesImage={vehicles}
               className="flex-row-reverse"
               optionsOne="Violation tracking"
               optionsTwo="Seamless integration with invoices"
@@ -191,7 +193,7 @@ const Home = async () => {
               advantagesExplaination="APIs enable your products or services to interact with other products or services, leading to significant time and cost savings. By making your APIs accessible to partners or the public, you can achieve several benefits:
         "
               advantagesTitle=" API Integration"
-              advantagesImage={Dashboard}
+              advantagesImage={Dashboard2}
               className="flex-row-reverse"
               additional1="Generate new revenue streams or enhance existing ones."
               additional2=" Extend the reach of your brand."

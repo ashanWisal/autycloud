@@ -72,8 +72,8 @@ const Advantages = (props: AdvantagesProps) => {
         </div>
         <div className="lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0">
           {props?.advantagesImage && (
-            <div className="p-4 bg-[#F6F3FD] border border-[#E7E8EE] rounded-lg">
-            <Image className="w-100 rounded-lg shadow-md" src={props?.advantagesImage} alt="" />
+            <div className="p-4 bg-[#F6F3FD] border border-[#E7E8EE] rounded-2xl">
+            <Image className="w-100 rounded-xl shadow-md" src={props?.advantagesImage} alt="" />
             </div>
           )}
         </div>

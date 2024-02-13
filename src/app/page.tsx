@@ -26,11 +26,23 @@ import Faq from "@/components/landing-page/faq";
 import PaymentSubscription from "@/components/landing-page/payment-subscription";
 import FacebookChat from "./facebook-chat";
 import vehicles from '../public/home-images/vehicles.png'
+import Head from "next/head";
 
 
 const Home = async () => {
   return (
     <>
+    	<Head>
+        <title>
+        AutoUpscale - Cloud-Based CRM for Car Rental Businesses
+        </title>
+        <meta
+          name="description"
+          content="Improve customer experience and boost efficiency with AutoUpscale's intuitive cloud-based CRM system. Automate tasks, track vehicles, generate reports, and more"
+          key="desc"
+        />			
+        <meta name="keywords"  content="car rental CRM, cloud-based CRM, car rental software, fleet management, rental car software, car rental automation"/>
+	  	</Head>
       <div className=" au-base bg-white text-black">
         <div className="bg-[#5236FF] pb-72  relative">
           <Navbar />
@@ -172,11 +184,10 @@ const Home = async () => {
             <Advantages
               advantagesExplaination="You can customize the fine management cost, specify recipients (such as law enforcement agencies), upload necessary documents like driving licenses and rental agreements, and keep a comprehensive record of all sent fines. Furthermore, you have the option to generate invoices and include the fine amount in the report."
               advantagesTitle=" Streamlined Fine Management"
-<<<<<<< HEAD
-              advantagesImage={Dashboard2}
-=======
+ 
+              // advantagesImage={Dashboard2}
               advantagesImage={vehicles}
->>>>>>> main
+ 
               className="flex-row-reverse"
               optionsOne="Violation tracking"
               optionsTwo="Seamless integration with invoices"

@@ -1,10 +1,22 @@
 import Footer from "@/components/landing-page/footer";
 import Navbar from "@/components/landing-page/navbar";
+import Head from "next/head";
 import React from "react";
 
 const PrivacyPolicy = () => {
   return (
     <>
+      <Head>
+        <title>
+          AutoUpscale Privacy Policy
+        </title>
+        <meta
+          name="description"
+          content="Learn how AutoUpscale collects, uses, and protects your data. Ensure your privacy is respected with our transparent privacy policy"
+          key="desc"
+        />
+        <meta name="keywords" content="AutoUpscale, privacy policy, data security, data protection" />
+      </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 m-auto w-10/12 py-5">
         <h3 className="text-3xl my-3">Privacy & Policy</h3>

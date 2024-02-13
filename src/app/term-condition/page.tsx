@@ -1,17 +1,29 @@
 import Footer from "@/components/landing-page/footer";
 import Navbar from "@/components/landing-page/navbar";
+import Head from "next/head";
 import React from "react";
 
 const TermContion = () => {
   return (
     <>
+      <Head>
+        <title>
+          AutoUpscale Terms & Conditions
+        </title>
+        <meta
+          name="description"
+          content="Review our Terms & Conditions to understand the agreements and policies governing your use of the AutoUpscale platform"
+          key="desc"
+        />
+        <meta name="keywords" content=" AutoUpscale, terms and conditions, user agreement, privacy policy" />
+      </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 w-10/12 m-auto  py-5">
         <h3 className="text-3xl my-3">Terms & Conditions</h3>
         <p>The use of this website is subject to the following terms of use:</p>
 
         <b>Site and Contents</b>
-<br/>
+        <br />
         <p>
           The content of the pages of this website is for your general
           information and use only. It is subject to change without prior

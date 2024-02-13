@@ -3,10 +3,22 @@ import React from "react";
 import Link from "next/link";
 import { BsArrowUpRight } from "react-icons/bs";
 import Footer from "@/components/landing-page/footer";
+import Head from "next/head";
 
 const Blog = () => {
   return (
     <>
+    <Head>
+        <title>
+        AutoUpscale Blog | Insights for Optimizing Your Car Rental Business
+        </title>
+        <meta
+          name="description"
+          content="Stay ahead of the curve with expert advice and industry trends on the AutoUpscale blog. Learn how to improve your car rental business"
+          key="desc"
+        />			
+        <meta name="keywords"  content="car rental industry trends, car rental marketing tips, optimizing car rental operations"/>
+	  	</Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <section id="blog-area">
         <div className="container">

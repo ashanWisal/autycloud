@@ -3,6 +3,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
+ 
 
 export const metadata: Metadata = {
   title: "Auto UpScale",
@@ -15,6 +16,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
+   <>
+    <Script
+        strategy="lazyOnload"
+        src={`https://www.googletagmanager.com/gtag/js?id=G-8F13FEB2H3`}
+      />
+
+      <Script strategy="lazyOnload" id='G-8F13FEB2H3'>
+        {`
+                     window.dataLayer = window.dataLayer || [];
+                     function gtag(){dataLayer.push(arguments);}
+                     gtag('js', new Date());
+                     gtag('config', 'G-8F13FEB2H3');
+                `}
+      </Script>
+
     <html lang="en">
       
       <Script
@@ -36,5 +52,6 @@ export default function RootLayout({
         <div className="">{children}</div>
       </body>
     </html>
+    </>
   );
 }

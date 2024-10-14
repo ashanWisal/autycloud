@@ -14,10 +14,11 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden ${props?.bgColor}`}
+        className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden fixed top-0 left-0 w-full bg-[#5236FF] z-50 ${props?.bgColor}`} 
+        
       >
         <div>
-          <Image className="res-width" src={Logo} width={200} alt="" />
+          <Link href={"/#home"}><Image className="res-width cursor-pointer" src={Logo} width={200} alt="" /></Link>
         </div>
         <div className="menu">
           <ul className="flex space-x-8 text-white text-sm justify-center items-center">
@@ -37,7 +38,7 @@ const Navbar = (props: NavbarProps) => {
               <Link href={"/#testomonial"}>Testomonial</Link>
             </li>
             <li>
-              <Link href={"/#faqs"}>Faq</Link>
+              {/* <Link href={"/#faqs"}>FAQs</Link> */}
             </li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
             <div className="flex space-x-3">

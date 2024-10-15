@@ -48,8 +48,8 @@ const Home = async () => {
           <Navbar />
           <div className="py-5  text-center">
           
-            <div className="max-w-[700px] m-auto mt-4 text-white">
-              <h1 className="font-bold text-5xl  text-white">
+            <div id="home" className="max-w-[700px] m-auto mt-4 text-white">
+              <h1 className="font-bold text-5xl  text-white mt-20">
                 CRM System For Rental Business
               </h1>
               <div className="text-sm text-white mt-2 lg:mx-0 mx-3">
@@ -247,10 +247,10 @@ const Home = async () => {
               Enhance productivity with seamless integrations
             </div>
             <Image src={IntregationImage} alt="" className="w-full" />
-            <button className="text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
+            {/* <button className="text-gray-500 p-2 px-4 border border-gray-400 rounded-3xl font-semibold">
               All Intregtions
               <TbMathGreater className="inline-block text-xs mx-3 text-gray-600 mb-1" />
-            </button>
+            </button> */}
           </div>
 
           <div className=" " id="testomonial">

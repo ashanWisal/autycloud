@@ -19,7 +19,7 @@ const TermContion = () => {
       </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 w-10/12 m-auto  py-5">
-        <h3 className="text-3xl my-3">Terms & Conditions</h3>
+        <h3 className="text-3xl my-3 mt-5">Terms & Conditions </h3>
         <p>The use of this website is subject to the following terms of use:</p>
 
         <b>Site and Contents</b>

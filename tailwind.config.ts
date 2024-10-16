@@ -13,6 +13,9 @@ const config: Config = {
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
       },
+      boxShadow: {
+        custom: '0px 2px 12px rgba(20, 20, 43, 0.08)',
+      },
     },
   },
   custom: {

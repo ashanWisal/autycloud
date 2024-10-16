@@ -1,0 +1,90 @@
+import { StaticImport } from "next/dist/shared/lib/get-img-props";
+import Image, { StaticImageData } from "next/image";
+import React from "react";
+import { Check } from "react-bootstrap-icons";
+import { GiTick } from "react-icons/gi";
+export interface AdvantagesProps {
+  advantagesTitle?: string;
+  advantagesExplaination?: string;
+  advantagesImage?: StaticImageData;
+  className?: string;
+  advantagesTag?: string;
+  advantagesPara?: string;
+  additional1?: string;
+  additional2?: string;
+  additional3?: string;
+  optionsOne?: string;
+  optionsTwo?: string;
+  optionsThree?:string;
+  optionsFour?: string;
+  
+}
+const AdvantagesColum = (props: AdvantagesProps) => {
+  return (
+    <>
+      <div
+        className={`lg:flex flex-col mt-5 lg:space-x-3 md:space-x-3 py-4 space-y-5 md:flex rounded-3xl shadow-custom h-[840px] ${props?.className}`}
+      >
+        <div className=" w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 ">
+          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold ">
+            {props?.advantagesTag}
+          </div>
+          <div className="mt-2  lg:text-4xl text-3xl font-bold text-black">
+            {props?.advantagesTitle}
+          </div>
+          <div className="text-[#010101] mt-3">
+            {props?.advantagesExplaination}
+            {!!Boolean(props?.additional1 || props?.additional2 || props?.additional3 || props?.advantagesPara) && (
+              <div className="extra-content mt-3">
+                <ul className="list-disc">
+                  <li> {props.additional1} </li>
+                  <li> {props.additional2} </li>
+                  <li> {props.additional3} </li>
+                </ul>
+                <p>{props?.advantagesPara}</p>
+              </div>
+            )}
+          </div>
+          {/* <hr className="bg-gray-500 my-4" /> */}
+          <div className="flex mt-6">
+            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+              <Check className="text-blue-500 text-3xl inline-block" />
+              {props?.optionsOne}
+              </div>
+            </div>
+            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+              <Check className="text-blue-500 text-3xl inline-block" />
+              {props?.optionsTwo}
+              </div>
+            </div>
+          </div>
+          <div className="flex mt-2">
+            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+              <Check className="text-blue-500 text-3xl inline-block" />
+              {props?.optionsThree}
+              </div>
+            </div>
+            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+              <Check className="text-blue-500 text-3xl inline-block" />
+             {props?.optionsFour}
+             </div>
+            </div>
+          </div>
+        </div>
+        <div className=" w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0">
+          {props?.advantagesImage && (
+            <div className="p-4  rounded-2xl">
+            <Image className="w-100 " src={props?.advantagesImage} alt="" />
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default AdvantagesColum;

@@ -9,7 +9,7 @@ export interface TestimnoialsProps {
 const Testimnoials = (props: TestimnoialsProps) => {
   return (
     <>
-      <div className="lg:w-1/3 w-full border rounded-2xl p-4 box border-gray-400 mt-3 ">
+      <div className="lg:w-1/3  border rounded-2xl p-4 box border-gray-400 mt-3 h-auto !w-[355px] ">
         <div className="flex space-x-3">
           <div className="image">
             {props?.TestimnoialImage && 
@@ -23,7 +23,7 @@ const Testimnoials = (props: TestimnoialsProps) => {
             <div className="font-[600]">{props?.TestimnoialSubHeading}</div>
           </div>
         </div>
-        <div className="content pt-4 pb-2 text-gray-500">
+        <div className="content pt-4 pb-2 text-gray-500 ">
           {props?.TestimonialComment}
         </div>
       </div>

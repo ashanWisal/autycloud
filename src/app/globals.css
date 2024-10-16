@@ -464,3 +464,17 @@ a {
   text-transform: capitalize;
   text-decoration: none;
 }
+
+.backgound-img{
+  /* border: 2px solid; */
+  background-image: url(../public/home-images/dashboard-bg.svg);
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+}
+.box-bg-img{
+  background-image: url(../public/home-images/box-bg.svg);
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+}

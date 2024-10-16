@@ -19,7 +19,8 @@ const   PaymentSubscription = () => {
   }, []);
 
   return (
-    <div className="pt-28" id="pricing">
+    <div className="box-bg-img">
+      <div className="container pt-28" id="pricing">
       <div className="text-center w-full space-y-6 mr-5">
         <div className="mt-2 text-7xl font-bold text-[#151418]">
         Simple, transparent pricing
@@ -113,6 +114,7 @@ const   PaymentSubscription = () => {
           );
         })}
       </div>
+    </div>
     </div>
   );
 };

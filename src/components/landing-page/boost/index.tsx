@@ -1,0 +1,47 @@
+import React from 'react'
+import Button from '../button'
+import Image from 'next/image';
+import DashboardImage from "../../../public/home-images/dashboard-img-1.svg";
+
+
+const Boost = () => {
+  return (
+    <div className=" mx-5 lg:mx-0 bg-white py-32">
+          <div className="container bg-[#F1EFFF] rounded-[32px] flex">
+            <div className="w-[60%] p-10">
+              <h1 className="font-medium text-5xl  text-[#010101]">
+                Boost Your Business by 80% with RentFLY – Affordable, Efficient
+                Car Rental Solutions!
+              </h1>
+              <div className="text-sm text-[#010101] mt-6 ">
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry,s standard dummy
+                text ever since the 1500s,
+              </div>
+              <div className="mt-8">
+                <Button
+                  className="bg-[#5236FF] rounded-lg text-white"
+                  buttonTitle="Start Free Trial"
+                  buttonRoute={"https://app.autoupscale.com/signup"}
+                />
+                <Button
+                  className="bg-[#15192C] rounded-lg text-white ml-4"
+                  buttonTitle="Get Demo"
+                  buttonRoute={"https://app.autoupscale.com/signup"}
+                />
+              </div>
+            </div>
+            <div className="w-[40%] flex justify-end items-end">
+              <Image
+                src={DashboardImage}
+                width={800}
+                alt="DashboardImage"
+                className="shadow-white border-[1px] border-[#b5b6bb42] shadow-xl rounded-xl"
+              />
+            </div>
+          </div>
+        </div>
+  )
+}
+
+export default Boost

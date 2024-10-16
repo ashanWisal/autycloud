@@ -6,7 +6,7 @@ import Accordion from "react-bootstrap/Accordion";
 const Faq = () => {
   return (
     <>
-      <div className="pt-28 " id='faqs'>
+      <div className="container pt-28 " id='faqs'>
         <div className="text-center mb-6">
         <h1 className=" text-[#151418] text-7xl font-bold">Things, <span className="text-white bg-[#5236FF] rounded-full py-1 px-3 text-5xl">?</span> You <br /> Probably Wonder.</h1>
         <p className="text-[#010101] text-lg ">Frequently Asked Questions</p>

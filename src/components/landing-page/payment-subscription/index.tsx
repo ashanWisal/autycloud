@@ -5,116 +5,159 @@ import { PlanEntity } from "../../../../models/plans/plans.entity";
 import Link from "next/link";
 import axios from "axios";
 
-const   PaymentSubscription = () => {
+const PaymentSubscription: React.FC = () => {
   const [payment, setPayment] = useState<PlanEntity[]>([]);
-  const [showPalns, setShowPalns] = useState<Boolean>(true);
+  const [showPlans, setShowPlans] = useState<boolean>(true);
+
   useEffect(() => {
     const getPayments = async () => {
-      const paymentData = await axios.get(
-        `${process.env.BACKEND_BASE_URL}/api/plans`
-      );
-      setPayment(paymentData?.data?.data);
+      try {
+        const paymentData = await axios.get(
+          `${process.env.BACKEND_BASE_URL}/api/plans`
+        );
+        setPayment(paymentData?.data?.data);
+      } catch (error) {
+        console.error("Error fetching payment data", error);
+      }
     };
     getPayments();
   }, []);
 
+  const featuresList = [
+    { name: "Dashboard & Stats", key: "dashboard" },
+    { name: "Vehicles up to", key: "vehicles" },
+    { name: "Add Unlimited Owners", key: "unlimitedOwners" },
+    { name: "Add Unlimited Customers", key: "unlimitedCustomers" },
+    { name: "Add Unlimited Managers", key: "unlimitedManagers" },
+    { name: "Add Unlimited Reservations", key: "unlimitedReservations" },
+    { name: "Generate Unlimited Reports", key: "unlimitedReports" },
+    { name: "Default Dynamic Contract", key: "dynamicContract" },
+    { name: "Default Insurance Contract", key: "insuranceContract" },
+    { name: "Fine Managements", key: "fineManagements" },
+  ];
+
   return (
-    <div className="box-bg-img">
-      <div className="container pt-28" id="pricing">
+    <div className="pt-28 w-full" id="pricing">
       <div className="text-center w-full space-y-6 mr-5">
-        <div className="mt-2 text-7xl font-bold text-[#151418]">
-        Simple, transparent pricing
+        <div className="mt-2 text-4xl font-bold text-black">
+          Simple, transparent pricing
         </div>
-        <div className="text-[#151418] my-4 text-[18px] ">
-        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere vel venenatis eu sit <br /> massa volutpat.
-        </div>
-      </div>
-      <div className="w-full text-center my-5">
-        <div className="inline-block border-1 border-gray-100 rounded-md px-2 py-2">
-          <div className="flex space-x-2 ">
-            <button
-              onClick={() => {
-                setShowPalns(true);
-              }}
-              className={`px-4  rounded-md text-gray-600 text-[15px] py-2 ${
-                showPalns && "bg-[#dbdfe9]"
-              }`}
-            >
-              Monthly
-            </button>
-            <button
-              onClick={() => {
-                setShowPalns(false);
-              }}
-              className={`px-4  rounded-md text-gray-600 text-[15px] py-2 ${
-                !showPalns && "bg-[#dbdfe9]"
-              }`}
-            >
-              Yearly
-            </button>
-          </div>
+        <div className="text-gray-400 my-4 text-[15px] font-[400]">
+          Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere
+          vel venenatis eu sit massa volutpat.{" "}
         </div>
       </div>
-      <div className="row g-10  space-y-4 lg:space-y-0 ">
-        {payment?.map((p, index) => {
-          return (
-            <>
-              <div className="col-xl-3 " key={index}>
-                <div className="d-flex h-100 align-items-center">
-                  <div className="w-100 d-flex flex-column flex-center rounded-3 bg-light bg-opacity-75 pt-16 pb-16 px-10">
-                    <div className="mb-7 text-center">
-                      <h1 className="text-dark mb-3 fw-bolder text-[23px]">
-                        {p?.plan_name}
-                      </h1>
 
-                      <div className="text-gray-400 text-sm mb-3">
-                        {p?.sub_line}
-                      </div>
+      {/* Toggle between Monthly and Yearly */}
+      <div className="w-full flex justify-center my-5">
+        <button
+          onClick={() => setShowPlans(true)}
+          className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
+            showPlans && "bg-[#dbdfe9]"
+          }`}
+        >
+          Monthly
+        </button>
+        <button
+          onClick={() => setShowPlans(false)}
+          className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
+            !showPlans && "bg-[#dbdfe9]"
+          }`}
+        >
+          Yearly
+        </button>
+      </div>
 
-                      <div>
-                        <span className="text-sm mx-1 text-[#5236ff]">£</span>
-                        <span className="text-4xl text-[#5236ff] font-bold">
-                          {p?.price
-                            ? showPalns
-                              ? p?.price
-                              : p?.price * 12
-                            : "0"}
-                        </span>
-                        <span className="text-sm mx-2 text-gray-400">{!showPalns ? '/Year' : '/Mon'}</span>
-                      </div>
-                    </div>
-
-                    <div className="w-100 mb-10">
-                      {p?.features?.map((f, index) => {
-                        return (
-                          <>
-                            <div
-                              className="d-flex align-items-center justify-between mb-3"
-                              key={index}
-                            >
-                              <span className="text-gray-800 text-[14px]">
-                                {f}
-                              </span>
-                              <span className="bg-[#9ddbba] rounded-full">
-                                <Check className="text-green-600" />
-                              </span>
-                            </div>
-                          </>
-                        );
-                      })}
-                    </div>
-
-                    <button className="m-auto px-3 py-2 rounded-lg text-sm inline-block text-white bg-[#5236ff]">
-                      <Link href={"/"}>Select</Link>
+      <div className="container mx-auto">
+        <table className="min-w-full border-collapse">
+          <thead>
+            <tr>
+              <th className="text-left p-4 "></th>
+              {payment?.map((plan, planIndex) => (
+                <th key={planIndex} className="text-center p-4">
+                  <h3 className=" font-bold text-[#151418] text-2xl">{plan.plan_name}</h3>
+                  <p className="text-[#151418] text-base">{plan.sub_line}</p>
+                </th>
+              ))}
+            </tr>
+            <tr>
+              <th className="text-left p-4"></th>
+              {payment?.map((plan, planIndex) => (
+                <th key={planIndex} className="text-center p-4">
+                 <div className="flex ">
+                 <p className="text-4xl font-bold text-[#5236FF] ">
+                 £{showPlans ? plan.price ?? 0 : (plan.price ?? 0) * 12}
+                  </p>
+                  <p className="text-base mt-3 text-[#151418]">
+                    {!showPlans ? "/Yearly" : "/Monthly"}
+                  </p>
+                 </div>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody className="w-full">
+            <tr className="w-full">
+              <td className="text-left font-bold p-4 w-[30%] text-2xl">
+                What,s Included
+              </td>
+              {payment?.map((plan, planIndex) => (
+                <td key={planIndex} className="text-center p-4 w-[15%]">
+                  <Link href="/">
+                    <button className="bg-[#F1EFFF] w-48 py-1 px-3 h-12 font-bold text-[#5236FF] rounded-lg mt-2 text-lg">
+                      Select
                     </button>
-                  </div>
-                </div>
-              </div>
-            </>
-          );
-        })}
+                  </Link>
+                </td>
+              ))}
+            </tr>
+            {featuresList?.map((feature, featureIndex) => (
+              <tr
+                key={featureIndex}
+                className={`border-t w-[500px] ${
+                  featureIndex % 2 === 0 ? "bg-[#F8F9FD]" : ""
+                }`}
+              >
+                <td className="p-4 text-gray-800 text-[16px]  w-[30%] border-r text-xl">
+                  {feature.name}
+                </td>
+                {payment?.map((plan, planIndex) => (
+                  <td
+                    key={planIndex}
+                    className="text-center text-[12px] p-4 w-[15%] border-r"
+                  >
+                    {feature.key === "vehicles" ? (
+                      <span className="text-gray-800 text-[14px]">
+                        {plan?.vehicles || "-"}
+                      </span>
+                    ) : (
+                      <div className="flex justify-center items-center ">
+                        {plan?.features?.includes(feature?.name) ? (
+                          <Check className="text-[#5236FF] " size={32} />
+                        ) : (
+                          <span>-</span>
+                        )}
+                      </div>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+            <tr className="w-full border-t">
+              <td className="text-left p-4 w-[30%] text-white">------</td>
+              {payment?.map((plan, planIndex) => (
+                <td key={planIndex} className="text-center p-4 w-[15%]">
+                  <Link href="/">
+                  <button className="bg-[#F1EFFF] w-48 py-1 px-3 h-12 font-bold text-[#5236FF] rounded-lg mt-2 text-lg	">
+                      Select
+                    </button>
+                  </Link>
+                </td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
       </div>
-    </div>
     </div>
   );
 };

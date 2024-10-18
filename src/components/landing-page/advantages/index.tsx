@@ -10,9 +10,7 @@ export interface AdvantagesProps {
   className?: string;
   advantagesTag?: string;
   advantagesPara?: string;
-  additional1?: string;
-  additional2?: string;
-  additional3?: string;
+  additionals?: string[];
   optionsOne?: string;
   optionsTwo?: string;
   optionsThree?:string;
@@ -34,16 +32,16 @@ const Advantages = (props: AdvantagesProps) => {
           </div>
           <div className="text-[#010101] mt-3">
             {props?.advantagesExplaination}
-            {!!Boolean(props?.additional1 || props?.additional2 || props?.additional3 || props?.advantagesPara) && (
               <div className="extra-content mt-3">
+                {!!props?.additionals?.length &&
                 <ul className="list-disc">
-                  <li> {props.additional1} </li>
-                  <li> {props.additional2} </li>
-                  <li> {props.additional3} </li>
+                  {props?.additionals?.map((v, i) => (
+                    <li key={i}> {v} </li>
+                  ))}
                 </ul>
+              }
                 <p>{props?.advantagesPara}</p>
               </div>
-            )}
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
           <div className="flex mt-6">

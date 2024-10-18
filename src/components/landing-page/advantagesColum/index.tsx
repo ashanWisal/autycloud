@@ -24,16 +24,16 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
           </div>
           <div className="text-[#010101] mt-3">
             {Coloumn?.advantagesExplaination}
-            {!!Boolean(Coloumn?.additional1 || Coloumn?.additional2 || Coloumn?.additional3 || Coloumn?.advantagesPara) && (
               <div className="extra-content mt-3">
+                {!!Coloumn?.additionals?.length &&
                 <ul className="list-disc">
-                  <li> {Coloumn?.additional1} </li>
-                  <li> {Coloumn?.additional2} </li>
-                  <li> {Coloumn?.additional3} </li>
+                  {Coloumn?.additionals?.map((v, i) => (
+                    <li key={i}> {v} </li>
+                  ))}
                 </ul>
+              }
                 <p>{Coloumn?.advantagesPara}</p>
               </div>
-            )}
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
           <div className="flex mt-6">

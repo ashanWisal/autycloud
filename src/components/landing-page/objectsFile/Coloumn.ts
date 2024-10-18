@@ -7,9 +7,7 @@ export class AdvantagesColoumnEntity {
   className?: string;
   advantagesTag?: string;
   advantagesPara?: string;
-  additional1?: string;
-  additional2?: string;
-  additional3?: string;
+  additionals?: string[];
   optionsOne?: string;
   optionsTwo?: string;
   optionsThree?: string;

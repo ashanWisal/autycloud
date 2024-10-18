@@ -94,41 +94,31 @@ const WhyRentfly = () => {
               <div className="flex space-x-6">
                 <div className="w-[50%]">
                   <AdvantagesColum
-                    className="flex-col-reverse"
-                    advantagesTitle="Enhanced Statistics "
-                    advantagesExplaination=" Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process."
-                    advantagesImage={DashboardColumone}
-                    optionsOne="
-               Organise your data
-               "
-                    optionsTwo="
-                Enhance custom report
-                "
-                    optionsThree="               
-                Store your data in Cloud
-                "
-                    optionsFour="
-                Custom dashboard    
-                "
+                    Coloumn={{
+                      className: "flex-col-reverse",
+                      advantagesTitle: "Enhanced Statistics",
+                      advantagesExplaination:
+                        "Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process.",
+                      advantagesImage: DashboardColumone,
+                      optionsOne: "Organise your data",
+                      optionsTwo: "Enhance custom report",
+                      optionsThree: "Store your data in Cloud",
+                      optionsFour: "Custom dashboard",
+                    }}
                   />
                 </div>
                 <div className="w-[50%]">
                   <AdvantagesColum
-                    advantagesTitle="Seamless Rate Management "
-                    advantagesExplaination=" Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more."
-                    advantagesImage={Dashboardcardtwo}
-                    optionsOne="
-               Set your own price
-               "
-                    optionsTwo="
-                Custom
-                "
-                    optionsThree="               
-                Hourly
-                "
-                    optionsFour="
-                Monthly    
-                "
+                    Coloumn={{
+                      advantagesTitle: "Seamless Rate Management",
+                      advantagesExplaination:
+                        "Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more.",
+                      advantagesImage: Dashboardcardtwo,
+                      optionsOne: "Set your own price",
+                      optionsTwo: "Custom",
+                      optionsThree: "Hourly",
+                      optionsFour: "Monthly",
+                    }}
                   />
                 </div>
               </div>
@@ -154,41 +144,31 @@ const WhyRentfly = () => {
               <div className="flex space-x-6">
                 <div className="w-[50%]">
                   <AdvantagesColum
-                    advantagesTitle="Seamless Rate Management "
-                    advantagesExplaination=" Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more."
-                    advantagesImage={Dashboardcardfour}
-                    optionsOne="
-               Set your own price
-               "
-                    optionsTwo="
-                Custom
-                "
-                    optionsThree="               
-                Hourly
-                "
-                    optionsFour="
-                Monthly    
-                "
+                     Coloumn={{
+                      advantagesTitle: "Seamless Rate Management",
+                      advantagesExplaination:
+                        "Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more.",
+                      advantagesImage: Dashboardcardfour,
+                      optionsOne: "Set your own price",
+                      optionsTwo: "Custom",
+                      optionsThree: "Hourly",
+                      optionsFour: "Monthly",
+                    }}
                   />
                 </div>
                 <div className="w-[50%]">
                   <AdvantagesColum
-                    className="flex-col-reverse"
-                    advantagesTitle="Maintenance Order "
-                    advantagesExplaination=" Easily handle vehicle check-ups, repairs, and maintenance to reduce downtime and make customers happier. Keep your rental fleet in great shape and enhance your business's dependability."
-                    advantagesImage={Dashboardcardfive}
-                    optionsOne="
-               Maintenance management
-               "
-                    optionsTwo="
-                 Service management
-                "
-                    optionsThree="               
-                Track expenses
-                "
-                    optionsFour="
-                Maintenance notification
-                "
+                    Coloumn={{
+                      className: "flex-col-reverse",
+                      advantagesTitle: "Maintenance Order",
+                      advantagesExplaination:
+                        "Easily handle vehicle check-ups, repairs, and maintenance to reduce downtime and make customers happier. Keep your rental fleet in great shape and enhance your business's dependability.",
+                      advantagesImage: Dashboardcardfive,
+                      optionsOne: "Maintenance management",
+                      optionsTwo: "Service management",
+                      optionsThree: "Track expenses",
+                      optionsFour: "Maintenance notification",
+                    }}
                   />
                 </div>
               </div>

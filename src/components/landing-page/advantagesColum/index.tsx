@@ -3,45 +3,35 @@ import Image, { StaticImageData } from "next/image";
 import React from "react";
 import { Check } from "react-bootstrap-icons";
 import { GiTick } from "react-icons/gi";
+import { AdvantagesColoumnEntity } from "../objectsFile/Coloumn";
+
 export interface AdvantagesProps {
-  advantagesTitle?: string;
-  advantagesExplaination?: string;
-  advantagesImage?: StaticImageData;
-  className?: string;
-  advantagesTag?: string;
-  advantagesPara?: string;
-  additional1?: string;
-  additional2?: string;
-  additional3?: string;
-  optionsOne?: string;
-  optionsTwo?: string;
-  optionsThree?:string;
-  optionsFour?: string;
-  
+  Coloumn?: AdvantagesColoumnEntity;
 }
-const AdvantagesColum = (props: AdvantagesProps) => {
+
+const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
   return (
     <>
       <div
-        className={`lg:flex flex-col mt-5 lg:space-x-3 md:space-x-3 py-4 space-y-5 md:flex rounded-3xl shadow-custom h-[840px] ${props?.className}`}
+        className={`lg:flex flex-col mt-5 lg:space-x-3 md:space-x-3 py-4 space-y-5 md:flex rounded-3xl shadow-custom h-[800px] ${Coloumn?.className}`}
       >
-        <div className=" w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 ">
+        <div className=" w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 lg:mt-0 ">
           <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold ">
-            {props?.advantagesTag}
+            {Coloumn?.advantagesTag}
           </div>
           <div className="mt-2  lg:text-4xl text-3xl font-bold text-black">
-            {props?.advantagesTitle}
+            {Coloumn?.advantagesTitle}
           </div>
           <div className="text-[#010101] mt-3">
-            {props?.advantagesExplaination}
-            {!!Boolean(props?.additional1 || props?.additional2 || props?.additional3 || props?.advantagesPara) && (
+            {Coloumn?.advantagesExplaination}
+            {!!Boolean(Coloumn?.additional1 || Coloumn?.additional2 || Coloumn?.additional3 || Coloumn?.advantagesPara) && (
               <div className="extra-content mt-3">
                 <ul className="list-disc">
-                  <li> {props.additional1} </li>
-                  <li> {props.additional2} </li>
-                  <li> {props.additional3} </li>
+                  <li> {Coloumn?.additional1} </li>
+                  <li> {Coloumn?.additional2} </li>
+                  <li> {Coloumn?.additional3} </li>
                 </ul>
-                <p>{props?.advantagesPara}</p>
+                <p>{Coloumn?.advantagesPara}</p>
               </div>
             )}
           </div>
@@ -50,13 +40,13 @@ const AdvantagesColum = (props: AdvantagesProps) => {
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
-              {props?.optionsOne}
+              {Coloumn?.optionsOne}
               </div>
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
             <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
-              {props?.optionsTwo}
+              {Coloumn?.optionsTwo}
               </div>
             </div>
           </div>
@@ -64,21 +54,21 @@ const AdvantagesColum = (props: AdvantagesProps) => {
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
             <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
-              {props?.optionsThree}
+              {Coloumn?.optionsThree}
               </div>
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
             <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
-             {props?.optionsFour}
+             {Coloumn?.optionsFour}
              </div>
             </div>
           </div>
         </div>
         <div className=" w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0">
-          {props?.advantagesImage && (
+          {Coloumn?.advantagesImage && (
             <div className="p-4  rounded-2xl">
-            <Image className="w-100 " src={props?.advantagesImage} alt="" />
+            <Image className="w-100 " src={Coloumn?.advantagesImage} alt="" />
             </div>
           )}
         </div>

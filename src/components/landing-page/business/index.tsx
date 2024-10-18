@@ -2,6 +2,7 @@ import React from 'react';
 import Button from '../button';
 import Image from 'next/image';
 import DashboardImage from "../../../public/home-images/dashboard-img-1.svg";
+import { ArrowIcon, PlayIcon } from "../../../../svg";
 
 
 const Business = () => {
@@ -30,11 +31,13 @@ const Business = () => {
                   className="bg-[#5236FF] rounded-lg text-white"
                   buttonTitle="Start Free Trial"
                   buttonRoute={"https://app.autoupscale.com/signup"}
+                  icon={ArrowIcon}
                 />
                 <Button
                   className="bg-[#15192C] rounded-lg text-white ml-4"
                   buttonTitle="Get Demo"
                   buttonRoute={"https://app.autoupscale.com/signup"}
+                  icon={PlayIcon}
                 />
               </div>
             </div>

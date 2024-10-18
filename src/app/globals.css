@@ -478,3 +478,9 @@ a {
   background-repeat: no-repeat; 
   background-size: cover; 
 }
+.unviel-bg{
+  background-image: url(../public/home-images/unviel-bg.svg);
+  background-position: bottom; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+}

@@ -6,15 +6,18 @@ import Accordion from "react-bootstrap/Accordion";
 const Faq = () => {
   return (
     <>
-      <div className="pt-28" id='faqs'>
+      <div className="container pt-28 " id='faqs'>
+        <div className="text-center mb-6">
+        <h1 className=" text-[#151418] text-7xl font-bold">Things, <span className="text-white bg-[#5236FF] rounded-full py-1 px-3 text-5xl">?</span> You <br /> Probably Wonder.</h1>
+        <p className="text-[#010101] text-lg ">Frequently Asked Questions</p>
+        </div>
         <div className=" lg:flex grid  lg:spcae-y-0 space-y-4">
           <div className="text-left lg:w-1/2 w-full space-y-6 mr-5">
             <div className="mt-2 text-4xl font-bold text-black">
-              <span>Frequently Asked Questions</span>
+              <span>If you Can’t Find your <br /> Answer <br /> Send your Question </span>
             </div>
-            <div className="text-gray-400 mt-4">
-              We have compiled common questions to provide you with more
-              information and enhance your overall experience.
+            <div className="text-[#5236FF] mt-4">
+            help@rentfly.com
             </div>
            
           </div>

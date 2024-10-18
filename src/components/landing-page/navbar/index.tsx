@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import Logo from "../../../public/home-images/autoupscale-logo.png";
+import Logo from "../../../public/home-images/Rentfly-logo.png";
 import Link from "next/link";
 import Image from "next/image";
 import Button from "../button";
@@ -14,14 +14,10 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-24 py-3 lg:flex  xl:flex 2xl:flex justify-between custom-nvabr  hidden fixed top-0 left-0 w-full bg-[#5236FF] z-50 ${props?.bgColor}`} 
-        
+        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between ${props?.bgColor}`}
       >
-        <div>
-          <Link href={"/#home"}><Image className="res-width cursor-pointer" src={Logo} width={200} alt="" /></Link>
-        </div>
         <div className="menu">
-          <ul className="flex space-x-8 text-white text-sm justify-center items-center">
+          <ul className="flex space-x-8 text-[#151418] text-sm justify-center items-center mb-0">
             <li>
               <Link href={"/#intregation"}>Integrations</Link>
             </li>
@@ -41,24 +37,25 @@ const Navbar = (props: NavbarProps) => {
               {/* <Link href={"/#faqs"}>FAQs</Link> */}
             </li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
-            <div className="flex space-x-3">
-              <Button
-                buttonTitle="Login"
-                className="text-white"
-                buttonRoute={
-                  "https://app.autoupscale.com/login"
-                }
-              />
-              <Button
-                buttonTitle="Sign up"
-                className="text-white"
-                buttonRoute={
-                  "https://app.autoupscale.com/signup"
-                }
-              />
-            </div>
           </ul>
         </div>
+       
+          <div className="absolute left-1/2 transform -translate-x-1/2">
+            <Image className="res-width" src={Logo} width={200} alt="RentFLY" />
+          </div>
+          <div className="flex space-x-3 items-center">
+            <Button
+              buttonTitle="Login"
+              className=""
+              buttonRoute={"https://app.autoupscale.com/login"}
+            />
+            <Button
+              buttonTitle="Sign up"
+              className="text-white bg-[#5236FF] rounded-2xl"
+              buttonRoute={"https://app.autoupscale.com/signup"}
+            />
+          </div>
+      
       </nav>
       <nav className=" lg:hidden block">
         <div className="px-5 py-3 flex justify-between bg-[#5236FF]">

@@ -19,14 +19,14 @@ const   PaymentSubscription = () => {
   }, []);
 
   return (
-    <div className="pt-28" id="pricing">
+    <div className="box-bg-img">
+      <div className="container pt-28" id="pricing">
       <div className="text-center w-full space-y-6 mr-5">
-        <div className="mt-2 text-4xl font-bold text-black">
-          Chose Your Plan
+        <div className="mt-2 text-7xl font-bold text-[#151418]">
+        Simple, transparent pricing
         </div>
-        <div className="text-gray-400 my-4 text-[15px] font-[400]">
-          If you need more info about our pricing, please check{" "}
-          <span className="text-blue-500">Pricing Guidelines.</span>
+        <div className="text-[#151418] my-4 text-[18px] ">
+        Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere vel venenatis eu sit <br /> massa volutpat.
         </div>
       </div>
       <div className="w-full text-center my-5">
@@ -114,6 +114,7 @@ const   PaymentSubscription = () => {
           );
         })}
       </div>
+    </div>
     </div>
   );
 };

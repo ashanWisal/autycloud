@@ -1,8 +1,6 @@
-import { StaticImport } from "next/dist/shared/lib/get-img-props";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import React from "react";
 import { Check } from "react-bootstrap-icons";
-import { GiTick } from "react-icons/gi";
 import { AdvantagesColoumnEntity } from "../objectsFile/Coloumn";
 
 export interface AdvantagesProps {
@@ -24,51 +22,51 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
           </div>
           <div className="text-[#010101] mt-3">
             {Coloumn?.advantagesExplaination}
-            {!!Boolean(Coloumn?.additional1 || Coloumn?.additional2 || Coloumn?.additional3 || Coloumn?.advantagesPara) && (
-              <div className="extra-content mt-3">
+            <div className="extra-content mt-3">
+              {!!Coloumn?.additionals?.length &&
                 <ul className="list-disc">
-                  <li> {Coloumn?.additional1} </li>
-                  <li> {Coloumn?.additional2} </li>
-                  <li> {Coloumn?.additional3} </li>
+                  {Coloumn?.additionals?.map((v, i) => (
+                    <li key={i}> {v} </li>
+                  ))}
                 </ul>
-                <p>{Coloumn?.advantagesPara}</p>
-              </div>
-            )}
+              }
+              <p>{Coloumn?.advantagesPara}</p>
+            </div>
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
           <div className="flex mt-6">
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-              {Coloumn?.optionsOne}
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {Coloumn?.optionsOne}
               </div>
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-              {Coloumn?.optionsTwo}
+              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {Coloumn?.optionsTwo}
               </div>
             </div>
           </div>
           <div className="flex mt-2">
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-              {Coloumn?.optionsThree}
+              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {Coloumn?.optionsThree}
               </div>
             </div>
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-            <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-             {Coloumn?.optionsFour}
-             </div>
+              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {Coloumn?.optionsFour}
+              </div>
             </div>
           </div>
         </div>
         <div className=" w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0">
           {Coloumn?.advantagesImage && (
             <div className="p-4  rounded-2xl">
-            <Image className="w-100 " src={Coloumn?.advantagesImage} alt="" />
+              <Image className="w-100 " src={Coloumn?.advantagesImage} alt="" />
             </div>
           )}
         </div>

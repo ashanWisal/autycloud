@@ -5,8 +5,8 @@
 <g opacity="0.71" filter="url(#filter1_f_298_3582)">
 <circle cx="1436.5" cy="897.5" r="473.5" fill="#CAA5E3"/>
 </g>
-<circle cx="1167.5" cy="670.5" r="505" stroke="url(#paint0_linear_298_3582)" stroke-width="3"/>
-<circle cx="1167.5" cy="1380.5" r="505" stroke="url(#paint1_linear_298_3582)" stroke-width="3"/>
+<circle cx="1167.5" cy="670.5" r="505" stroke="url(#paint0_linear_298_3582)" strokeWidth="3"/>
+<circle cx="1167.5" cy="1380.5" r="505" stroke="url(#paint1_linear_298_3582)" strokeWidth="3"/>
 <defs>
 <filter id="filter0_f_298_3582" x="0" y="116" width="1795" height="1795" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>

@@ -37,45 +37,50 @@ const PaymentSubscription: React.FC = () => {
   ];
 
   return (
-    <div className="pt-28 w-full" id="pricing">
-      <div className="text-center w-full space-y-6 mr-5">
-        <div className="mt-2 text-4xl font-bold text-black">
-          Simple, transparent pricing
+    <div className="pt-28 w-full font-SFPRODISPLAYREGULAR" id="pricing">
+
+      <div className="flex flex-col box-bg-img items-center">
+        <div className="text-center w-full space-y-6 mr-5 ">
+          <div className="mt-8 text-7xl font-bold text-black ">
+            Simple, transparent pricing
+          </div>
+          <div className="text-gray-400 my-4 text-[15px] font-[400] ">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere
+            vel venenatis eu sit massa volutpat.{" "}
+          </div>
         </div>
-        <div className="text-gray-400 my-4 text-[15px] font-[400]">
-          Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere
-          vel venenatis eu sit massa volutpat.{" "}
+
+        {/* Toggle between Monthly and Yearly */}
+        <div className="w-full flex justify-center my-5">
+          <button
+            onClick={() => setShowPlans(true)}
+            className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
+              showPlans && "bg-[#dbdfe9]"
+            }`}
+          >
+            Monthly
+          </button>
+          <button
+            onClick={() => setShowPlans(false)}
+            className={`px-4 rounded-md text-gray-600 text-[15px] py-2  ${
+              !showPlans && "bg-[#dbdfe9]"
+            }`}
+          >
+            Yearly
+          </button>
         </div>
       </div>
 
-      {/* Toggle between Monthly and Yearly */}
-      <div className="w-full flex justify-center my-5">
-        <button
-          onClick={() => setShowPlans(true)}
-          className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
-            showPlans && "bg-[#dbdfe9]"
-          }`}
-        >
-          Monthly
-        </button>
-        <button
-          onClick={() => setShowPlans(false)}
-          className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
-            !showPlans && "bg-[#dbdfe9]"
-          }`}
-        >
-          Yearly
-        </button>
-      </div>
-
-      <div className="container mx-auto">
+      <div className="container mx-auto font-SFPRODISPLAYREGULAR">
         <table className="min-w-full border-collapse">
           <thead>
             <tr>
               <th className="text-left p-4 "></th>
               {payment?.map((plan, planIndex) => (
                 <th key={planIndex} className="text-center p-4">
-                  <h3 className=" font-bold text-[#151418] text-2xl">{plan.plan_name}</h3>
+                  <h3 className=" font-bold text-[#151418] text-2xl">
+                    {plan.plan_name}
+                  </h3>
                   <p className="text-[#151418] text-base">{plan.sub_line}</p>
                 </th>
               ))}
@@ -84,19 +89,19 @@ const PaymentSubscription: React.FC = () => {
               <th className="text-left p-4"></th>
               {payment?.map((plan, planIndex) => (
                 <th key={planIndex} className="text-center p-4">
-                 <div className="flex ">
-                 <p className="text-4xl font-bold text-[#5236FF] ">
-                 £{showPlans ? plan.price ?? 0 : (plan.price ?? 0) * 12}
-                  </p>
-                  <p className="text-base mt-3 text-[#151418]">
-                    {!showPlans ? "/Yearly" : "/Monthly"}
-                  </p>
-                 </div>
+                  <div className="flex ">
+                    <p className="text-4xl font-bold text-[#5236FF] ">
+                      £{showPlans ? plan.price ?? 0 : (plan.price ?? 0) * 12}
+                    </p>
+                    <p className="text-base mt-3 text-[#151418]">
+                      {!showPlans ? "/Yearly" : "/Monthly"}
+                    </p>
+                  </div>
                 </th>
               ))}
             </tr>
           </thead>
-          <tbody className="w-full">
+          <tbody className="w-full font-SFPRODISPLAYREGULAR">
             <tr className="w-full">
               <td className="text-left font-bold p-4 w-[30%] text-2xl">
                 What,s Included
@@ -133,7 +138,7 @@ const PaymentSubscription: React.FC = () => {
                     ) : (
                       <div className="flex justify-center items-center ">
                         {plan?.features?.includes(feature?.name) ? (
-                          <Check className="text-[#5236FF] " size={32} />
+                          <Check className="text-[#5236FF] " size={25} />
                         ) : (
                           <span>-</span>
                         )}
@@ -143,12 +148,12 @@ const PaymentSubscription: React.FC = () => {
                 ))}
               </tr>
             ))}
-            <tr className="w-full border-t">
+            <tr className="w-full border-t font-SFPRODISPLAYREGULAR">
               <td className="text-left p-4 w-[30%] text-white">------</td>
               {payment?.map((plan, planIndex) => (
                 <td key={planIndex} className="text-center p-4 w-[15%]">
                   <Link href="/">
-                  <button className="bg-[#F1EFFF] w-48 py-1 px-3 h-12 font-bold text-[#5236FF] rounded-lg mt-2 text-lg	">
+                    <button className="bg-[#F1EFFF] w-48 py-1 px-3 h-12 font-bold text-[#5236FF] rounded-lg mt-2 text-lg font	">
                       Select
                     </button>
                   </Link>

@@ -21,18 +21,18 @@ const Advantages = (props: AdvantagesProps) => {
   return (
     <>
       <div
-        className={`lg:flex  mt-5 lg:space-x-3 md:space-x-3  space-y-5 md:flex rounded-3xl shadow-custom  ${props?.className}`}
+        className={`lg:flex  mt-5 lg:space-x-3 md:space-x-3  space-y-5 md:flex rounded-3xl shadow-custom font-SFPRODISPLAYREGULAR ${props?.className}`}
       >
-        <div className="lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 ">
-          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold ">
+        <div className="lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 font-SFPRODISPLAYREGULAR">
+          <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold font-SFPRODISPLAYREGULAR ">
             {props?.advantagesTag}
           </div>
-          <div className="mt-2  lg:text-4xl text-3xl font-bold text-black">
+          <div className="mt-2  lg:text-4xl text-3xl font-bold text-black font-SFPRODISPLAYREGULAR">
             {props?.advantagesTitle}
           </div>
-          <div className="text-[#010101] mt-3">
+          <div className="text-[#010101] mt-3 font-SFPRODISPLAYREGULAR">
             {props?.advantagesExplaination}
-              <div className="extra-content mt-3">
+              <div className="extra-content mt-3 font-SFPRODISPLAYREGULAR">
                 {!!props?.additionals?.length &&
                 <ul className="list-disc">
                   {props?.additionals?.map((v, i) => (
@@ -44,14 +44,14 @@ const Advantages = (props: AdvantagesProps) => {
               </div>
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
-          <div className="flex mt-6">
+          <div className="flex mt-6 font-SFPRODISPLAYREGULAR">
             <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
               <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
               {props?.optionsOne}
               </div>
             </div>
-            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 font-SFPRODISPLAYREGULAR ">
             <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
               <Check className="text-blue-500 text-3xl inline-block" />
               {props?.optionsTwo}

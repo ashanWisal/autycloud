@@ -1,0 +1,35 @@
+import FluentCardOne from "../fluent-card/fluent-card-one/FluentCardOne";
+import Avatr from "../../../public/home-images/avtar-2.png";
+import Tony_avatar from "../../../public/home-images/Tony_avatar.svg";
+import Alizadeh_avatar from "../../../public/home-images/Alizadeh_avatar.svg";
+import fraanklin from "../../../public/home-images/fraanklin.svg";
+
+const ReasonCardTwo = (data: any) => {
+  return (
+    <div className="font-SFPRODISPLAYREGULAR p-5 rounded-2xl ">
+      <p className="font-bold text-2xl">{data?.heading} </p>
+      <p className="font-light textsm">
+        Lorem Ipsum is simply dummy text of the printing and typesetting
+        industry.
+      </p>
+      <FluentCardOne icon={Avatr} heading="Alizadeh" subheading="#123456789" />
+
+      <div className="my-5 flex w-full ml-20  ">
+        <FluentCardOne
+          heading="Tony Stark"
+          subheading="#123456789"
+          icon={Tony_avatar}
+        />
+      </div>
+      <div className=" ml-8">
+        <FluentCardOne
+          heading="Franklin"
+          subheading="#123456789"
+          icon={fraanklin}
+        />
+      </div>
+    </div>
+  );
+};
+
+export default ReasonCardTwo;

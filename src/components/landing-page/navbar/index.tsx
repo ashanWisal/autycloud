@@ -17,7 +17,7 @@ const Navbar = (props: NavbarProps) => {
         className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between ${props?.bgColor}`}
       >
         <div className="menu">
-          <ul className="flex space-x-8 text-[#151418] text-sm justify-center items-center mb-0">
+          <ul className="flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg font-SFPRODISPLAYREGULAR">
             <li>
               <Link href={"/#intregation"}>Integrations</Link>
             </li>
@@ -40,18 +40,18 @@ const Navbar = (props: NavbarProps) => {
           </ul>
         </div>
        
-          <div className="absolute left-1/2 transform -translate-x-1/2">
+          <div className="absolute left-1/2 transform -translate-x-1/2 ">
             <Image className="res-width" src={Logo} width={200} alt="RentFLY" />
           </div>
-          <div className="flex space-x-3 items-center">
+          <div className="flex space-x-3 items-center text-lg ">
             <Button
               buttonTitle="Login"
-              className=""
+              className=" font-light text-lg font-SFPRODISPLAYREGULAR "
               buttonRoute={"https://app.autoupscale.com/login"}
             />
             <Button
               buttonTitle="Sign up"
-              className="text-white bg-[#5236FF] rounded-2xl"
+              className="text-white bg-[#5236FF] rounded-2xl font-light text-lg font-SFPRODISPLAYREGULAR p-3"
               buttonRoute={"https://app.autoupscale.com/signup"}
             />
           </div>
@@ -107,7 +107,7 @@ const Navbar = (props: NavbarProps) => {
                 </li>
                 <Button
                   buttonTitle="Login"
-                  className="text-white"
+                  className="text-white "
                   buttonRoute={"https://app.autoupscale.com/login"}
                 />
                 <Button

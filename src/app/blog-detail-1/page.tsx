@@ -54,7 +54,7 @@ const BlogDetail1 = () => {
                 />
               </div>
             </div>
-            <div className="col-xxl-8 col-xl-10 offset-xxl-2 offset-xl-1">
+            <div className="col-xxl-8 col-xl-10 offset-xxl-2 offset-xl-1 font-SFPRODISPLAYREGULAR">
               <div className="blog-detail-content">
                 <p>Auto Upscale have witnessed a significant evolution in recent years, driven by technological advancements and changing consumer expectations. One pivotal element contributing to this evolution is the Auto Upscale . This software solution plays a crucial role in streamlining operations, enhancing customer experiences, and optimizing the overall efficiency of Auto Upscale. In this blog post, we will delve into the importance of a Auto Upscale and how it can benefit your car rental business.</p>
                 <Image

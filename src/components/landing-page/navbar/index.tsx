@@ -14,7 +14,7 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between ${props?.bgColor}`}
+        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full bg-[rgba(255,255,255,0.15)] shadow-custom backdrop-blur ${props?.bgColor}`}
       >
         <div className="menu">
           <ul className="flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg font-SFPRODISPLAYREGULAR">
@@ -43,10 +43,10 @@ const Navbar = (props: NavbarProps) => {
           <div className="absolute left-1/2 transform -translate-x-1/2 ">
             <Image className="res-width" src={Logo} width={200} alt="RentFLY" />
           </div>
-          <div className="flex space-x-3 items-center text-lg ">
+          <div className="flex space-x-3 items-center font-SFPRODISPLAYREGULAR">
             <Button
               buttonTitle="Login"
-              className=" font-light text-lg font-SFPRODISPLAYREGULAR "
+              className=" font-light text-lg  "
               buttonRoute={"https://app.autoupscale.com/login"}
             />
             <Button

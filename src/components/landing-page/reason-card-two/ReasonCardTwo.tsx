@@ -9,8 +9,7 @@ const ReasonCardTwo = (data: any) => {
     <div className="font-SFPRODISPLAYREGULAR p-5 rounded-2xl ">
       <p className="font-bold text-2xl">{data?.heading} </p>
       <p className="font-light textsm">
-        Lorem Ipsum is simply dummy text of the printing and typesetting
-        industry.
+      We ensure smooth and efficient management, streamlining processes  for optimal productivity <br />and  control.
       </p>
       <FluentCardOne icon={Avatr} heading="Alizadeh" subheading="#123456789" />
 

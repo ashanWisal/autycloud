@@ -1,3 +1,4 @@
+
 import React from "react";
 import Advantages from "../advantages";
 import AdvantagesColum from "../advantagesColum";
@@ -67,10 +68,7 @@ const WhyRentfly = () => {
             </div>
             <div className=" mt-2">
               <p className="text-lg font-SFPRODISPLAYREGULAR text-[#010101] mt-3">
-                Lorem Ipsum is simply dummy text of the printing and typesetting
-                industry. Lorem Ipsum has been the industry,s standard dummy{" "}
-                <br /> text ever since the 1500s, when an unknown printer took a
-                galley of type and scrambled it to make a type specimen book.
+              Choosing RentFLY ensures a seamless and affordable travel experience, tailored to your needs. Whether you,re looking for short-term rentals or long-term solutions, we prioritize flexibility, comfort, and convenience. With years of industry experience, RentFLY offers reliable services, transparent pricing, and 24/7 customer support, ensuring you have peace of mind wherever you go.
               </p>
             </div>
           </div>
@@ -91,7 +89,7 @@ const WhyRentfly = () => {
                Embedded analytics      
                "
           />
-          <div className="flex space-x-6 font-SFPRODISPLAYREGULAR">
+          <div className="flex space-x-6 font-SFPRODISPLAYREGULAR ">
             <div className="w-[50%] ">
               <div className="bg-[#ffffff] box-bg-img">
                 <AdvantagesColum
@@ -113,7 +111,7 @@ const WhyRentfly = () => {
               <div className="bg-[#ffffff] box-bg-img shadow-custom">
                 <AdvantagesColum
                   Coloumn={{
-                    advantagesTitle: "Seamless Rate Management",
+                    advantagesTitle: "Seamless Rate Management ",
                     advantagesExplaination:
                       "Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more.",
                     advantagesImage: Dashboardcardtwo,
@@ -122,6 +120,7 @@ const WhyRentfly = () => {
                     optionsThree: "Hourly",
                     optionsFour: "Monthly",
                   }}
+
                 />
               </div>
             </div>
@@ -151,7 +150,7 @@ const WhyRentfly = () => {
             <div className="w-[50%] ">
               <AdvantagesColum
                 Coloumn={{
-                  advantagesTitle: "Seamless Rate Management",
+                  advantagesTitle: "Seamless Rate Management ",
                   advantagesExplaination:
                     "Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more.",
                   advantagesImage: Dashboardcardfour,

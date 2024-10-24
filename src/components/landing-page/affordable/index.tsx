@@ -13,20 +13,19 @@ const Affordable = () => {
               Boost Your Business by 80% with RentFLY – Affordable, <br />{" "}
               Efficient Car Rental Solutions!
             </h1>
-            <div className="text-sm text-[#010101] mt-2 lg:mx-0 mx-3 font-SFPRODISPLAYREGULAR">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry. Lorem Ipsum has been the industry,s standard <br />{" "}
+            <div className="text-lg text-[#010101] mt-2 lg:mx-0 mx-3 font-SFPRODISPLAYREGULAR items-center justify-center mr-5">
+            Take your car rental business to new heights with RentFLY! affordable, cutting-edge solution boosts efficiency by 80%,<br></br> helping you maximize profits effortlessly. Join us and experience smarter, faster, and more effective rental management today! <br />{" "}
               dummy text ever since the 1500s,
             </div>
-            <div className="mt-8 mb-16">
+            <div className="mt-8 mb-16 font-SFPRODISPLAYREGULAR">
             <ButtonLink
-                  className="bg-[#5236FF] rounded-lg text-white text-lg font-SFPRODISPLAYREGULAR"
-                  buttonTitle="Start Free Trial"
+                  className="bg-[#5236FF] rounded-2xl text-white !text-xl	"
+                  buttonTitle="Start Free Trial "
                   buttonRoute={"https://app.autoupscale.com/signup"}
                   icon={ArrowIcon}
                 />
                 <ButtonLink
-                  className="bg-[#15192C] rounded-lg text-white ml-4 "
+                  className="bg-[#15192C] rounded-2xl text-white ml-4 !text-xl "
                   buttonTitle="Get Demo"
                   buttonRoute={"https://app.autoupscale.com/signup"}
                   icon={PlayIcon}

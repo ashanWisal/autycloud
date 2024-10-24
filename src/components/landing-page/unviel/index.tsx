@@ -15,7 +15,8 @@ const Unveil = () => {
   return (
     <div
       className=" pb-10 bg-[#F8F9FD] unviel-bg font-SFPRODISPLAYREGULAR"
-      id="testomonial" >
+      id="testomonial"
+    >
       <div className=" flex items-center justify-center ">
         <div className="py-10 text-center text-7xl font-bold text-black">
           <div className="flex justify-between w-full">
@@ -42,38 +43,39 @@ const Unveil = () => {
       </div>
       <div
         className="  lg:flex lg:space-x-6  grid grid-cols-1 font-SFPRODISPLAYREGULAR mt-11"
-        id="testomonial">
+        id="testomonial"
+      >
         <Testimnoials
           TestimnoialImage={Avtar}
-          TestimnoialHeading="Justin Gills"
-          TestimnoialSubHeading="@justin "
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading="Jonathan Harris "
+          TestimnoialSubHeading="@jharris "
+          TestimonialComment="RentFLY’s intuitive, user-friendly interface is impressive. Navigating through the platform is effortless, and the responsiveness is outstanding. Adding more options for personalizing the experience would make it even better."
         />
         <Testimnoials
           TestimnoialImage={AvtarTwo}
-          TestimnoialHeading="Margaret"
-          TestimnoialSubHeading="@Margaret"
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading="Sarah Mitchell"
+          TestimnoialSubHeading="@smitchell"
+          TestimonialComment="My experience with RentFLY has been excellent. The layout is clean and efficient, which helps me stay productive. While the platform is already smooth, streamlining the content creation process would be a welcome enhancement."
         />
         <Testimnoials
           TestimnoialImage={AvtarThree}
-          TestimnoialHeading="Leon Edwards"
-          TestimnoialSubHeading="@edwards "
+          TestimnoialHeading=" David Chen"
+          TestimnoialSubHeading="@davidc "
           TestimonialComment="
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."/>
+                RentFLY delivers reliable functionality and meets all of my expectations. However, improving the design to be more intuitive for less tech-savvy users would make it even more accessible to a broader audience."
+        />
         <Testimnoials
           TestimnoialImage={AvtarTwo}
-          TestimnoialHeading="Margaret"
-          TestimnoialSubHeading="@Margaret"
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading="Emily Wright"
+          TestimnoialSubHeading="@emilyw"
+          TestimonialComment="The platform continues to perform exceptionally well in terms of stability and responsiveness. Although there are some repetitive elements, I’m pleased with the overall consistency and look forward to future updates."
         />
         <Testimnoials
           TestimnoialImage={AvtarThree}
-          TestimnoialHeading="Leon Edwards"
-          TestimnoialSubHeading="@edwards "
+          TestimnoialHeading="Jessica Lee"
+          TestimnoialSubHeading="@jessical "
           TestimonialComment="
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s...
-
+                As a frequent user, I’m impressed with the consistent updates and improvements RentFLY offers. For someone managing multiple projects, having more advanced tools would elevate the platform’s usefulness significantly.
                "
         />
       </div>
@@ -83,39 +85,35 @@ const Unveil = () => {
       >
         <Testimnoials
           TestimnoialImage={Avtar}
-          TestimnoialHeading="Justin Gills"
-          TestimnoialSubHeading="@justin "
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading="Michael Davis "
+          TestimnoialSubHeading="@miked "
+          TestimonialComment="RentFLY makes it easy to keep my tasks organized, but certain areas of the dashboard could benefit from a cleaner, more streamlined design. Simplifying these sections would greatly enhance the user experience."
         />
         <Testimnoials
           TestimnoialImage={AvtarTwo}
-          TestimnoialHeading="Margaret"
-          TestimnoialSubHeading="@Margaret"
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading=" Rachel Scott "
+          TestimnoialSubHeading="@rachelsc"
+          TestimonialComment="I appreciate RentFLY’s flexibility and how seamlessly it operates. Introducing more dynamic features would add variety and create a unique experience with each use, which I believe would appeal to many users."
         />
         <Testimnoials
           TestimnoialImage={AvtarThree}
-          TestimnoialHeading="Leon Edwards"
-          TestimnoialSubHeading="@edwards "
+          TestimnoialHeading="Daniel King"
+          TestimnoialSubHeading="@danielk "
           TestimonialComment="
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s...
-
-               "
+               The platform’s performance is consistently reliable and fast, which is crucial for my work. That said, I’d love to see more creative resources and templates available to enrich the content design experience. "
         />
         <Testimnoials
           TestimnoialImage={AvtarTwo}
-          TestimnoialHeading="Margaret"
-          TestimnoialSubHeading="@Margaret"
-          TestimonialComment="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s..."
+          TestimnoialHeading="Olivia Carter "
+          TestimnoialSubHeading="oliviac"
+          TestimonialComment="My time with RentFLY has been mostly positive. Although I’ve experienced a few moments of confusion navigating certain options, the excellent support team has always been quick to assist me."
         />
         <Testimnoials
           TestimnoialImage={AvtarThree}
-          TestimnoialHeading="Leon Edwards"
-          TestimnoialSubHeading="@edwards "
+          TestimnoialHeading="Christopher Evans"
+          TestimnoialSubHeading="@cevans"
           TestimonialComment="
-                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s...
-
-               "
+               I’m highly satisfied with RentFLY’s modern design and powerful features. Adding more personalization options would further enhance the user experience, making it feel truly tailored to individual needs."
         />
       </div>
     </div>

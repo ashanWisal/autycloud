@@ -40,13 +40,12 @@ const PaymentSubscription: React.FC = () => {
     <div className="pt-28 w-full font-SFPRODISPLAYREGULAR" id="pricing">
 
       <div className="flex flex-col box-bg-img items-center">
-        <div className="text-center w-full space-y-6 mr-5 ">
+        <div className="text-center w-full space-y-6 mr-5  ">
           <div className="mt-8 text-7xl font-bold text-black ">
             Simple, transparent pricing
           </div>
-          <div className="text-gray-400 my-4 text-[15px] font-[400] ">
-            Lorem ipsum dolor sit amet consectetur adipiscing elit dolor posuere
-            vel venenatis eu sit massa volutpat.{" "}
+          <div className="text-gray-400 my-4 text-lg font-[400] ">
+          Enjoy straightforward pricing with no hidden fees. At RentFLY, we prioritize transparency, ensuring you get<br /> exactly what you pay for—no surprises, just great value for your car rental needs.{" "}
           </div>
         </div>
 

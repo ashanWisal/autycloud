@@ -27,7 +27,7 @@
   border-bottom: 0px !important;
 }
 
-/* h1,
+h1,
 h2,
 h3,
 h4,
@@ -36,16 +36,16 @@ h6,
 p {
   font-size: 16px;
   font-weight: 400;
-  font-family: "Poppins", sans-serif !important;
+  font-family: "SFPRO", sans-serif !important;
 }
 
 div {
-  font-family: "Poppins", sans-serif !important;
+  font-family: "SFPRO", sans-serif !important;
 }
 
 span {
-  font-family: "Poppins", sans-serif !important;
-} */
+  font-family: "SFPRO", sans-serif !important;
+}
 .payment-card:hover button {
   background-color: #2563eb;
   color: white;

@@ -6,6 +6,8 @@ import Twitter from "../../../public/home-images/twitter.svg";
 import Instagram from "../../../public/home-images/instagram.svg";
 import Telegram from "../../../public/home-images/telegram.svg";
 import Link from "next/link";
+import Logo from "../../../public/home-images/Rentfly-logo.png";
+import Rent_logo from "../../../public/home-images/Rent_logo.png"
 const Footer = () => {
   return (
     <>
@@ -13,7 +15,7 @@ const Footer = () => {
         <div className="lg:mx-40 mx-8 ml-40 pl-8 ">
           <div className="lg:flex lg:space-y-0 space-y-5 ">
             <div className="lg:w-1/2 ">
-              <Link href={"/#home"}><Image src={FooterLogo} width={220} alt="" className="cursor-pointer" /></Link>
+              <Link href={"/#home"}><Image src={Rent_logo} width={220} alt="" className="cursor-pointer" /></Link>
               <div className="mt-4 text-gray-400 ">
                 Are you an employer? Give your teams freedom and choice. Our
                 simple subscription gives businesses a way to create a flexible,

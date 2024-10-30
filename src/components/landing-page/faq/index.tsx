@@ -7,29 +7,37 @@ const Faq = () => {
   return (
     <>
       <div className="container pt-28 font-SFPRODISPLAYREGULAR" id="faqs">
-        <div className="text-center mb-6">
-          <h1 className=" text-[#151418] text-7xl font-bold font-SFPRODISPLAYREGULAR ">
-            Things,{" "}
-            <span className="text-white bg-[#5236FF] rounded-full py-1 px-3 text-5xl ">
-              ?
-            </span>{" "}
-            You <br /> Probably Wonder.
-          </h1>
-          <p className="text-[#010101] text-lg font-SFPRODISPLAYREGULAR mt-3">
-            Frequently Asked Questions
-          </p>
-        </div>
+      <div className="text-center mb-6">
+  <h1 className="text-[#151418] text-4xl md:text-7xl font-bold font-SFPRODISPLAYREGULAR">
+    Things,{" "}
+    <span className="text-white bg-[#5236FF] rounded-full py-1 px-3 text-3xl md:text-5xl">
+      ?
+    </span>{" "}
+    You <br className="hidden md:block" /> Probably Wonder.
+  </h1>
+  <p className="text-[#010101] text-base md:text-lg font-SFPRODISPLAYREGULAR mt-3">
+    Frequently Asked Questions
+  </p>
+</div>
+
         <div className=" lg:flex grid  lg:spcae-y-0 space-y-4 font-SFPRODISPLAYREGULAR">
-          <div className="text-left lg:w-1/2 w-full space-y-6 mr-5">
-            <div className="mt-2 text-4xl font-bold text-black">
-              <span>
-                If you Can’t Find your <br /> Answer <br /> Send your Question{" "}
-              </span>
-            </div>
-            <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR">
-              help@rentfly.com
-            </div>
-          </div>
+        <div className="text-left lg:w-1/2 w-full space-y-6 mr-5">
+  <div className="mt-2 text-4xl font-bold text-black text-center">
+    <span className="block">
+      If you Can’t Find your
+    </span>
+    <span className="block">
+      Answer
+    </span>
+    <span className="block">
+      Send your Question{" "}
+    </span>
+  </div>
+  <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR text-center">
+    help@rentfly.com
+  </div>
+</div>
+
 
           <div className=" faq-section lg:w-1/2 w-full font-SFPRODISPLAYREGULAR h-72">
             <Accordion defaultActiveKey="0" flush className="space-y-3">

@@ -34,29 +34,29 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
             </div>
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
-          <div className="flex mt-6">
-            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+          <div className="flex mt-6 flex-col sm:flex-row">
+            <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
                 <Check className="text-blue-500 text-3xl inline-block" />
                 {Coloumn?.optionsOne}
               </div>
             </div>
-            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+            <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
                 <Check className="text-blue-500 text-3xl inline-block" />
                 {Coloumn?.optionsTwo}
               </div>
             </div>
           </div>
-          <div className="flex mt-2">
-            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+          <div className="flex mt-2 flex-col sm:flex-row">
+            <div className="w-full sm:w-1/2  flex items-center text-sm font-semibold text-gray-700 ">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
                 <Check className="text-blue-500 text-3xl inline-block" />
                 {Coloumn?.optionsThree}
               </div>
             </div>
-            <div className="w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-              <div className="bg-[#F1EFFF] py-2 px-3 rounded-full">
+            <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
                 <Check className="text-blue-500 text-3xl inline-block" />
                 {Coloumn?.optionsFour}
               </div>

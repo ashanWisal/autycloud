@@ -13,7 +13,7 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
       <div
         className={` lg:flex flex-col mt-5 lg:space-x-3 md:space-x-3 py-4 space-y-5 md:flex rounded-3xl shadow-custom h-[800px] font-SFPRODISPLAYREGULAR ${Coloumn?.className}`}
       >
-        <div className=" w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 lg:mt-0 font-SFPRODISPLAYREGULAR  ">
+        <div className=" w-full ml-6 lg:px-5 xl:px-5 2xl:px-5 px-3 lg:mt-0 font-SFPRO  ">
           <div className=" bg-[#ebecff] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold font-SFPRODISPLAYREGULAR ">
             {Coloumn?.advantagesTag}
           </div>

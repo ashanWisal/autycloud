@@ -14,12 +14,12 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full bg-[rgba(255,255,255,0.15)] shadow-custom backdrop-blur ${props?.bgColor}`}
+        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full bg-[rgba(255,255,255,0.15)] shadow-custom backdrop-blur  ${props?.bgColor}`}
       >
         <div className="menu hidden sm:hidden md:block">
           <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg font-SFPRO">
             <li>
-              <Link href={"/#intregation"}>Integrations</Link>
+              <Link href={"/#home"}>Home</Link>
             </li>
             <li>
               <Link href={"/#features"}>Features</Link>
@@ -28,10 +28,10 @@ const Navbar = (props: NavbarProps) => {
               <Link href={"/#pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"/#services"}>Services</Link>
+              <Link href={"/#testimonial"}>Testimonial</Link>
             </li>
             <li>
-              <Link href={"/#testomonial"}>Testomonial</Link>
+              <Link href={"/#ContactUs"}>Contact Us</Link>
             </li>
             <li>
               {/* <Link href={"/#faqs"}>FAQs</Link> */}
@@ -40,8 +40,8 @@ const Navbar = (props: NavbarProps) => {
           </ul>
         </div>
        
-          <div className="absolute left-1/2 transform -translate-x-1/2 hidden md:block ">
-            <Image className="res-width" src={Logo} width={200} alt="RentFLY" />
+          <div className=" absolute left-1/2 transform -translate-x-1/2  hidden md:block  ">
+            <Image className="res-width " src={Logo} width={200} alt="RentFLY" />
           </div>
           <div className=" space-x-3 items-center font-SFPRO hidden sm:block">
             <Button

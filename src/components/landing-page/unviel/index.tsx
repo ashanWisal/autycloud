@@ -19,19 +19,21 @@ const Unveil = () => {
     >
       <div className=" flex items-center justify-center ">
         <div className="py-10 text-center text-7xl font-bold text-black">
-          <div className="flex justify-between w-full">
-            <div className="h-40 w-52	">
+          <div className="hidden sm:flex justify-between w-full">
+            <div className="h-40 w-52">
               <Image src={sophia_frank} alt="sophia_frank" />
             </div>
-            <div className="h-40 w-52 mt-5 ">
-              <Image src={scarlet_john} alt="sophia_frank" />
+            <div className="h-40 w-52 mt-5">
+              <Image src={scarlet_john} alt="scarlet_john" />
             </div>
           </div>
-          <span className="">
-            Unveil the Companies <br /> embark On A Journey Of Growth <br />
+
+          <span className="text-5xl md:text-5xl lg:text-7xl">
+            Unveil the Companies <br className="hidden sm:inline" /> embark On A
+            Journey Of Growth <br className="hidden sm:inline" />
             With RentFLY hh.
           </span>
-          <div className="flex justify-between w-full">
+          <div className="hidden sm:flex justify-between w-full ">
             <div className="h-40 w-60">
               <Image src={camelia_clark} alt="sophia_frank" />
             </div>
@@ -42,13 +44,13 @@ const Unveil = () => {
         </div>
       </div>
       <div
-        className="  lg:flex lg:space-x-6  grid grid-cols-1 font-SFPRODISPLAYREGULAR mt-11"
-        id="testomonial"
+        className="flex flex-col lg:flex-row lg:space-x-6 font-SFPRO justify-center items-center mt-11"
+        id="testimonial"
       >
         <Testimnoials
           TestimnoialImage={Avtar}
-          TestimnoialHeading="Jonathan Harris "
-          TestimnoialSubHeading="@jharris "
+          TestimnoialHeading="Jonathan Harris"
+          TestimnoialSubHeading="@jharris"
           TestimonialComment="RentFLY’s intuitive, user-friendly interface is impressive. Navigating through the platform is effortless, and the responsiveness is outstanding. Adding more options for personalizing the experience would make it even better."
         />
         <Testimnoials
@@ -59,10 +61,9 @@ const Unveil = () => {
         />
         <Testimnoials
           TestimnoialImage={AvtarThree}
-          TestimnoialHeading=" David Chen"
-          TestimnoialSubHeading="@davidc "
-          TestimonialComment="
-                RentFLY delivers reliable functionality and meets all of my expectations. However, improving the design to be more intuitive for less tech-savvy users would make it even more accessible to a broader audience."
+          TestimnoialHeading="David Chen"
+          TestimnoialSubHeading="@davidc"
+          TestimonialComment="RentFLY delivers reliable functionality and meets all of my expectations. However, improving the design to be more intuitive for less tech-savvy users would make it even more accessible to a broader audience."
         />
         <Testimnoials
           TestimnoialImage={AvtarTwo}
@@ -73,14 +74,13 @@ const Unveil = () => {
         <Testimnoials
           TestimnoialImage={AvtarThree}
           TestimnoialHeading="Jessica Lee"
-          TestimnoialSubHeading="@jessical "
-          TestimonialComment="
-                As a frequent user, I’m impressed with the consistent updates and improvements RentFLY offers. For someone managing multiple projects, having more advanced tools would elevate the platform’s usefulness significantly.
-               "
+          TestimnoialSubHeading="@jessical"
+          TestimonialComment="As a frequent user, I’m impressed with the consistent updates and improvements RentFLY offers. For someone managing multiple projects, having more advanced tools would elevate the platform’s usefulness significantly."
         />
       </div>
+
       <div
-        className="  lg:flex lg:space-x-6 ml-6 mt-5 grid grid-cols-1 "
+        className=" flex flex-col lg:flex-row lg:space-x-6 font-SFPRO justify-center items-center mt-11 "
         id="testomonial"
       >
         <Testimnoials

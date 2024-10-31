@@ -23,7 +23,7 @@ const Advantages = (props: AdvantagesProps) => {
       <div
         className={`bg-white rounded-3xl box-bg-img lg:flex mt-5 space-y-5 shadow-custom font-SFPRO ${props?.className}`}
       >
-        <div className="lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 font-SFPRODISPLAYREGULAR">
+        <div className=" ml-6 lg:w-1/2 md:w-1/2 w-full  lg:px-5 xl:px-5 2xl:px-5 px-3 mt-5 lg:mt-0 font-SFPRODISPLAYREGULAR">
           <div className=" bg-[#e11abab] text-[#5236FF] inline-block text-sx rounded-xl px-3 font-semibold font-SFPRODISPLAYREGULAR ">
             {props?.advantagesTag}
           </div>

@@ -36,7 +36,7 @@ const Unveil = () => {
             </div>
           </div>
 
-          <span className="text-5xl md:text-5xl lg:text-7xl">
+          <span className="font-bold text-center text-4xl sm:text-5xl  lg:text-[80px] text-[#151418]">
             Unveil the Companies <br className="hidden sm:inline" /> embark On A
             Journey Of Growth <br className="hidden sm:inline" />
             With RentFLY.

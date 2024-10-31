@@ -14,7 +14,11 @@ import Emily from "../../../public/home-images/Emily .svg"
 import Jessica from "../../../public/home-images/Jessica .svg"
 import Jonathan from "../../../public/home-images/Jonathan .svg"
 import Sarah from "../../../public/home-images/Sarah .svg"
-
+import davd from "../../../public/home-images/davd.svg"
+import jasicaa from "../../../public/home-images/jasicaa.svg"
+import saraa from "../../../public/home-images/saraa.svg"
+import devis from "../../../public/home-images/devis.svg"
+import evans from "../../../public/home-images/evans.svg"
 const Unveil = () => {
   return (
     <div
@@ -35,7 +39,7 @@ const Unveil = () => {
           <span className="text-5xl md:text-5xl lg:text-7xl">
             Unveil the Companies <br className="hidden sm:inline" /> embark On A
             Journey Of Growth <br className="hidden sm:inline" />
-            With RentFLY hh.
+            With RentFLY.
           </span>
           <div className="hidden sm:flex justify-between w-full ">
             <div className="h-40 w-60">
@@ -58,13 +62,13 @@ const Unveil = () => {
           TestimonialComment="RentFLY’s intuitive, user-friendly interface is impressive. Navigating through the platform is effortless, and the responsiveness is outstanding. Adding more options for personalizing the experience would make it even better."
         />
         <Testimnoials
-          TestimnoialImage={Sarah }
+          TestimnoialImage={saraa }
           TestimnoialHeading="Sarah Mitchell"
           TestimnoialSubHeading="@smitchell"
           TestimonialComment="My experience with RentFLY has been excellent. The layout is clean and efficient, which helps me stay productive. While the platform is already smooth, streamlining the content creation process would be a welcome enhancement."
         />
         <Testimnoials
-          TestimnoialImage={Jonathan}
+          TestimnoialImage={davd}
           TestimnoialHeading="David Chen"
           TestimnoialSubHeading="@davidc"
           TestimonialComment="RentFLY delivers reliable functionality and meets all of my expectations. However, improving the design to be more intuitive for less tech-savvy users would make it even more accessible to a broader audience."
@@ -76,7 +80,7 @@ const Unveil = () => {
           TestimonialComment="The platform continues to perform exceptionally well in terms of stability and responsiveness. Although there are some repetitive elements, I’m pleased with the overall consistency and look forward to future updates."
         />
         <Testimnoials
-          TestimnoialImage={Jessica}
+          TestimnoialImage={jasicaa}
           TestimnoialHeading="Jessica Lee"
           TestimnoialSubHeading="@jessical"
           TestimonialComment="As a frequent user, I’m impressed with the consistent updates and improvements RentFLY offers. For someone managing multiple projects, having more advanced tools would elevate the platform’s usefulness significantly."
@@ -87,7 +91,7 @@ const Unveil = () => {
         className=" flex flex-col lg:flex-row lg:space-x-6 font-SFPRO justify-center items-center mt-11 "
         id="testomonial"
       >
-        <Testimnoials
+        {/* <Testimnoials
           TestimnoialImage={Jonathan}
           TestimnoialHeading="Michael Davis "
           TestimnoialSubHeading="@miked "
@@ -98,7 +102,22 @@ const Unveil = () => {
           TestimnoialHeading=" Rachel Scott "
           TestimnoialSubHeading="@rachelsc"
           TestimonialComment="I appreciate RentFLY’s flexibility and how seamlessly it operates. Introducing more dynamic features would add variety and create a unique experience with each use, which I believe would appeal to many users."
+        /> */}
+
+<Testimnoials
+          TestimnoialImage={devis}
+          TestimnoialHeading="Michael Davis"
+          TestimnoialSubHeading="@miked "
+          TestimonialComment="
+               The platform’s performance is consistently reliable and fast, which is crucial for my work. That said, I’d love to see more creative resources and templates available to enrich the content design experience. "
         />
+        <Testimnoials
+          TestimnoialImage={Sarah}
+          TestimnoialHeading="Rachel Scott "
+          TestimnoialSubHeading="@rachelsc"
+          TestimonialComment="My time with RentFLY has been mostly positive. Although I’ve experienced a few moments of confusion navigating certain options, the excellent support team has always been quick to assist me."
+        />
+
         <Testimnoials
           TestimnoialImage={Jonathan}
           TestimnoialHeading="Daniel King"
@@ -113,7 +132,7 @@ const Unveil = () => {
           TestimonialComment="My time with RentFLY has been mostly positive. Although I’ve experienced a few moments of confusion navigating certain options, the excellent support team has always been quick to assist me."
         />
         <Testimnoials
-          TestimnoialImage={Jonathan}
+          TestimnoialImage={evans}
           TestimnoialHeading="Christopher Evans"
           TestimnoialSubHeading="@cevans"
           TestimonialComment="

@@ -11,8 +11,8 @@ const ReasonCardOne = (data: any) => {
         height={900}
       />
       <div className="font-SFPRODISPLAYREGULAR ">
-        <p className="font-bold text-2xl">{data?.heading}</p>
-        <p className="font-light text-sm mr-16">{data?.subheading}</p>
+        <p className="font-bold text-2xl mb-1">{data?.heading}</p>
+        <p className="font-light text-sm mr-16 mb-0">{data?.subheading}</p>
       </div>
     </div>
   );

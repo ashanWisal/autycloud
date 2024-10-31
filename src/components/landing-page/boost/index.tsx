@@ -3,11 +3,11 @@ import Image from "next/image";
 import DashboardImage from "../../../public/home-images/dashboard-img-1.svg";
 import { ArrowIcon, PlayIcon } from "../../../../svg";
 import ButtonLink from "../button";
-
+import BoostImg from "../../../public/home-images/BoostImg.png"
 const Boost = () => {
   return (
     <div className="mx-3 lg:mx-5 bg-white py-32">
-      <div className="container bg-[#F1EFFF] rounded-[32px] flex flex-col lg:flex-row">
+      <div className="container bg-[#F1EFFF] rounded-[32px] flex flex-col lg:flex-row p-0">
         <div className=" w-full lg:w-[60%] p-[10px] lg:!p-10">
           <h1 className="text-4xl lg:text-5xl text-[#010101] font-SFPRO  ">
             Boost Your Business by 80% with RentFLY – Affordable, Efficient Car
@@ -33,12 +33,12 @@ const Boost = () => {
             />
           </div>
         </div>
-        <div className="w-full lg:w-[40%] flex justify-center lg:justify-end items-end mt-8 lg:mt-0">
+        <div className="w-full lg:w-[55%] flex justify-end lg:justify-end items-end mt-8 lg:mt-0">
           <Image
-            src={DashboardImage}
+            src={BoostImg}
             width={800}
             alt="DashboardImage"
-            className="shadow-white border-[1px] border-[#b5b6bb42] shadow-xl rounded-xl"
+            className=" border-[#b5b6bb42] "
           />
         </div>
       </div>

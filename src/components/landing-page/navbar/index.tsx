@@ -14,7 +14,7 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full bg-[rgba(255,255,255,0.15)] shadow-custom backdrop-blur  ${props?.bgColor}`}
+        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full shadow-custom sm:backdrop-blur   ${props?.bgColor}`}
       >
         <div className="menu hidden sm:hidden md:block">
           <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg font-SFPRO">

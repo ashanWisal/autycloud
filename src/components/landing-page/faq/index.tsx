@@ -33,7 +33,7 @@ const Faq = () => {
       Send your Question{" "}
     </span>
   </div>
-  <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR text-center">
+  <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR text-center cursor-pointer">
     help@rentfly.com
   </div>
 </div>

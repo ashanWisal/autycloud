@@ -63,7 +63,7 @@ const WhyRentfly = () => {
               advantagesExplaination:
                 "Our cutting-edge and flexible pricing system makes it incredibly simple to handle rental rates. For instance, you can easily establish and adjust rates based on timeframes, vehicle types, categories, or any other specific requirements you may have, and much more.",
               advantagesImage: Dashboardcardtwo,
-              optionsOne: "Set your own price",
+              optionsOne: "Set your own price ",
               optionsTwo: "Custom",
               optionsThree: "Hourly",
               optionsFour: "Monthly",
@@ -86,8 +86,8 @@ const WhyRentfly = () => {
       />
     </div>
 
-    <div className="flex flex-col sm:flex-row justify-between space-y-6 sm:space-y-0 sm:space-x-6 font-SFPRO">
-      <div className="w-full sm:w-1/2">
+    <div className="  flex flex-col sm:flex-row justify-between space-y-6 sm:space-y-0 sm:space-x-6 font-SFPRO">
+      <div className=" w-full sm:w-1/2">
         <AdvantagesColum
           Coloumn={{
             advantagesTitle: "Seamless Rate Management",

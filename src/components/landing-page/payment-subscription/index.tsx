@@ -40,7 +40,7 @@ const PaymentSubscription: React.FC = () => {
     <div className=" w-full font-SFPRO" id="pricing">
       <div className="flex flex-col box-bg-img items-center">
         <div className="text-center w-full space-y-6 mr-5">
-          <div className="mt-28 text-4xl md:text-5xl lg:text-7xl font-bold text-black">
+          <div className="mt-32 text-4xl md:text-5xl lg:text-7xl font-bold text-black">
             Simple, transparent pricing
           </div>
           <div className="text-[#151418] my-4 text-base md:text-lg font-[400] px-4 md:px-8">

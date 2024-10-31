@@ -7,7 +7,7 @@ import fraanklin from "../../../public/home-images/fraanklin.svg";
 const ReasonCardTwo = (data: any) => {
   return (
     <div className="font-SFPRO p-3 sm:p-5 rounded-2xl">
-    <p className="font-bold text-xl sm:text-2xl">{data?.heading}</p>
+    <p className="font-bold text-xl sm:text-2xl mb-1">{data?.heading}</p>
     <p className="font-light text-sm sm:text-base">
       We ensure smooth and efficient management, streamlining processes for optimal productivity <br /> and control.
     </p>

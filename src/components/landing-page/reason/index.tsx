@@ -13,13 +13,13 @@ const Reason = () => {
       </h1>
       <div className="container mx-auto mt-16">
         <div className="flex flex-wrap gap-6 my-4 w-full">
-          <div className="w-full lg:w-[59%] box-bg-img shadow-custom p-2 bg-white mb-0 rounded-2xl">
+          <div className="w-full lg:w-[58%] box-bg-img shadow-custom p-2 bg-white mb-0 rounded-2xl">
             <ReasonCardeOne
               heading="Seamless Contract Management "
               subheading="We streamline contract management to ensure smooth handling, from creation to execution, with full transparency and control."
             />
           </div>
-          <div className="w-full lg:w-[39%] bg-white rounded-2xl box-bg-img shadow-custom">
+          <div className="w-full lg:w-[38%] bg-white rounded-2xl box-bg-img shadow-custom">
             <ReasonCardTwo heading="Fluent Management" />
           </div>
         </div>
@@ -36,15 +36,16 @@ const Reason = () => {
         </div>
       </div> */}
 
-        <div className="flex flex-wrap gap-6 my-4 w-full flex-row-reverse">
-          <div className="w-full lg:w-[59%] box-bg-img shadow-custom p-2 bg-white mb-0 rounded-2xl">
+        <div className="flex flex-wrap gap-6  w-full ">
+        
+          <div className="w-full lg:w-[38%] bg-white rounded-2xl box-bg-img shadow-custom">
+            <ReasonCardTwo heading="Manage Your Reservations" />
+          </div>
+          <div className="w-full lg:w-[58%] box-bg-img shadow-custom p-2 bg-white mb-0 rounded-2xl">
             <ReasonCardeOne
               heading="Order Management "
               subheading="We ensure smooth and efficient management, streamlining processes for optimal productivity and control."
             />
-          </div>
-          <div className="w-full lg:w-[39%] bg-white rounded-2xl box-bg-img shadow-custom">
-            <ReasonCardTwo heading="Manage Your Reservations" />
           </div>
         </div>
       </div>

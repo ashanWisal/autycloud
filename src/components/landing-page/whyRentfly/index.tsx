@@ -15,7 +15,7 @@ const WhyRentfly = () => {
   <div className="max-w-[1200px] mx-auto">
     <div className="text-center pt-5" id="services">
       <div className="mt-2 text-4xl font-bold text-[#151418] sm:text-3xl">
-        <span className="text-7xl font-SFPRODISPLAYREGULAR ">Why Select RentFLY</span>
+        <span className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101] ">Why Select RentFLY</span>
       </div>
       <div className="mt-2 px-2 sm:px-4">
         <p className="text-lg sm:text-base font-SFPRODISPLAYREGULAR text-[#010101] mt-3">

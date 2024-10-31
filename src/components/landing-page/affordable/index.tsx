@@ -7,9 +7,9 @@ import ButtonLink from '../button';
 
 const Affordable = () => {
   return (
-    <div className="mt-5 py-5  text-center bg-[#F8F9FD] box-bg-img font-SFPRODISPLAYREGULAR">
-          <div className=" mt-4 text-[#010101]">
-            <h1 className="font-bold text-3xl  text-[#010101]">
+    <div className="mt-14 py-5  text-center bg-[#F8F9FD] box-bg-img font-SFPRODISPLAYREGULAR">
+          <div className=" mt-5 text-[#010101] ">
+            <h1 className="font-bold text-3xl  text-[#010101] ">
               Boost Your Business by 80% with RentFLY – Affordable, <br />{" "}
               Efficient Car Rental Solutions!
             </h1>
@@ -19,13 +19,13 @@ const Affordable = () => {
             </div>
             <div className="mt-8 mb-16 font-SFPRODISPLAYREGULAR">
             <ButtonLink
-                  className="bg-[#5236FF] rounded-2xl text-white !text-xl	"
+                  className="bg-[#5236FF] rounded-2xl text-white sm:!text-xl	"
                   buttonTitle="Start Free Trial "
                   buttonRoute={"https://app.autoupscale.com/signup"}
                   icon={ArrowIcon}
                 />
                 <ButtonLink
-                  className="bg-[#15192C] rounded-2xl text-white ml-4 !text-xl "
+                  className="bg-[#15192C] rounded-2xl text-white ml-4 sm:!text-xl "
                   buttonTitle="Get Demo"
                   buttonRoute={"https://app.autoupscale.com/signup"}
                   icon={PlayIcon}

@@ -40,10 +40,10 @@ const PaymentSubscription: React.FC = () => {
     <div className=" w-full font-SFPRO" id="pricing">
       <div className="flex flex-col box-bg-img items-center">
         <div className="text-center w-full space-y-6 mr-5">
-          <div className="mt-32 text-4xl md:text-5xl lg:text-7xl font-bold text-black">
+          <div className="mt-32 text-4xl md:text-5xl ml-7 lg:text-7xl font-bold text-[#151418]">
             Simple, transparent pricing
           </div>
-          <div className="text-[#151418] my-4 text-base md:text-lg font-[400] px-4 md:px-8">
+          <div className="text-[#151418] my-4 text-base md:text-lg ml-5 font-[400] px-4 md:px-8">
             Enjoy straightforward pricing with no hidden fees. At RentFLY, we
             prioritize transparency, ensuring you get
             <br className="hidden sm:inline" />

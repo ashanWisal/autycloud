@@ -8,7 +8,7 @@ import ReasonCardTwo from "../reason-card-two/ReasonCardTwo";
 const Reason = () => {
   return (
     <div className="bg-[#F8F9FD] sm:py-32 ">
-      <h1 className="text-center text-[#010101] text-7xl font-bold font-SFPRO">
+      <h1 className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101]">
         The Reason why RentFLY is Best <br /> for Rent Business
       </h1>
       <div className="container mx-auto mt-16">

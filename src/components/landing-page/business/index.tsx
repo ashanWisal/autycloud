@@ -8,9 +8,9 @@ const Business = () => {
   return (
     <div className="py-5  text-center">
       <div className=" m-auto mt-4 text-[#010101] font-SFPRODISPLAYREGULAR">
-        <div className="my-3 mt-5 sm:mb-">
+        <div className="my-3 mt-5 ">
           <ButtonLink
-            className="bg-[rgba(255,255,255,0.15)] rounded-xl backdrop-blur-3xl text-lg font-SFPRODISPLAYREGULAR"
+            className="bg-[rgba(255,255,255,0.15)] rounded-xl backdrop-blur-3xl text-lg font-SFPRO mt-20"
             buttonTitle="The Best CRM System is Out Now! "
             buttonRoute={"https://app.autoupscale.com/signup"}
           />

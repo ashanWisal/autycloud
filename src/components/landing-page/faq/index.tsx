@@ -21,7 +21,7 @@ const Faq = () => {
 </div>
 
         <div className=" lg:flex grid  lg:spcae-y-0 space-y-4 font-SFPRODISPLAYREGULAR">
-        <div className="text-left lg:w-1/2 w-full space-y-6 mr-5">
+        <div className="text-left lg:w-1/2 w-full space-y-6 mr-5 pl-16">
   <div className="mt-2 text-4xl font-bold text-black text-center">
     <span className="block">
       If you Can’t Find your
@@ -44,7 +44,7 @@ const Faq = () => {
               <Accordion.Item className="border-0" eventKey="0">
                 <div className="border solid 2px rounded-xl border-gray-300">
                   <Accordion.Header className=" faq-accordion-header  rounded-xl text-black font-semibold font-SFPRODISPLAYREGULAR">
-                    What are the benefits of autoupscale?
+                    What are the benefits of RentFLY?
                   </Accordion.Header>
                   <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500 font-SFPRODISPLAYREGULAR">
                     Autoupscale reduce the time it takes to rent a car and the

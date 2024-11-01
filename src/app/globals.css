@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap");
+@import '../../styles/font.css';
 
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));
@@ -36,15 +37,15 @@ h6,
 p {
   font-size: 16px;
   font-weight: 400;
-  font-family: "SFPRO", sans-serif !important;
+  font-family: "Roboto","regular" !important;
 }
 
 div {
-  font-family: "SFPRO", sans-serif !important;
+  font-family: "Roboto","regular" !important;
 }
 
 span {
-  font-family: "SFPRO", sans-serif !important;
+  font-family: "Roboto","regular" !important;
 }
 .payment-card:hover button {
   background-color: #2563eb;
@@ -557,3 +558,25 @@ input:checked + .slider:before {
   }
   
 }
+
+@media (max-width: 1350px)  {
+  .navbar-text{
+    padding: 0px 15px;
+    font-size: 16px !important;
+    
+  }
+  
+  .navbar-text li{
+    margin-left: 12px !important;
+    
+  }
+}
+
+@media (max-width: 1024px)  {
+  .home-section{
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+  
+}
+

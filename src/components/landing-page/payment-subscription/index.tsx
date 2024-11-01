@@ -53,11 +53,11 @@ const PaymentSubscription: React.FC = () => {
         </div>
 
         {/* Toggle between Monthly and Yearly */}
-        <div className="w-full flex justify-center my-5">
+        <div className=" flex justify-center my-5 border-1 border-[#5236FF] p-1  rounded-xl table-value ">
           <button
             onClick={() => setShowPlans(true)}
             className={`px-4 rounded-md text-gray-600 text-[15px] py-2 ${
-              showPlans && "bg-[#dbdfe9]"
+              showPlans && "bg-[#F1EFFF]"
             }`}
           >
             Monthly
@@ -65,7 +65,7 @@ const PaymentSubscription: React.FC = () => {
           <button
             onClick={() => setShowPlans(false)}
             className={`px-4 rounded-md text-gray-600 text-[15px] py-2  ${
-              !showPlans && "bg-[#dbdfe9]"
+              !showPlans && "bg-[#F1EFFF]"
             }`}
           >
             Yearly

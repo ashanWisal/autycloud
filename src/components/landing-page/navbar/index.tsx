@@ -14,10 +14,10 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-5 py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full shadow-custom sm:backdrop-blur home-section ${props?.bgColor}`}
+        className={`res-pad px-[20px] py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full shadow-custom sm:backdrop-blur home-section ${props?.bgColor}`}
       >
         <div className="menu hidden sm:hidden md:block">
-          <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg font-SFPRO">
+          <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg navbar-text">
             <li>
               <Link href={"/#home"}>Home</Link>
             </li>

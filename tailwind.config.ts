@@ -14,7 +14,7 @@ const config: Config = {
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
       },
       fontFamily:{
-        SFPRO:["SFPRO",'sans-serif','regular']
+        Roboto:["Roboto"]
       },
       boxShadow: {
         custom: '0px 2px 12px rgba(20, 20, 43, 0.08)',

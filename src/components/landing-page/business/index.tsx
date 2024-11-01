@@ -7,15 +7,15 @@ import ButtonLink from "../button";
 const Business = () => {
   return (
     <div className="sm:pt-5 pb-5  text-center">
-      <div className=" m-auto mt-4 text-[#010101] font-SFPRODISPLAYREGULAR">
-        <div className="my-3 sm:mt-5 ">
+      <div className=" m-auto text-[#010101] font-SFPRODISPLAYREGULAR">
+        <div className="my-3 mt-5 sm:mt-5  ">
           <ButtonLink
-            className="bg-[rgba(255,255,255,0.15)] rounded-xl backdrop-blur-3xl text-lg font-SFPRO sm:mt-20"
+            className="bg-[rgba(255,255,255,0.15)] rounded-xl backdrop-blur-3xl text-lg font-SFPRO sm:mt-20 "
             buttonTitle="The Best CRM System is Out Now! "
             buttonRoute={"https://app.autoupscale.com/signup"}
           />
         </div>
-        <h1 className="font-bold text-4xl sm:text-5xl  lg:text-7xl text-[#010101]">
+        <h1 className="font-bold text-4xl sm:text-5xl  lg:text-7xl text-[#010101] !font-Roboto">
           Drive Your Business <br className="hidden sm:inline"/> Forward with Seamless Car <br className="hidden sm:inline" /> Rental
           Management!
         </h1>

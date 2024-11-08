@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap");
-@import '../../styles/font.css';
+@import "../../styles/font.css";
 
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));
@@ -37,15 +37,15 @@ h6,
 p {
   font-size: 16px;
   font-weight: 400;
-  font-family: "Roboto","regular" !important;
+  font-family: "Roboto", "regular" !important;
 }
 
 div {
-  font-family: "Roboto","regular" !important;
+  font-family: "Roboto", "regular" !important;
 }
 
 span {
-  font-family: "Roboto","regular" !important;
+  font-family: "Roboto", "regular" !important;
 }
 .payment-card:hover button {
   background-color: #2563eb;
@@ -466,39 +466,37 @@ a {
   text-decoration: none;
 }
 
-.backgound-img{
+.backgound-img {
   /* border: 2px solid; */
   background-image: url(../public/home-images/dashboard-bg.svg);
-  background-position: center; 
-  background-repeat: no-repeat; 
-  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
-.box-bg-img{
+.box-bg-img {
   background-image: url(../public/home-images/box-bg.svg);
-  background-position: center; 
-  background-repeat: no-repeat; 
-  background-size:cover;  
- 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
-.unviel-bg{
+.unviel-bg {
   background-image: url(../public/home-images/unviel-bg.svg);
-  background-position: bottom; 
-  background-repeat: no-repeat; 
-  background-size:cover; 
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .accordion-button::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' class='bi bi-plus-lg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2'/%3E%3C/svg%3E") !important;
   background-repeat: no-repeat;
   background-position: center;
-  border: 1px solid #141B34;
+  border: 1px solid #141b34;
   border-radius: 50%;
   transition: transform 0.3s ease;
 }
 .accordion-button:not(.collapsed)::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' class='bi bi-dash' viewBox='0 0 16 16'%3E%3Cpath d='M4 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 4 8'/%3E%3C/svg%3E") !important;
 }
-
 
 /* Toggle Switch Slider Styles */
 .switch {
@@ -552,31 +550,296 @@ input:checked + .slider:before {
   vertical-align: middle;
 }
 
-@media (max-width: 767px)  {
-  .home-section{
+@media (max-width: 767px) {
+  .home-section {
     display: none;
   }
-  
 }
 
-@media (max-width: 1350px)  {
-  .navbar-text{
+@media (max-width: 1350px) {
+  .navbar-text {
     padding: 0px 15px;
     font-size: 16px !important;
-    
   }
-  
-  .navbar-text li{
+
+  .navbar-text li {
     margin-left: 12px !important;
-    
   }
 }
 
-@media (max-width: 1024px)  {
-  .home-section{
+@media (max-width: 1024px) {
+  .home-section {
     padding-left: 10px !important;
     padding-right: 10px !important;
   }
-  
+}
+.car-animation1 {
+  animation: carDown 15s linear infinite;
+  position: absolute;
 }
 
+@keyframes carDown {
+  0% {
+    transform: translateY(-10vh);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+.car-animation11 {
+  animation: carDown 15s linear infinite;
+  position: absolute;
+  right: 0;
+}
+
+@keyframes carDown {
+  0% {
+    transform: translateY(-10vh);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+.car-animation2 {
+  animation: carUp 15s linear infinite;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+@keyframes carUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-150vh);
+  }
+}
+
+.car-container {
+  position: relative;
+  overflow: hidden;
+  height: 100px;
+  /* border-left: 50px solid transparent; */
+  /* border-right: 150px solid transparent; */
+}
+
+.car-ltr {
+  animation: carLTR 15s linear infinite;
+}
+
+@keyframes carLTR {
+  0% {
+    transform: translateX(-100%);
+  }
+  20% {
+    transform: translateX(10%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}
+
+.car-container {
+  position: relative;
+  overflow: hidden;
+  height: 100px;
+  border-left: 50px solid transparent;
+  border-right: 110px solid transparent;
+}
+
+.car-rtl {
+  animation: carRTL 15s linear infinite;
+  position: relative;
+}
+
+@keyframes carRTL {
+  0% {
+    transform: translateX(400%);
+  }
+  250% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.car-up {
+  animation: carMoveUp 20s linear infinite;
+  position: absolute;
+  left: 10px;
+}
+
+@keyframes carMoveUp {
+  0% {
+    transform: translateY(10vh) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-190%) rotate(0deg);
+  }
+  26% {
+    transform: translateY(-190%) rotate(90deg);
+  }
+  50% {
+    transform: translateX(calc(100vw - 100px)) translateY(-190%) rotate(90deg);
+  }
+  51% {
+    transform: translateX(calc(100vw - 100px)) translateY(-190%) rotate(180deg);
+  }
+  75% {
+    transform: translateX(calc(100vw - 100px)) translateY(10vh) rotate(180deg);
+  }
+  76% {
+    transform: translateX(calc(100vw - 100px)) translateY(10vh) rotate(270deg);
+  }
+  100% {
+    transform: translateX(10px) translateY(10vh) rotate(270deg);
+  }
+}
+
+.animation-container {
+  position: relative;
+  height: 10vh;
+}
+
+.car-down {
+  animation: carMoveDown 15s linear infinite;
+  position: absolute;
+  right: 0;
+  top: 7%;
+}
+@keyframes carMoveDown {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(32vh) rotate(0deg);
+  }
+  26% {
+    transform: translateY(32vh) rotate(90deg);
+  }
+  50% {
+    transform: translate(-90vw, 32vh) rotate(90deg);
+  }
+  51% {
+    transform: translate(-90vw, 32vh) rotate(180deg);
+  }
+  75% {
+    transform: translate(-90vw, 0) rotate(180deg);
+  }
+  76% {
+    transform: translate(-90vw, 0) rotate(270deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(270deg);
+  }
+}
+
+/* car onright side from top to bottom and bottom to top */
+.car-animation-rbtp {
+  animation: carUp 15s linear infinite;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+@keyframes carUp {
+  0% {
+    transform: translateY(-100);
+  }
+  100% {
+    transform: translateY(-150vh);
+  }
+}
+
+.car-animation-rttb {
+  animation: carDown 10s linear infinite;
+  position: absolute;
+  top: -30px;
+  right: 0;
+}
+
+@keyframes carDown {
+  0% {
+    transform: translateY(-100vh);
+  }
+  100% {
+    transform: translateY(200vh);
+  }
+}
+
+.custom-slider {
+  max-width: 100%;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+.car-up-trans {
+  animation: carMoveUp 20s linear infinite;
+  position: absolute;
+  left: 10px;
+}
+
+@keyframes carMoveUp {
+  0% {
+    transform: translateY(calc(10vh + 20px)) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-190%) rotate(0deg);
+  }
+  26% {
+    transform: translateY(-190%) rotate(90deg);
+  }
+  50% {
+    transform: translateX(calc(100vw - 150px)) translateY(-190%) rotate(90deg);
+  }
+  51% {
+    transform: translateX(calc(100vw - 150px)) translateY(-190%) rotate(180deg);
+  }
+  75% {
+    transform: translateX(calc(100vw - 150px)) translateY(calc(10vh + 20px))
+      rotate(180deg);
+  }
+  76% {
+    transform: translateX(calc(100vw - 150px)) translateY(calc(10vh + 20px))
+      rotate(270deg);
+  }
+  100% {
+    transform: translateX(10px) translateY(calc(10vh + 20px)) rotate(270deg);
+  }
+}
+
+.car-down-trans {
+  animation: carMoveDown 20s linear infinite;
+  position: absolute;
+  right: 0;
+}
+@keyframes carMoveDown {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(32vh) rotate(0deg);
+  }
+  26% {
+    transform: translateY(32vh) rotate(90deg);
+  }
+  50% {
+    transform: translate(-90vw, 32vh) rotate(90deg);
+  }
+  51% {
+    transform: translate(-90vw, 32vh) rotate(180deg);
+  }
+  75% {
+    transform: translate(-90vw, 0) rotate(180deg);
+  }
+  76% {
+    transform: translate(-90vw, 0) rotate(270deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(270deg);
+  }
+}

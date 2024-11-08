@@ -4,6 +4,9 @@ import { Check } from "react-bootstrap-icons";
 import { PlanEntity } from "../../../../models/plans/plans.entity";
 import Link from "next/link";
 import axios from "axios";
+import Car_Down from "../../../public/home-images/CarDown.svg";
+import Car_up from "../../../public/home-images/Car_up.svg";
+import Image from "next/image";
 
 const PaymentSubscription: React.FC = () => {
   const [payment, setPayment] = useState<PlanEntity[]>([]);
@@ -40,9 +43,19 @@ const PaymentSubscription: React.FC = () => {
     <div className=" w-full font-SFPRO" id="pricing">
       <div className="flex flex-col box-bg-img items-center">
         <div className="text-center w-full space-y-6 mr-5">
+          {/* <div className="animation-container">
+            <div className="car-down-trans flex justify-end mr-11">
+              <Image src={Car_Down} alt="Car_Down" />
+            </div>
+          </div> */}
+
           <div className="mt-32 text-4xl md:text-5xl ml-7 lg:text-7xl font-bold text-[#151418]">
             Simple, transparent pricing
           </div>
+
+          {/* <div className="car-up-trans ml-11 ">
+            <Image src={Car_up} alt="Car_up" />
+          </div> */}
           <div className="text-[#151418] my-4 text-base md:text-lg ml-5 font-[400] px-4 md:px-8">
             Enjoy straightforward pricing with no hidden fees. At RentFLY, we
             prioritize transparency, ensuring you get
@@ -72,8 +85,8 @@ const PaymentSubscription: React.FC = () => {
           </button>
         </div>
       </div>
-      <div className="container mx-auto font-SFPRODISPLAYREGULAR overflow-x-auto">
-        <table className="min-w-full border-collapse">
+      <div className="container mx-auto font-mono ">
+        <table className="min-w-full border-collapse ">
           <thead>
             <tr>
               <th className="text-left p-4"></th>

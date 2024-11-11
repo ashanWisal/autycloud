@@ -15,7 +15,7 @@ const Affordable = () => {
             </h1>
             <div className="text-lg text-[#010101] mt-2 lg:mx-0 mx-3 font-SFPRODISPLAYREGULAR items-center justify-center mr-5">
             Take your car rental business to new heights with RentFLY! affordable, cutting-edge solution boosts efficiency by 80%,<br></br> helping you maximize profits effortlessly. Join us and experience smarter, faster, and more effective rental management today! <br />{" "}
-              dummy text ever since the 1500s,
+            
             </div>
             <div className="mt-8 mb-16 font-SFPRODISPLAYREGULAR">
             <ButtonLink

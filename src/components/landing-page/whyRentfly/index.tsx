@@ -22,7 +22,7 @@ const WhyRentfly = () => {
             </div>
           </div> */}
 
-          <div className="mt-2 text-4xl font-bold text-[#151418] sm:text-3xl gif-bg">
+          <div className="mt-2 text-4xl font-bold text-[#151418] sm:text-3xl gif-bg " id="features">
             <span className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101] ">
               Why Select RentFLY
             </span>

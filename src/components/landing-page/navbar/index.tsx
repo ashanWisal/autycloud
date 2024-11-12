@@ -6,6 +6,8 @@ import Image from "next/image";
 import Button from "../button";
 import { MdNoEncryption } from "react-icons/md";
 import { GiCancel, GiHamburgerMenu } from "react-icons/gi";
+import Rent_logo from "../../../public/home-images/Rent_logo.png";
+
 export interface NavbarProps {
   bgColor?: string;
 }
@@ -39,7 +41,9 @@ const Navbar = (props: NavbarProps) => {
         </div>
 
         <div className=" absolute left-1/2 transform -translate-x-1/2  hidden md:block  ">
-          <Image className="res-width " src={Logo} width={200} alt="RentFLY" />
+          <Link href={"/#home"}>
+            <Image src={Logo} width={220} alt="" className="cursor-pointer" />
+          </Link>
         </div>
         <div className=" space-x-3 items-center font-SFPRO hidden sm:block">
           <Button

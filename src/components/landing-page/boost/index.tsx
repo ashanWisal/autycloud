@@ -13,9 +13,9 @@ const Boost = () => {
             Boost Your Business by 80% with RentFLY – Affordable, Efficient Car
             Rental Solutions!
           </h1>
-          <div className="text-sm text-[#010101] mt-6 font-light font-SFPRO mr-5">
+          <div className="text-base text-[#010101] mt-6 font-light font-SFPRO mr-5">
             Grow your business with RentFLY’s cost-effective car rental
-            services. Enjoy flexible options, great <br /> support, and up to
+            services. Enjoy flexible options, great  support, and up to
             80% improved efficiency in managing your transportation needs.
           </div>
           <div className="mt-8 font-SFPRO flex justify-center lg:justify-start ">

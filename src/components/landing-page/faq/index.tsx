@@ -23,9 +23,8 @@ const Faq = () => {
         <div className=" lg:flex grid  lg:spcae-y-0 space-y-4 font-SFPRODISPLAYREGULAR">
           <div className="text-left lg:w-1/2 w-full space-y-6 mr-5 pl-11">
             <div className="mt-2 text-2xl sm:text-4xl font-bold text-black text-center">
-              <span className="block">If you Can’t Find your</span>
-              <span className="block">Answer</span>
-              <span className="block">Send your Question </span>
+              <span className="block"><span className="ml-7">If you Can’t Find your</span> <br /><span className="-ml-48 ">Answer</span><br /> Send your Question</span>
+              {/* <span className="block"> </span> */}
             </div>
 
             <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR text-center">

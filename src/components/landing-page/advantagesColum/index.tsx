@@ -20,7 +20,7 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
           <div className="mt-2  lg:text-4xl text-3xl font-bold text-black font-SFPRODISPLAYREGULAR ">
             {Coloumn?.advantagesTitle}
           </div>
-          <div className="text-[#010101] mt-3 ">
+          <div className="text-[#010101] mt-3 mr-4 ">
             {Coloumn?.advantagesExplaination}
             <div className="extra-content mt-3">
               {!!Coloumn?.additionals?.length &&

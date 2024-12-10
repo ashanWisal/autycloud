@@ -10,11 +10,11 @@ const Affordable = () => {
     <div className="mt-14 py-5  text-center bg-[#F8F9FD] box-bg-img font-SFPRODISPLAYREGULAR">
           <div className=" mt-5 text-[#010101] ">
             <h1 className="font-bold text-3xl  text-[#010101] ">
-              Boost Your Business by 80% with RentFLY – Affordable, <br />{" "}
+              Boost Your Business by 80% with AutyCloud – Affordable, <br />{" "}
               Efficient Car Rental Solutions!
             </h1>
             <div className="text-lg text-[#010101] mt-2 lg:mx-0 mx-3 font-SFPRODISPLAYREGULAR items-center justify-center mr-5">
-            Take your car rental business to new heights with RentFLY! affordable, cutting-edge solution boosts efficiency by 80%,<br></br> helping you maximize profits effortlessly. Join us and experience smarter, faster, and more effective rental management today! <br />{" "}
+            Take your car rental business to new heights with AutyCloud! affordable, cutting-edge solution boosts efficiency by 80%,<br></br> helping you maximize profits effortlessly. Join us and experience smarter, faster, and more effective rental management today! <br />{" "}
             
             </div>
             <div className="mt-8 mb-16 font-SFPRODISPLAYREGULAR">

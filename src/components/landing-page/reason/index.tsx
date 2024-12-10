@@ -9,7 +9,7 @@ const Reason = () => {
   return (
     <div className="bg-[#F8F9FD] sm:py-32 ">
       <h1 className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101]">
-        The Reason why RentFLY is Best <br /> for Rent Business
+        The Reason why AutyCloud is Best <br /> for Rent Business
       </h1>
       <div className="container mx-auto mt-16">
         <div className="flex flex-wrap gap-6 my-4 w-full">

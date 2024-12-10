@@ -8,6 +8,7 @@ import Telegram from "../../../public/home-images/telegram.svg";
 import Link from "next/link";
 import Logo from "../../../public/home-images/Rentfly-logo.png";
 import Rent_logo from "../../../public/home-images/Rent_logo.png"
+import AutCloud from "../../../public/home-images/AutyCloudDark.svg"
 const Footer = () => {
   return (
     <>
@@ -16,7 +17,7 @@ const Footer = () => {
     <div className="flex flex-col lg:flex-row lg:space-y-0 space-y-5">
       <div className="lg:w-1/2">
         <Link href={"/#home"}>
-          <Image src={Rent_logo} width={220} alt="" className="cursor-pointer" />
+          <Image src={AutCloud} width={220} alt="" className="cursor-pointer" />
         </Link>
         <div className="mt-4 text-gray-400">
           Are you an employer? Give your teams freedom and choice. Our simple subscription gives businesses a way to create a flexible, inclusive, comprehensive, engaging, cost-effective support programme.
@@ -65,7 +66,7 @@ const Footer = () => {
       <hr className="bg-white h-[2px]" />
     </div>
     <div className="flex flex-col lg:flex-row lg:justify-between lg:space-y-0 space-y-4 lg:text-left text-center text-gray-400">
-      <div>© 2024 RentFLY | All rights reserved.</div>
+      <div>© 2024 AutyCloud | All rights reserved.</div>
        {/* <div className="flex lg:justify-start justify-center space-x-3"> 
             <Image  className="mx-1" src={Twitter} alt="Mail"/>
             <Image  className="mx-1" src={Instagram} alt="Mail"/>

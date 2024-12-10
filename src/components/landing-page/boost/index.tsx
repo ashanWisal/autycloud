@@ -10,11 +10,11 @@ const Boost = () => {
       <div className="container bg-[#F1EFFF] rounded-[32px] flex flex-col lg:flex-row p-0">
         <div className=" w-full lg:w-[60%] p-[10px] lg:!p-10">
           <h1 className="text-4xl lg:text-5xl text-[#010101] font-SFPRO  ">
-            Boost Your Business by 80% with RentFLY – Affordable, Efficient Car
+            Boost Your Business by 80% with AutyCloud – Affordable, Efficient Car
             Rental Solutions!
           </h1>
           <div className="text-base text-[#010101] mt-6 font-light font-SFPRO mr-5">
-            Grow your business with RentFLY’s cost-effective car rental
+            Grow your business with AutyCloud cost-effective car rental
             services. Enjoy flexible options, great  support, and up to
             80% improved efficiency in managing your transportation needs.
           </div>

@@ -24,7 +24,7 @@ const WhyRentfly = () => {
 
           <div className="mt-2 text-4xl font-bold text-[#151418] sm:text-3xl gif-bg " id="features">
             <span className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101] ">
-              Why Select RentFLY
+              Why Select AutyCloud
             </span>
           </div>
           <div>
@@ -35,11 +35,11 @@ const WhyRentfly = () => {
 
           <div className="mt-2 px-2 sm:px-4">
             <p className="text-lg sm:text-base font-SFPRODISPLAYREGULAR text-[#010101] mt-3">
-              Choosing RentFLY ensures a seamless and affordable travel
+              Choosing AutyCloud ensures a seamless and affordable travel
               experience, tailored to your needs. Whether you,re looking for
               short-term rentals or long-term solutions, we prioritize
               flexibility, comfort, and convenience. With years of industry
-              experience, RentFLY offers reliable services, transparent pricing,
+              experience, AutyCloud offers reliable services, transparent pricing,
               and 24/7 customer support, ensuring you have peace of mind
               wherever you go.
             </p>

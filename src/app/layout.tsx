@@ -3,7 +3,6 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
- 
 
 export const metadata: Metadata = {
   title: "Auto UpScale",
@@ -16,13 +15,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-   <>
-    <Script
+    <>
+      <Script
         strategy="lazyOnload"
         src={`https://www.googletagmanager.com/gtag/js?id=G-8F13FEB2H3`}
       />
 
-      <Script strategy="lazyOnload" id='G-8F13FEB2H3'>
+      <Script strategy="lazyOnload" id="G-8F13FEB2H3">
         {`
                      window.dataLayer = window.dataLayer || [];
                      function gtag(){dataLayer.push(arguments);}
@@ -31,14 +30,13 @@ export default function RootLayout({
                 `}
       </Script>
 
-    <html lang="en">
-      
-      <Script
-        strategy="lazyOnload"
-        src={`https://www.googletagmanager.com/gtag/js?id=G-SDZ9G3GFP5`}
-      />
-      <Script strategy="lazyOnload" id='6382138766'>
-        {`
+      <html lang="en">
+        <Script
+          strategy="lazyOnload"
+          src={`https://www.googletagmanager.com/gtag/js?id=G-SDZ9G3GFP5`}
+        />
+        <Script strategy="lazyOnload" id="6382138766">
+          {`
                     window.dataLayer = window.dataLayer || [];
                     function gtag(){dataLayer.push(arguments);}
                     gtag('js', new Date());
@@ -46,12 +44,22 @@ export default function RootLayout({
                     page_path: window.location.pathname,
                     });
                 `}
-      </Script>
+        </Script>
 
-      <body>
-        <div className="">{children}</div>
-      </body>
-    </html>
+        <Script id="microsoft-clarity" strategy="afterInteractive">
+          {`
+          (function(c,l,a,r,i,t,y){
+              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "pbtkjumjmk");
+        `}
+        </Script>
+
+        <body>
+          <div className="">{children}</div>
+        </body>
+      </html>
     </>
   );
 }

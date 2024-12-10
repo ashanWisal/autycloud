@@ -57,7 +57,7 @@ const PaymentSubscription: React.FC = () => {
             <Image src={Car_up} alt="Car_up" />
           </div> */}
           <div className="text-[#151418] my-4 text-base md:text-lg ml-5 font-[400] px-4 md:px-8">
-            Enjoy straightforward pricing with no hidden fees. At RentFLY, we
+            Enjoy straightforward pricing with no hidden fees. At AutyCloud, we
             prioritize transparency, ensuring you get
             <br className="hidden sm:inline" />
             exactly what you pay for—no surprises, just great value for your car

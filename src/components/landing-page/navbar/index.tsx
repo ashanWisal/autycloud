@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Logo from "../../../public/home-images/Rentfly-logo.png";
+import AutCloud from "../../../public/home-images/AutCloud.svg"
 import Link from "next/link";
 import Image from "next/image";
 import Button from "../button";
@@ -42,7 +43,7 @@ const Navbar = (props: NavbarProps) => {
 
         <div className=" absolute left-1/2 transform -translate-x-1/2  hidden md:block  ">
           <Link href={"/#home"}>
-            <Image src={Logo} width={220} alt="" className="cursor-pointer" />
+            <Image src={AutCloud} width={220} alt="" className="cursor-pointer" />
           </Link>
         </div>
         <div className=" space-x-3 items-center font-SFPRO hidden sm:block">

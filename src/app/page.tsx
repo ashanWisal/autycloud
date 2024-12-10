@@ -26,6 +26,7 @@ const Home = async () => {
           name="keywords"
           content="car rental CRM, cloud-based CRM, car rental software, fleet management, rental car software, car rental automation"
         />
+        
       </Head>
       <div className=" au-base bg-white text-black">
         <div className="backgound-img !pb-[265px]  relative">

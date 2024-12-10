@@ -28,7 +28,7 @@ const Faq = () => {
             </div>
 
             <div className="text-[#5236FF] mt-2 font-SFPRODISPLAYREGULAR text-center">
-              help@rentfly.com
+              help@AutyCloud.com
             </div>
           </div>
 
@@ -37,10 +37,10 @@ const Faq = () => {
               <Accordion.Item className="border-0" eventKey="0">
                 <div className="border solid 2px rounded-xl border-gray-300">
                   <Accordion.Header className=" faq-accordion-header  rounded-xl text-black font-semibold font-SFPRODISPLAYREGULAR">
-                    What are the benefits of RentFLY?
+                    What are the benefits of AutyCloud?
                   </Accordion.Header>
                   <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500 font-SFPRODISPLAYREGULAR">
-                  RentFly reduce the time it takes to rent a car and the
+                  AutyCloud reduce the time it takes to rent a car and the
                     costs of hiring people to input data into paper-based
                     records. Additionally, Our system allow rental car companies
                     to track vehicles more efficiently and reduce fuel expenses
@@ -55,7 +55,7 @@ const Faq = () => {
                     How can i get my business insured more easily?
                   </Accordion.Header>
                   <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                    If you have RentFly, it is easy for you to show
+                    If you have AutyCloud, it is easy for you to show
                     authorities that you are legit. When you have all the
                     relevant records in place, it becomes easy for insurance
                     companies to provide you with the same.
@@ -68,7 +68,7 @@ const Faq = () => {
                     Is it easier to track expenses?
                   </Accordion.Header>
                   <Accordion.Body className="border-0 shadow-sm rounded-lg rounded-t-none text-gray-500">
-                    Yes, with RentFly having all the records in one place
+                    Yes, with AutyCloud having all the records in one place
                     makes tracking your expenses and budget much easier. This
                     can help with financial planning and decision-making for the
                     future of your business.

@@ -50,12 +50,12 @@ const Navbar = (props: NavbarProps) => {
           <Button
             buttonTitle="Login"
             className=" font-light text-lg  "
-            buttonRoute={"https://app.autoupscale.com/login"}
+            buttonRoute={"https://app.autycloud.com/login"}
           />
           <Button
             buttonTitle="Sign up"
             className="text-white bg-[#5236FF] rounded-2xl font-light text-lg font-SFPRODISPLAYREGULAR p-3"
-            buttonRoute={"https://app.autoupscale.com/signup"}
+            buttonRoute={"https://app.autycloud.com/signup"}
           />
         </div>
       </nav>
@@ -110,12 +110,12 @@ const Navbar = (props: NavbarProps) => {
                 <Button
                   buttonTitle="Login"
                   className="text-black"
-                  buttonRoute={"https://app.autoupscale.com/login"}
+                  buttonRoute={"https://app.autycloud.com/login"}
                 />
                 <Button
                   buttonTitle="Sign up"
                   className="text-black"
-                  buttonRoute={"https://app.autoupscale.com/signup"}
+                  buttonRoute={"https://app.autycloud.com/signup"}
                 />
               </ul>
             </div>

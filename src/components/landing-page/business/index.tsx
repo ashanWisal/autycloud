@@ -20,7 +20,7 @@ const Business = () => {
           <ButtonLink
             className="bg-[rgba(255,255,255,0.15)] rounded-xl backdrop-blur-3xl text-lg font-SFPRO sm:mt-20 button "
             buttonTitle="The Best CRM System is Out Now! "
-            buttonRoute={"https://app.autoupscale.com/signup"}
+            buttonRoute={"https://app.autycloud.com/login"}
           />
 
           {/* car from left to right side with transparent border */}
@@ -61,13 +61,13 @@ const Business = () => {
               <ButtonLink
                 className="bg-[#5236FF] rounded-2xl text-white sm:!text-xl "
                 buttonTitle="Start Free Trial"
-                buttonRoute={"https://app.autoupscale.com/signup"}
+                buttonRoute={"https://app.autycloud.com/login"}
                 icon={ArrowIcon}
               />
               <ButtonLink
                 className="bg-[#15192C] rounded-2xl text-white ml-4 sm:!text-xl mt-3 	"
                 buttonTitle="Get Demo"
-                buttonRoute={"https://app.autoupscale.com/signup"}
+                buttonRoute={"https://app.autycloud.com/login"}
                 icon={PlayIcon}
               />
             </div>

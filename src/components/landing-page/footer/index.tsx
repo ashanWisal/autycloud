@@ -55,7 +55,7 @@ const Footer = () => {
             </ul>
       <div className="flex text-gray-300 ml-5">
       <a href="mailto:support@autoupscale.com" className="flex lg:justify-start justify-center mr-9 ">
-        <Image className="mx-1 cursor-pointer" src={Mail} alt="Mail" /> <p className="mt-3">support@autoupscale.com</p>
+        <Image className="mx-1 cursor-pointer" src={Mail} alt="Mail" /> <p className="mt-3">support@autycloud.com</p>
       </a>
       </div>
           </div>

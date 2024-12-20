@@ -56,7 +56,7 @@ const Blog = () => {
                     </h4>
                     <h5>
                       <Link href={`/blog-detail-1`} className="blog-title">
-                       How Important Is the Auto Upscale for Your Car Rental Business
+                       How Important Is the Auty Cloud for Your Car Rental Business
                       </Link>
                     </h5>
                     <Link href={`/blog-detail-1`} className="blog-btn">

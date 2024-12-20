@@ -9,14 +9,14 @@ const BlogDetail2 = () => {
     <>
     <Head>
         <title>
-        How Auto Upscale Transforms Car Rentals 
+        How Auty Cloud Transforms Car Rentals 
                 </title>
         <meta
           name="description"
-          content="Discover how Auto Upscale software empowers car rental businesses with efficient fleet management, seamless bookings, insightful analytics, and more. Improve customer experience, optimize operations, and unlock growth potential"
+          content="Discover how Auty Cloud software empowers car rental businesses with efficient fleet management, seamless bookings, insightful analytics, and more. Improve customer experience, optimize operations, and unlock growth potential"
           key="desc"
         />
-        <meta name="keywords" content="Auto Upscale, car rental software, fleet management, online booking, business analytics, customer experience, operational efficiency, car rental industry, 2024 update" />
+        <meta name="keywords" content="Auty Cloud, car rental software, fleet management, online booking, business analytics, customer experience, operational efficiency, car rental industry, 2024 update" />
       </Head>
     <Navbar bgColor="bg-[#5236ff]"/>
     <section className="blog-detail">

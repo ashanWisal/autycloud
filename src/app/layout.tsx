@@ -5,7 +5,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "AutyCloud",
+  title: "AutyCloud | Car rental bussiness software | Car rental CRM\ ",
   description: "Car rental bussiness software",
 };
 

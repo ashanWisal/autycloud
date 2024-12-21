@@ -5,8 +5,8 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Auty Cloud",
-  description: "Rental Cars",
+  title: "AutyCloud",
+  description: "Car rental bussiness software",
 };
 
 export default function RootLayout({

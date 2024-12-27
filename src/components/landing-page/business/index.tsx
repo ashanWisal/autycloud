@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import DashboardImage from "../../../public/home-images/dashboard-img-1.svg";
+import DashboardImage from "../../../public/home-images/Dashboard-new-img.svg";
 import { ArrowIcon, PlayIcon } from "../../../../svg";
 import ButtonLink from "../button";
 import Car from "../../../public/home-images/Car.svg";
@@ -97,7 +97,7 @@ const Business = () => {
         <div className="image absolute flex justify-center w-full">
           <Image
             src={DashboardImage}
-            width={800}
+            width={870}
             alt="DashboardImage"
             className="shadow-white  shadow-xl "
           />

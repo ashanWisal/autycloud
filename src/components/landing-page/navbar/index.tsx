@@ -62,7 +62,7 @@ const Navbar = (props: NavbarProps) => {
       <nav className="lg:hidden block bg-[#FFFFFF29]">
         <div className="px-3 py-3 flex justify-between ">
           <div className="">
-            <Image src={Logo} width={200} alt="" />
+            <Image src={AutCloud} width={200} alt="" />
           </div>
           <div className="flex justify-end w-full">
             {!!Boolean(mobileShow) ? (

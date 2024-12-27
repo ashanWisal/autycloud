@@ -16,10 +16,10 @@ const Home = async () => {
   return (
     <>
       <Head>
-        <title>AutoUpscale - Cloud-Based CRM for Car Rental Businesses</title>
+        <title>AutyCloud - Cloud-Based CRM for Car Rental Businesses</title>
         <meta
           name="description"
-          content="Improve customer experience and boost efficiency with AutoUpscale's intuitive cloud-based CRM system. Automate tasks, track vehicles, generate reports, and more"
+          content="Improve customer experience and boost efficiency with AutyCloud's intuitive cloud-based CRM system. Automate tasks, track vehicles, generate reports, and more"
           key="desc"
         />
         <meta

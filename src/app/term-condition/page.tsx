@@ -8,14 +8,14 @@ const TermContion = () => {
     <>
       <Head>
         <title>
-          AutoUpscale Terms & Conditions
+        AutyCloud Terms & Conditions
         </title>
         <meta
           name="description"
-          content="Review our Terms & Conditions to understand the agreements and policies governing your use of the AutoUpscale platform"
+          content="Review our Terms & Conditions to understand the agreements and policies governing your use of the AutyCloud platform"
           key="desc"
         />
-        <meta name="keywords" content=" AutoUpscale, terms and conditions, user agreement, privacy policy" />
+        <meta name="keywords" content=" AutyCloud, terms and conditions, user agreement, privacy policy" />
       </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 w-10/12 m-auto  py-5">
@@ -68,7 +68,7 @@ const TermContion = () => {
 
         <p>
           You may not create a link to this website from another website or
-          document without autoupscale.com prior written consent. Your use of
+          document without autycloud.com prior written consent. Your use of
           this website and any dispute arising out of such use of the website is
           subject to the laws of India or other regulatory authority.
         </p>
@@ -82,15 +82,15 @@ const TermContion = () => {
         </p>
 
         <p>
-          autoupscale.com will fully cooperate with any law enforcement
-          authorities or court order requesting or directing autoupscale.com to
+        autycloud.com will fully cooperate with any law enforcement
+          authorities or court order requesting or directing autycloud.com to
           disclose the identity of anyone posting such materials.
         </p>
 
         <p>
-          autoupscale.com may change, edit, or remove any user material or
+        autycloud.com may change, edit, or remove any user material or
           conversations that are illegal, indecent, obscene or offensive, or
-          that violates autoupscale.com policies in any way.
+          that violates autycloud.com policies in any way.
         </p>
 
         <p>

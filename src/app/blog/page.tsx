@@ -10,11 +10,11 @@ const Blog = () => {
     <>
     <Head>
         <title>
-        AutoUpscale Blog | Insights for Optimizing Your Car Rental Business
+        AutyCloud Blog | Insights for Optimizing Your Car Rental Business
         </title>
         <meta
           name="description"
-          content="Stay ahead of the curve with expert advice and industry trends on the AutoUpscale blog. Learn how to improve your car rental business"
+          content="Stay ahead of the curve with expert advice and industry trends on the AutyCloud blog. Learn how to improve your car rental business"
           key="desc"
         />			
         <meta name="keywords"  content="car rental industry trends, car rental marketing tips, optimizing car rental operations"/>

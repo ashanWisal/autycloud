@@ -7,7 +7,7 @@ import ReasonCardTwo from "../reason-card-two/ReasonCardTwo";
 
 const Reason = () => {
   return (
-    <div className="bg-[#F8F9FD] sm:py-32 ">
+    <div className="bg-[#F8F9FD] sm:py-32 " id="whyautycloud">
       <h1 className="font-bold text-center text-4xl sm:text-5xl  lg:text-7xl text-[#010101]">
         The Reason why AutyCloud is Best <br /> for Rent Business
       </h1>

@@ -37,7 +37,7 @@ const Footer = () => {
               <ul className="flex gap-2 mt-2 p-0">
                 <li className="cursor-pointer">
                   <a
-                    href="https://www.facebook.com/CodeUpScale/"
+                    href="https://www.facebook.com/autycloud"
                     target="__blank"
                   >
                     <FacebookIcon />
@@ -45,13 +45,13 @@ const Footer = () => {
                 </li>
 
                 <li className="cursor-pointer">
-                  <a href="https://www.instagram.com/codeupscale?igsh=MWZhb3VuN3BoZzF6cw==">
+                  <a href="#https://www.instagram.com/codeupscale?igsh=MWZhb3VuN3BoZzF6cw==">
                     <InstaIcon />
                   </a>
                 </li>
 
                 <li>
-                  <a href="https://www.linkedin.com/company/codeupscale">
+                  <a href="https://www.linkedin.com/company/autycloud/">
                     <LinkedInIcon />
                   </a>
                 </li>
@@ -116,7 +116,7 @@ const Footer = () => {
             </div>
             <div className="md:text-white  w-full flex flex-col">
               <p className="font-bold text-lg">Location</p>
-              <p className="font-medium text-base text-[#8F9FA3] mb-0">
+              <p className="font-medium text-base text-[#8F9FA3] ">
                 483920, Moscow,
               </p>
               <p className="font-medium text-base text-[#8F9FA3]">

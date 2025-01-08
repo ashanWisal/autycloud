@@ -44,11 +44,11 @@ const Footer = () => {
                   </a>
                 </li>
 
-                <li className="cursor-pointer">
-                  <a href="#https://www.instagram.com/codeupscale?igsh=MWZhb3VuN3BoZzF6cw==">
+                {/* <li className="cursor-pointer">
+                  <a href="https://www.instagram.com/codeupscale?igsh=MWZhb3VuN3BoZzF6cw==">
                     <InstaIcon />
                   </a>
-                </li>
+                </li> */}
 
                 <li>
                   <a href="https://www.linkedin.com/company/autycloud/">

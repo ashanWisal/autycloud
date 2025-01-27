@@ -25,7 +25,7 @@ const Footer = () => {
                 <Image
                   src={AutCloud}
                   width={220}
-                  alt="" 
+                  alt=""
                   className="cursor-pointer"
                 />
               </Link>
@@ -36,10 +36,7 @@ const Footer = () => {
               </div>
               <ul className="flex gap-2 mt-2 p-0">
                 <li className="cursor-pointer">
-                  <a
-                    href="https://www.facebook.com/autycloud"
-                    target="__blank"
-                  >
+                  <a href="https://www.facebook.com/autycloud" target="__blank">
                     <FacebookIcon />
                   </a>
                 </li>
@@ -58,7 +55,7 @@ const Footer = () => {
               </ul>
             </div>
             <div className="text-white">
-              © 2024 AutyCloud | All rights reserved.
+              © 2025 AutyCloud | All rights reserved.
             </div>
           </div>
           {/* <div className="lg:w-1/2 lg:pl-5 font-SFPRODISPLAYREGULAR">
@@ -84,46 +81,45 @@ const Footer = () => {
           </div> */}
 
           <div>
-          <div>
-  <ul className="text-base font-normal flex flex-wrap gap-4 md:gap-10 justify-start w-full text-[#8F9FA3] md:text-[#FFFFFF]">
-    <li>
-      <Link href={"/#faqs"}>Features</Link>
-    </li>
-    <li className="w-auto whitespace-nowrap">
-      <Link href={"/#whyautycloud"}>Why Auty Cloud</Link>
-    </li>
-    <li>
-      <Link href={"/#pricing"}>Pricing</Link>
-    </li>
-    <li>
-      <Link href={"/#testimonial"}>Testimonials</Link>
-    </li>
-    <li>
-      <Link href={"/#privacy-policy"}>FAQs</Link>
-    </li>
-  </ul>
-</div>
+            <div>
+              <ul className="text-base font-normal flex flex-wrap gap-4 md:gap-10 justify-start w-full text-[#8F9FA3] md:text-[#FFFFFF]">
+                <li>
+                  <Link href={"/#faqs"}>Features</Link>
+                </li>
+                <li className="w-auto whitespace-nowrap">
+                  <Link href={"/#whyautycloud"}>Why Auty Cloud</Link>
+                </li>
+                <li>
+                  <Link href={"/#pricing"}>Pricing</Link>
+                </li>
+                <li>
+                  <Link href={"/#testimonial"}>Testimonials</Link>
+                </li>
+                <li>
+                  <Link href={"/#privacy-policy"}>FAQs</Link>
+                </li>
+              </ul>
+            </div>
 
             <div className="flex flex-col pl-[30px]">
-            <div className="md:text-white  w-full flex flex-col mt-36 ">
-              <p className="font-bold text-lg">Contact Us</p>
-              <p className="font-medium text-base text-[#8F9FA3] mb-0 ">
-                +1 (999) 888-77-66
-              </p>
-              <p className="font-medium text-base text-[#8F9FA3] ">
-                info@autycloud.com
-              </p>
-            </div>
-            <div className="md:text-white  w-full flex flex-col">
-              <p className="font-bold text-lg">Location</p>
-              <p className="font-medium text-base text-[#8F9FA3] ">
-                483920, Moscow,
-              </p>
-              <p className="font-medium text-base text-[#8F9FA3]">
-                Myasnitskaya 22/2/5, Office 4
-              </p>
-            </div>
-
+              <div className="md:text-white  w-full flex flex-col mt-36 ">
+                <p className="font-bold text-lg">Contact Us</p>
+                <p className="font-medium text-base text-[#8F9FA3] mb-0 ">
+                  +971 56 559 6329‬
+                </p>
+                <p className="font-medium text-base text-[#8F9FA3] ">
+                  info@autycloud.com
+                </p>
+              </div>
+              {/* <div className="md:text-white  w-full flex flex-col">
+                <p className="font-bold text-lg">Location</p>
+                <p className="font-medium text-base text-[#8F9FA3] ">
+                  483920, Moscow,
+                </p>
+                <p className="font-medium text-base text-[#8F9FA3]">
+                  Myasnitskaya 22/2/5, Office 4
+                </p>
+              </div> */}
             </div>
           </div>
 

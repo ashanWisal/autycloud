@@ -3,7 +3,6 @@
 @tailwind utilities;
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap");
 @import "../../styles/font.css";
-
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));
 }
@@ -469,10 +468,18 @@ a {
 .backgound-img {
   /* border: 2px solid; */
   background-image: url(../public/home-images/dashboard-bg.svg);
-  background-position: center;
+  background-position: center -500px;
   background-repeat: no-repeat;
   background-size: cover;
+  
 }
+.bg-community-frame {
+  background-image: url("../public/Pricing-Images/CommunityEdition_Frame.png"); 
+  background-size: cover;
+  background-position: center;
+  min-height: 600px;
+}
+
 .box-bg-img {
   background-image: url(../public/home-images/box-bg.svg);
   background-position: center;

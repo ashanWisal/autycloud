@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { CustomerAccManagement, CustomerInfo } from "@/data/data";
+import { CustomerAccManagement, CustomerInfo } from "@/Data/data";
 import { Editicon, MailIconGray, SmartPhone } from "../../../../svg";
 
 export default function CustomerAccountManagement() {

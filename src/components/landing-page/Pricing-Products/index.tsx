@@ -6,7 +6,7 @@ import whitecheck from "@/public/Pricing-Images/WhitecheckMark.png";
 import Checkicon from "@/public/Pricing-Images/checkmark.png";
 import { Doticon } from "../../../../svg";
 import { WhiteBullet } from "../../../../svg";
-import { pricingPlans } from "@/data/data";
+import { pricingPlans } from "@/Data/data";
 
 const PricingProducts: React.FC = () => {
   const [isMonthly, setIsMonthly] = useState<boolean>(true);

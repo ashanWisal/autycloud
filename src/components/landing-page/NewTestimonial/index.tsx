@@ -1,6 +1,6 @@
 import React from "react";
 import { FaQuoteLeft, FaStar } from "react-icons/fa";
-import { testimonials } from "@/data/data";
+import { testimonials } from "@/Data/data";
 import quotes from "@/public/Pricing-Images/quotes.png";
 import Image from "next/image";
 const Testimonials = () => {

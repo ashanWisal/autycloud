@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import ButtonLink from "../button";
 // import { ArrowIcon, PlayIcon} from "../../../../svg";
-import { heroSections } from "@/data/data";
+import { heroSections } from "@/Data/data";
 
 interface HeroSectionProps {
   sectionId: string;

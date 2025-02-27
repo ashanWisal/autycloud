@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { SelectAutyCloud } from "@/data/data";
+import { SelectAutyCloud } from "@/Data/data";
 
 export default function Card() {
   return (

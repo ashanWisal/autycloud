@@ -7,15 +7,16 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Head>
-        <title>
-        AutyCloud Privacy Policy
-        </title>
+        <title>AutyCloud Privacy Policy</title>
         <meta
           name="description"
           content="Learn how AutyCloud collects, uses, and protects your data. Ensure your privacy is respected with our transparent privacy policy"
           key="desc"
         />
-        <meta name="keywords" content="AutyCloud, privacy policy, data security, data protection" />
+        <meta
+          name="keywords"
+          content="AutyCloud, privacy policy, data security, data protection"
+        />
       </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 m-auto w-10/12 py-5">

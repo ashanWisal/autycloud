@@ -1,15 +1,15 @@
-import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
+import CustomerInformation from "../public/home-images/CustomerInfo.svg";
+import LockIcon from "../public/home-images/LockIconSheild.svg";
+import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
 import seamlessData from "../public/home-images/seamlessData.svg";
-import LockIcon from "../public/home-images/LockIconSheild.svg";
-import ReportDasshboard from "../public/home-images/ReportDasshboard.svg";
-import CustomerInfomation from "../public/home-images/CustomerInfo.svg";
+import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
 export const pricingPlans = [
   {
     id: "free",
     name: "Free",
     subLine: "Best for personal use.",
-    monthlyPrice: 0, 
+    monthlyPrice: 0,
     annuallyPrice: 0,
     features: [
       "Dashboard & Stats",
@@ -24,7 +24,7 @@ export const pricingPlans = [
     name: "Basic",
     subLine: "Best for individuals.",
     monthlyPrice: 30,
-    annuallyPrice: 300, 
+    annuallyPrice: 300,
     features: [
       "Dashboard & Stats",
       "Vehicles up to 100",
@@ -34,14 +34,14 @@ export const pricingPlans = [
       "Generate Reports",
       "Fine Managements",
     ],
-    isPopular: true, 
+    isPopular: true,
   },
   {
     id: "premium",
     name: "Premium",
     subLine: "For large teams & corporations.",
     monthlyPrice: 99,
-    annuallyPrice: 999, 
+    annuallyPrice: 999,
     features: [
       "Vehicles up to 1000",
       "Add Unlimited Owners",
@@ -68,8 +68,10 @@ export const pricingPlans = [
 export const heroSections = [
   {
     id: "heroSection1",
-    mainText: "Drive Your BusinessForward with Seamless Car Rental Management Software!",
-    subText: "Grow your car rental business with easy and smart management. Handle bookings, automate tasks, and improve customer service all in one place",
+    mainText:
+      "Drive Your BusinessForward with Seamless Car Rental Management Software!",
+    subText:
+      "Grow your car rental business with easy and smart management. Handle bookings, automate tasks, and improve customer service all in one place",
     buttonText: "Bring your business to the best scale 🚀",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
@@ -78,22 +80,24 @@ export const heroSections = [
   {
     id: "heroSection2",
     mainText: "Discover Products With the Best Pricing ",
-    subText: "Select from best plan, ensuring a perfect match. Need more or less? Customize your subscription for a seamless fit!",
+    subText:
+      "Select from best plan, ensuring a perfect match. Need more or less? Customize your subscription for a seamless fit!",
     buttonText: "The Best CRM System is Out Now!  🚀",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: "",
   },
- 
+
   {
     id: "heroSection3",
     mainText: "Reach Out to AutyCloud We're Here for You",
-    subText: "Have questions or need assistance? We're here to help! Reach out to us for inquiries, bookings, or support, and our team will get back to you as soon as possible.",
+    subText:
+      "Have questions or need assistance? We're here to help! Reach out to us for inquiries, bookings, or support, and our team will get back to you as soon as possible.",
     buttonText: "Drive Your Queries to Us",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: "",
-  }
+  },
 ];
 export const testimonials = [
   {
@@ -139,7 +143,8 @@ export const SelectAutyCloud = [
   {
     img: ReservationDashboard,
     heading1: "Enhanced Statistics",
-    desc1: "Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders.",
+    desc1:
+      "Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders.",
     btn5: "Organise your data",
     btn6: "Enhance custom report",
     btn7: "Store your data in Cloud",
@@ -148,7 +153,8 @@ export const SelectAutyCloud = [
   {
     img: seamlessData,
     heading2: "Seamless Rate Management",
-    desc2: "Our flexible pricing system makes it incredibly simple to handle rental rates. You can establish and adjust rates based on timeframes, vehicle types, categories, or other specific requirements.",
+    desc2:
+      "Our flexible pricing system makes it incredibly simple to handle rental rates. You can establish and adjust rates based on timeframes, vehicle types, categories, or other specific requirements.",
     btn9: "Set your own price",
     btn10: "Hourly",
     btn11: "Per Day",
@@ -156,8 +162,6 @@ export const SelectAutyCloud = [
     btn13: "Monthly",
   },
 ];
-
-
 
 export const CustomerAccManagement = [
   {
@@ -171,7 +175,8 @@ export const CustomerAccManagement = [
   {
     img: LockIcon,
     heading1: "Protect your business from fraud, without paperwork",
-    desc1: "Our real-time KYC and risk management tools secure every transaction, keeping your operations safe and compliant.",
+    desc1:
+      "Our real-time KYC and risk management tools secure every transaction, keeping your operations safe and compliant.",
     btn5: "Secure Transaction",
     btn6: "Real time KYC",
     btn7: "Risk Management Tool",
@@ -179,22 +184,22 @@ export const CustomerAccManagement = [
     btn9: "Monthly",
   },
   {
-    img: ReportDasshboard,
+    img: ReportDashboard,
     heading2: "Your Car Rental Business Reports",
-    desc2: "Create a professional rental Portal with one click or seamlessly embed booking tools into your existing site. Every change in your portal account automatically reflects on your customer-facing platform which is fully white-labelled and reflects your brand.",
+    desc2:
+      "Create a professional rental Portal with one click or seamlessly embed booking tools into your existing site. Every change in your portal account automatically reflects on your customer-facing platform which is fully white-labelled and reflects your brand.",
     btn10: "Organized Data",
     btn11: "Manage Earnings",
     btn12: "Notes",
     btn13: "Bonds",
     btn14: "Reports",
   },
- 
 ];
 export const CustomerInfo = {
   About: "Customer Information",
-  img: CustomerInfomation,
+  img: CustomerInformation,
   name: "Lance Christensen",
   mail: "lance.christensen@gmail.com",
   phone: "+44 4564 3377",
 };
-// export { SelectAutyCloud, CustomerAccManagement ,CustomerInfo};
+

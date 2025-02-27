@@ -9,12 +9,15 @@ export interface TestimnoialsProps {
 const Testimnoials = (props: TestimnoialsProps) => {
   return (
     <>
-      <div className="  border rounded-2xl p-4 box border-gray-400 mt-3 h-auto !w-[355px] font-SFPRODISPLAYREGULAR "id="testimonial" >
+      <div
+        className="  border rounded-2xl p-4 box border-gray-400 mt-3 h-auto !w-[355px] font-SFPRODISPLAYREGULAR "
+        id="testimonial"
+      >
         <div className="flex space-x-3 font-SFPRODISPLAYREGULAR">
           <div className="image">
-            {props?.TestimnoialImage && 
-            <Image src={props?.TestimnoialImage} alt="" width={50} />
-            }
+            {props?.TestimnoialImage && (
+              <Image src={props?.TestimnoialImage} alt="" width={50} />
+            )}
           </div>
           <div className="details">
             <h1 className="text-[19px] font-semibold">

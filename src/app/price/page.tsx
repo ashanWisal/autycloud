@@ -1,5 +1,5 @@
 import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
-import PricingProducts from "../../components/landing-page/Pricing-Products"; 
+import PricingProducts from "../../components/landing-page/Pricing-Products";
 import Navbar from "@/components/landing-page/navbar";
 import CommunityEdition from "@/components/landing-page/Community-Edition";
 import NewTestimonial from "@/components/landing-page/NewTestimonial";
@@ -16,10 +16,9 @@ function Price() {
         <NewTestimonial />
         <CTA />
         <div className="mt-10">
-           <Footer />
-           </div>
+          <Footer />
+        </div>
       </div>
-      
     </div>
   );
 }

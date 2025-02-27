@@ -471,10 +471,9 @@ a {
   background-position: center -500px;
   background-repeat: no-repeat;
   background-size: cover;
-  
 }
 .bg-community-frame {
-  background-image: url("../public/Pricing-Images/CommunityEdition_Frame.png"); 
+  background-image: url("../public/Pricing-Images/CommunityEdition_Frame.png");
   background-size: cover;
   background-position: center;
   min-height: 600px;
@@ -850,6 +849,3 @@ input:checked + .slider:before {
     transform: translate(0, 0) rotate(270deg);
   }
 }
-
-
-

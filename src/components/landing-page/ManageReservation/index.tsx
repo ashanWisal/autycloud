@@ -16,20 +16,20 @@ export default function ManageReservations() {
         </p>
         <div className="text-[14px] sm:text-[16px] text-white flex flex-wrap justify-center gap-4">
           <div className="flex  gap-4">
-          <button className="bg-[#FFFFFF33] rounded-[24px] px-3 py-2">
-            Organize Your Data
-          </button>
-          <button className="bg-[#FFFFFF33] rounded-[24px] px-2.5 py-2">
-            Always in Sync
-          </button>
+            <button className="bg-[#FFFFFF33] rounded-[24px] px-3 py-2">
+              Organize Your Data
+            </button>
+            <button className="bg-[#FFFFFF33] rounded-[24px] px-2.5 py-2">
+              Always in Sync
+            </button>
           </div>
           <div className="flex gap-4">
-          <button className="bg-[#FFFFFF33] rounded-[24px] px-2 py-2">
-            Work with any Team
-          </button>
-          <button className="bg-[#FFFFFF33] rounded-[24px] px-2 py-2">
-            Embedded Analytics
-          </button>
+            <button className="bg-[#FFFFFF33] rounded-[24px] px-2 py-2">
+              Work with any Team
+            </button>
+            <button className="bg-[#FFFFFF33] rounded-[24px] px-2 py-2">
+              Embedded Analytics
+            </button>
           </div>
         </div>
         <Image

@@ -29,8 +29,8 @@ export default function CustomerAccountManagement() {
               {index === 0
                 ? data.heading
                 : index === 1
-                ? data.heading1
-                : data.heading2}
+                  ? data.heading1
+                  : data.heading2}
             </h2>
 
             <p className="text-[#4D4D4D] text-sm leading-[24px] mb-4 text-left w-full">
@@ -55,11 +55,10 @@ export default function CustomerAccountManagement() {
                   <button className="border border-[#E6E6EB] px-3 py-3 rounded-[100px] bg-white text-sm hover:bg-[#F1F1F4] transition-colors duration-300">
                     {data.btn8}
                   </button>
-                 
                 </div>
                 <button className="border border-[#E6E6EB] px-3 py-3 rounded-[100px] bg-white text-sm hover:bg-[#F1F1F4] transition-colors duration-300">
-                    {data.btn9}
-                  </button>
+                  {data.btn9}
+                </button>
               </div>
             )}
 
@@ -124,16 +123,20 @@ export default function CustomerAccountManagement() {
             {index === 2 && (
               <>
                 <div className="grid grid-cols-2 gap-4 w-full mt-4">
-                  {[data.btn10, data.btn11, data.btn12, data.btn13, data.btn14].map(
-                    (btn, i) => (
-                      <button
-                        key={i}
-                        className="border border-[#F1F1F4] py-2 bg-white rounded-[24px] w-full text-sm hover:bg-[#F1F1F4] transition-colors duration-300"
-                      >
-                        {btn}
-                      </button>
-                    )
-                  )}
+                  {[
+                    data.btn10,
+                    data.btn11,
+                    data.btn12,
+                    data.btn13,
+                    data.btn14,
+                  ].map((btn, i) => (
+                    <button
+                      key={i}
+                      className="border border-[#F1F1F4] py-2 bg-white rounded-[24px] w-full text-sm hover:bg-[#F1F1F4] transition-colors duration-300"
+                    >
+                      {btn}
+                    </button>
+                  ))}
                 </div>
                 {data.img && (
                   <Image

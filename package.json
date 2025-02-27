@@ -15,7 +15,6 @@
     "autoprefixer": "10.4.15",
     "axios": "^1.5.0",
     "bootstrap": "^5.3.1",
-    "eslint": "8.48.0",
     "eslint-config-next": "13.4.19",
     "next": "^14.2.15",
     "postcss": "8.4.29",
@@ -31,6 +30,7 @@
     "typescript": "5.2.2"
   },
   "devDependencies": {
-    "@types/react-slick": "^0.23.13"
+    "@types/react-slick": "^0.23.13",
+    "eslint": "^8.57.1"
   }
 }

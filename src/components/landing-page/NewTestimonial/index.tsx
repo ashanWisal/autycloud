@@ -10,8 +10,10 @@ const Testimonials = () => {
         What Are Our Happy Users Saying
       </h2>
       <p className="text-gray-600 mt-2">
-  {"Don't just take our word for it! Hear from our happy customers about their seamless car rental experiences with Auty Cloud."}
-</p>
+        {
+          "Don't just take our word for it! Hear from our happy customers about their seamless car rental experiences with Auty Cloud."
+        }
+      </p>
 
       <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
         {testimonials.map((testimonial, index) => (

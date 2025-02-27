@@ -37,7 +37,6 @@ const Reason = () => {
       </div> */}
 
         <div className="flex flex-wrap gap-6  w-full ">
-        
           <div className="w-full lg:w-[38%] bg-white rounded-2xl box-bg-img shadow-custom">
             <ReasonCardTwo heading="Manage Your Reservations" />
           </div>

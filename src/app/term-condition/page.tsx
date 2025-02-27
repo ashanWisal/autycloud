@@ -7,15 +7,16 @@ const TermContion = () => {
   return (
     <>
       <Head>
-        <title>
-        AutyCloud Terms & Conditions
-        </title>
+        <title>AutyCloud Terms & Conditions</title>
         <meta
           name="description"
           content="Review our Terms & Conditions to understand the agreements and policies governing your use of the AutyCloud platform"
           key="desc"
         />
-        <meta name="keywords" content=" AutyCloud, terms and conditions, user agreement, privacy policy" />
+        <meta
+          name="keywords"
+          content=" AutyCloud, terms and conditions, user agreement, privacy policy"
+        />
       </Head>
       <Navbar bgColor="bg-[#5236ff]" />
       <div className="lg:w-1/2 w-10/12 m-auto  py-5">
@@ -68,8 +69,8 @@ const TermContion = () => {
 
         <p>
           You may not create a link to this website from another website or
-          document without autycloud.com prior written consent. Your use of
-          this website and any dispute arising out of such use of the website is
+          document without autycloud.com prior written consent. Your use of this
+          website and any dispute arising out of such use of the website is
           subject to the laws of India or other regulatory authority.
         </p>
 
@@ -82,13 +83,13 @@ const TermContion = () => {
         </p>
 
         <p>
-        autycloud.com will fully cooperate with any law enforcement
+          autycloud.com will fully cooperate with any law enforcement
           authorities or court order requesting or directing autycloud.com to
           disclose the identity of anyone posting such materials.
         </p>
 
         <p>
-        autycloud.com may change, edit, or remove any user material or
+          autycloud.com may change, edit, or remove any user material or
           conversations that are illegal, indecent, obscene or offensive, or
           that violates autycloud.com policies in any way.
         </p>
@@ -403,8 +404,8 @@ const TermContion = () => {
         </p>
 
         <p>
-          39) The refunds will be made by online transfer to the customer&rsquo;s
-          bank account. No cash refund requests.
+          39) The refunds will be made by online transfer to the
+          customer&rsquo;s bank account. No cash refund requests.
         </p>
 
         <p>

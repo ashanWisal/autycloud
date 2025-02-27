@@ -16,7 +16,7 @@ const PaymentSubscription: React.FC = () => {
     const getPayments = async () => {
       try {
         const paymentData = await axios.get(
-          `${process.env.BACKEND_BASE_URL}/api/plans`
+          `${process.env.BACKEND_BASE_URL}/api/plans`,
         );
         setPayment(paymentData?.data?.data);
       } catch (error) {
@@ -107,7 +107,7 @@ const PaymentSubscription: React.FC = () => {
                 <th key={planIndex} className="text-center p-4">
                   <div className="flex flex-col sm:flex-row items-center">
                     <p className="text-4xl font-bold text-[#5236FF] sm:text-2xl md:text-4xl">
-                      £{showPlans ? plan.price ?? 0 : (plan.price ?? 0) * 12}
+                      £{showPlans ? (plan.price ?? 0) : (plan.price ?? 0) * 12}
                     </p>
                     <p className="text-base mt-3 sm:mt-0 sm:ml-1 text-[#151418]">
                       {!showPlans ? "/Yearly" : "/Monthly"}

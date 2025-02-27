@@ -5,8 +5,10 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "AutyCloud: Streamlined Car Rental Management Software & CRM Solutions",
-  description: "Enhance your car rental business efficiency with AutyCloud's comprehensive management software and CRM solutions. Streamline operations, manage reservations, and boost growth with our user-friendly platform",
+  title:
+    "AutyCloud: Streamlined Car Rental Management Software & CRM Solutions",
+  description:
+    "Enhance your car rental business efficiency with AutyCloud's comprehensive management software and CRM solutions. Streamline operations, manage reservations, and boost growth with our user-friendly platform",
 };
 
 export default function RootLayout({

@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import React from "react";
 export interface ButtonProps {
@@ -8,15 +7,15 @@ export interface ButtonProps {
   icon?: React.ComponentType<{ className?: string }>;
 }
 const ButtonLink = (props: ButtonProps) => {
-  const IconComponent = props.icon;
+  const IconComponent = props?.icon;
   return (
-    <button className={`py-3 my-btn text-sm font-light rounded-2xl  ${props.className}`}>
+    <button
+      className={`py-3 my-btn text-sm font-light rounded-2xl  ${props.className}`}
+    >
       <Link href={props?.buttonRoute ?? "#"}>
         <div className="flex items-center justify-center px-4">
           <span className="mr-2">{props?.buttonTitle}</span>
-          {IconComponent && (
-            <IconComponent />
-          )}
+          {IconComponent && <IconComponent />}
         </div>
       </Link>
     </button>

@@ -16,7 +16,6 @@ const FeatureBox = (props: FeatureBoxProps) => {
             <Image
               src={props?.featureBoxIcon}
               alt="CloudImage"
-              
               className="w-16 h-[53px] object-contain m-auto"
             />
           </div>

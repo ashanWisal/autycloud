@@ -1,7 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Logo from "../../../public/home-images/Rentfly-logo.png";
-import AutCloud from "../../../public/home-images/AutCloud.svg"
+import AutCloud from "../../../public/home-images/AutCloud.svg";
 import Link from "next/link";
 import Image from "next/image";
 import Button from "../button";
@@ -17,9 +17,19 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`res-pad px-[20px] py-3 flex items-center custom-nvabr  justify-between fixed z-50 w-full shadow-custom sm:backdrop-blur home-section ${props?.bgColor}`}
+        className={`absolute  top-12 res-pad 2xl:px-[200px] px-[110px] flex items-center custom-nvabr  justify-between   w-full  home-section ${props?.bgColor}`}
       >
-        <div className="menu hidden sm:hidden md:block">
+        <div className=" hidden sm:hidden lg:block">
+          <Link href={"/#home"}>
+            <Image
+              src={AutCloud}
+              width={220}
+              alt=""
+              className="cursor-pointer"
+            />
+          </Link>
+        </div>
+        <div className="menu hidden sm:hidden lg:block">
           <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg navbar-text">
             <li>
               <Link href={"/#home"}>Home</Link>
@@ -28,25 +38,20 @@ const Navbar = (props: NavbarProps) => {
               <Link href={"/#features"}>Features</Link>
             </li>
             <li>
-              <Link href={"/#pricing"}>Pricing</Link>
+              <Link href={"/price"}>Pricing</Link>
             </li>
             <li>
               <Link href={"/#testimonial"}>Testimonial</Link>
             </li>
             <li>
-              <Link href={"/#ContactUs"}>Contact Us</Link>
+              <Link href={"/ContactUs"}>Contact Us</Link>
             </li>
             <li>{/* <Link href={"/#faqs"}>FAQs</Link> */}</li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
           </ul>
         </div>
 
-        <div className=" absolute left-1/2 transform -translate-x-1/2  hidden md:block  ">
-          <Link href={"/#home"}>
-            <Image src={AutCloud} width={220} alt="" className="cursor-pointer" />
-          </Link>
-        </div>
-        <div className=" space-x-3 items-center font-SFPRO hidden sm:block">
+        <div className=" space-x-3 items-center font-SFPRO hidden lg:block">
           <Button
             buttonTitle="Login"
             className=" font-light text-lg  "
@@ -59,7 +64,7 @@ const Navbar = (props: NavbarProps) => {
           />
         </div>
       </nav>
-      <nav className="lg:hidden block bg-[#FFFFFF29]">
+      <nav className="lg:hidden block mt-2 bg-[#FFFFFF29]">
         <div className="px-3 py-3 flex justify-between ">
           <div className="">
             <Image src={AutCloud} width={200} alt="" />
@@ -96,7 +101,7 @@ const Navbar = (props: NavbarProps) => {
                   <Link href={"/#features"}>Features</Link>
                 </li>
                 <li>
-                  <Link href={"/#pricing"}>Pricing</Link>
+                  <Link href={"/price"}>Pricing</Link>
                 </li>
                 {/* <li>
                   <Link href={"/#services"}>Services</Link>
@@ -105,7 +110,7 @@ const Navbar = (props: NavbarProps) => {
                   <Link href={"/#testomonial"}>Testomonial</Link>
                 </li>
                 <li>
-                  <Link href={"/#contactUs"}>Contact Us</Link>
+                  <Link href={"/contactUs"}>Contact Us</Link>
                 </li>
                 <Button
                   buttonTitle="Login"

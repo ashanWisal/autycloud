@@ -13,9 +13,8 @@ export interface AdvantagesProps {
   additionals?: string[];
   optionsOne?: string;
   optionsTwo?: string;
-  optionsThree?:string;
+  optionsThree?: string;
   optionsFour?: string;
-  
 }
 const Advantages = (props: AdvantagesProps) => {
   return (
@@ -32,52 +31,50 @@ const Advantages = (props: AdvantagesProps) => {
           </div>
           <div className="text-[#010101] mt-3 font-SFPRO">
             {props?.advantagesExplaination}
-              <div className="extra-content mt-3 font-SFPRO">
-                {!!props?.additionals?.length &&
+            <div className="extra-content mt-3 font-SFPRO">
+              {!!props?.additionals?.length && (
                 <ul className="list-disc">
-                  {props?.additionals?.map((v, i) => (
-                    <li key={i}> {v} </li>
-                  ))}
+                  {props?.additionals?.map((v, i) => <li key={i}> {v} </li>)}
                 </ul>
-              }
-                <p>{props?.advantagesPara}</p>
-              </div>
+              )}
+              <p>{props?.advantagesPara}</p>
+            </div>
           </div>
           {/* <hr className="bg-gray-500 my-4" /> */}
           <div className="flex mt-6 font-SFPRO flex-col sm:flex-row">
-  <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700">
-    <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full flex items-center">
-      <Check className="text-blue-500 text-3xl inline-block" />
-      <span className="ml-2">{props?.optionsOne}</span>
-    </div>
-  </div>
-  <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700">
-    <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full flex items-center">
-      <Check className="text-blue-500 text-3xl inline-block" />
-      <span className="ml-2">{props?.optionsTwo}</span>
-    </div>
-  </div>
-</div>
+            <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full flex items-center">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                <span className="ml-2">{props?.optionsOne}</span>
+              </div>
+            </div>
+            <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700">
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full flex items-center">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                <span className="ml-2">{props?.optionsTwo}</span>
+              </div>
+            </div>
+          </div>
 
           <div className="flex mt-2 flex-col sm:flex-row">
             <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-            <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-              {props?.optionsThree}
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {props?.optionsThree}
               </div>
             </div>
             <div className="w-full sm:w-1/2 flex items-center text-sm font-semibold text-gray-700 ">
-            <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
-              <Check className="text-blue-500 text-3xl inline-block" />
-             {props?.optionsFour}
-             </div>
+              <div className="sm:bg-[#F1EFFF] py-2 px-3 rounded-full">
+                <Check className="text-blue-500 text-3xl inline-block" />
+                {props?.optionsFour}
+              </div>
             </div>
           </div>
         </div>
         <div className="lg:w-1/2 md:w-1/2 w-full lg:px-5 2xl:px-5 xl:px-5 px-3 mt-5 lg:mt-0 m-0">
           {props?.advantagesImage && (
             <div className="p-4  rounded-2xl">
-            <Image className="w-100 " src={props?.advantagesImage} alt="" />
+              <Image className="w-100 " src={props?.advantagesImage} alt="" />
             </div>
           )}
         </div>

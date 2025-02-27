@@ -12,7 +12,4 @@ export class AdvantagesColoumnEntity {
   optionsTwo?: string;
   optionsThree?: string;
   optionsFour?: string;
-
-
-
 }

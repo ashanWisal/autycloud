@@ -1,1 +1,1 @@
-export * from './advantages'
+export * from "./advantages";

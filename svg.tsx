@@ -30,7 +30,12 @@ export const ArrowIcon = () => {
       </g>
       <defs>
         <clipPath id="clip0_6_408">
-          <rect width="32" height="32" fill="white" transform="translate(0.5)" />
+          <rect
+            width="32"
+            height="32"
+            fill="white"
+            transform="translate(0.5)"
+          />
         </clipPath>
       </defs>
     </svg>

@@ -2,7 +2,7 @@ import CustomerInformation from "../public/home-images/CustomerInfo.svg";
 import LockIcon from "../public/home-images/LockIconSheild.svg";
 import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
-import seamlessData from "../public/home-images/SeamlessData.svg"; 
+import seamlessData from "../public/home-images/SeamlessData.svg";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
 export const pricingPlans = [
   {
@@ -202,4 +202,3 @@ export const CustomerInfo = {
   mail: "lance.christensen@gmail.com",
   phone: "+44 4564 3377",
 };
-

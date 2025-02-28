@@ -40,18 +40,18 @@ const Home = async () => {
           <Navbar />
           <HeroSection sectionId="heroSection1" />
           <ButtonSection />
-          <div className="flex justify-center">
-            <Image src={dashboard} alt="My Image" width={500} height={300} />
+          <div className="flex justify-center mt-20">
+            <Image src={dashboard} alt="My Image" width={1100} />
           </div>
-          <GrowingCommunity />
-          <WhySelectAutyCloud />
-          <ManageReservations />
-          <CustomerAccountManagement />
-          <NewTestimonial />
-          <CTA />
-          <div className="mt-10">
-            <Footer />
-          </div>
+        </div>
+        <GrowingCommunity />
+        <WhySelectAutyCloud />
+        <ManageReservations />
+        <CustomerAccountManagement />
+        <NewTestimonial />
+        <CTA />
+        <div className="mt-10">
+          <Footer />
         </div>
 
         {/* <Reason />

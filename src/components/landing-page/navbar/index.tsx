@@ -17,7 +17,7 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       <nav
-        className={`absolute  top-12 res-pad 2xl:px-[200px] px-[110px] flex items-center custom-nvabr  justify-between   w-full  home-section ${props?.bgColor}`}
+        className={`absolute  top-12 res-pad 2xl: px-[110px] flex items-center custom-nvabr  justify-between   w-full  home-section ${props?.bgColor}`}
       >
         <div className=" hidden sm:hidden lg:block">
           <Link href={"/#home"}>

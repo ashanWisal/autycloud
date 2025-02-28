@@ -69,10 +69,10 @@ export const heroSections = [
   {
     id: "heroSection1",
     mainText:
-      "Drive Your BusinessForward with Seamless Car Rental Management Software!",
+      "Drive Your Business Forward \n with Seamless Car Rental Management Software!",
     subText:
       "Grow your car rental business with easy and smart management. Handle bookings, automate tasks, and improve customer service all in one place",
-    buttonText: "Bring your business to the best scale 🚀",
+    buttonText: "The Best CRM System is Out Now!  🚀",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: "",
@@ -82,7 +82,7 @@ export const heroSections = [
     mainText: "Discover Products With the Best Pricing ",
     subText:
       "Select from best plan, ensuring a perfect match. Need more or less? Customize your subscription for a seamless fit!",
-    buttonText: "The Best CRM System is Out Now!  🚀",
+    buttonText: "Bring your business to the best scale 🚀",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: "",

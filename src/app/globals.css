@@ -1,7 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap");
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap"); */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
 @import "../../styles/font.css";
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));
@@ -26,7 +27,9 @@
 .payment-features:nth-last-child(1) {
   border-bottom: 0px !important;
 }
-
+body {
+  @apply font-lato;
+}
 h1,
 h2,
 h3,
@@ -36,15 +39,19 @@ h6,
 p {
   font-size: 16px;
   font-weight: 400;
-  font-family: "Roboto", "regular" !important;
+  /* font-family: "Roboto", "regular" !important; */
+  font-family:"lato"
+  
 }
 
 div {
-  font-family: "Roboto", "regular" !important;
+  /* font-family: "Roboto", "regular" !important; */
+  font-family: "Lato", "regular" !important;
 }
 
 span {
-  font-family: "Roboto", "regular" !important;
+  /* font-family: "Roboto", "regular" !important; */
+  font-family: "Lato", "regular" !important;
 }
 .payment-card:hover button {
   background-color: #2563eb;

@@ -26,8 +26,8 @@ export default function Card() {
               {index === 0
                 ? data.heading
                 : index === 1
-                  ? data.heading1
-                  : data.heading2}
+                ? data.heading1
+                : data.heading2}
             </h2>
 
             <p className="text-[#4D4D4D] text-sm leading-[24px] mb-4 text-left w-full">
@@ -68,11 +68,11 @@ export default function Card() {
                   </button>
                 </div>
                 {data.img && (
-                  <div className="relative mb-4 w-full mr-[-50px]">
+                  <div className="relative mt-16 w-full sm:w-[120%] lg:w-[130%] mx-auto">
                     <Image
                       src={data.img}
                       alt="Illustration"
-                      className="object-cover w-full h-auto"
+                      className="object-cover w-full h-auto scale-110"
                       layout="responsive"
                     />
                   </div>

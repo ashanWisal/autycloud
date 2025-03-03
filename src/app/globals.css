@@ -473,9 +473,14 @@ a {
 }
 
 .backgound-img {
-  /* border: 2px solid; */
   background-image: url(../public/home-images/dashboard-bg.svg);
   background-position: center -500px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.backgound-img-features {
+  background-image: url(../public/home-images/dashboard-bg.svg);
+  background-position: center -700px;
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -856,3 +861,9 @@ input:checked + .slider:before {
     transform: translate(0, 0) rotate(270deg);
   }
 }
+
+
+
+
+
+

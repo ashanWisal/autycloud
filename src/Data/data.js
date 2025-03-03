@@ -1,3 +1,32 @@
+import APIIntegrationsIcon from "../public/Features-images/API Integrations.svg";
+import AutomatedInvoiceGenerationIcon from "../public/Features-images/Automated Invoice Generation.svg";
+import AutomatedMaintenanceAlertsIcon from "../public/Features-images/Automated Maintenance Alerts.svg";
+import AutomatedOwnerPayoutsIcon from "../public/Features-images/Automated Owner Payouts.svg";
+import CompanySettingsCustomizationIcon from "../public/Features-images/Company Settings Customization.svg";
+import ComprehensiveReportingToolsIcon from "../public/Features-images/Comprehensive Reporting Tools.svg";
+import CustomerSelfServicePortalIcon from "../public/Features-images/CustomerSelf-ServicePortal.svg";
+import CustomizableRateManagementIcon from "../public/Features-images/Customizable Rate Management.svg";
+import CustomizableRentalAgreementsIcon from "../public/Features-images/Customizable Rental Agreements.svg";
+import DigitalVehicleInspectionsIcon from "../public/Features-images/Digital Vehicle Inspections.svg";
+import DynamicPricingSystemIcon from "../public/Features-images/Dynamic Pricing System.svg";
+import EnhancedStatisticsIcon from "../public/Features-images/EnhancedStatistics.svg";
+import ExpenseTrackingIcon from "../public/Features-images/Fleet Expense Tracking.svg";
+import FleetHealthMonitoringIcon from "../public/Features-images/Fleet Health Monitoring.svg";
+import FuelCostMonitoringIcon from "../public/Features-images/Fuel Cost Monitoring.svg";
+import InstantDamageReportingIcon from "../public/Features-images/Instant Damage Reporting.svg";
+import IntegratedCRMFunctionalityIcon from "../public/Features-images/Integrated CRM Functionality.svg";
+import IntegratedIdentityVerificationIcon from "../public/Features-images/Integrated Identity Verification.svg";
+import MileageTrackingAnalysisIcon from "../public/Features-images/Mileage Tracking & Analysis.svg";
+import OwnerManagementToolsIcon from "../public/Features-images/Owner Management Tools.svg";
+import PredictiveMaintenanceTrackingIcon from "../public/Features-images/Predictive Maintenance Tracking.svg";
+import RealTimeFleetUsageAnalyticsIcon from "../public/Features-images/Real-Time Fleet Usage Analytics.svg";
+import RealTimeReservationManagementIcon from "../public/Features-images/Real-Time Reservation Management.svg";
+import ReservationConflictResolutionIcon from "../public/Features-images/Reservation Conflict Resolution.svg";
+import ReservationRemindersIcon from "../public/Features-images/Reservation Reminders.svg";
+import RevenueProjectionAnalyticsIcon from "../public/Features-images/Revenue Projection Analytics.svg";
+import SettlementFineManagementIcon from "../public/Features-images/Settlement & Fine Management.svg";
+import UtilizationRateReportsIcon from "../public/Features-images/Utilization Rate Reports.svg";
+import VehicleAvailabilityTrackingIcon from "../public/Features-images/VehicleAvailabilityTracking.svg";
 import CustomerInformation from "../public/home-images/CustomerInfo.svg";
 import LockIcon from "../public/home-images/LockIconSheild.svg";
 import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
@@ -94,6 +123,16 @@ export const heroSections = [
     subText:
       "Have questions or need assistance? We're here to help! Reach out to us for inquiries, bookings, or support, and our team will get back to you as soon as possible.",
     buttonText: "Drive Your Queries to Us",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: "",
+  },
+  {
+    id: "heroSection4",
+    mainText: "AutyCloud Product Features",
+    subText:
+      "AutyCloud empowers car rental businesses with a comprehensive platform to streamline operations, enhance customer satisfaction, and drive growth. Explore these cutting-edge features tailored to meet your business needs.",
+    buttonText: "Features ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: "",
@@ -202,3 +241,209 @@ export const CustomerInfo = {
   mail: "lance.christensen@gmail.com",
   phone: "+44 4564 3377",
 };
+
+export const features = [
+  {
+    id: 1,
+    title: "Enhanced Statistics",
+    description:
+      "Analytics that can assist you in making informed and appropriate decisions across various aspects of your business, including reservations, car management, fine handling, and maintenance orders. These will guide your choices and actions in these specific areas, ultimately improving your decision-making process.",
+    img: EnhancedStatisticsIcon,
+  },
+  {
+    id: 2,
+    title: "Automated Owner Payouts",
+    description:
+      "Automated payout processing simplifies financial management for vehicle owners. By handling payouts seamlessly, you can reduce human error and save time, ensuring accurate and timely distribution.",
+    img: AutomatedOwnerPayoutsIcon,
+  },
+  {
+    id: 3,
+    title: "Vehicle Availability Tracking",
+    description:
+      "Monitor vehicle availability in real time to optimize fleet management and prevent overbooking. AutyCloud simplifies scheduling, so your cars are always ready when needed.",
+    img: VehicleAvailabilityTrackingIcon,
+  },
+  {
+    id: 4,
+    title: "Customer Self-Service Portal",
+    description:
+      "Empower your customers by letting them manage their own reservations, update personal details, and review rental agreements online. This self-service feature reduces admin calls and improves the rental experience.",
+    img: CustomerSelfServicePortalIcon,
+  },
+  {
+    id: 5,
+    title: "Automated Maintenance Alerts",
+    description:
+      "Ensure your fleet remains in peak condition with automated maintenance reminders. Track vehicle usage and set custom reminders for inspections, servicing, and repairs to avoid downtime.",
+    img: AutomatedMaintenanceAlertsIcon,
+  },
+  {
+    id: 6,
+    title: "Dynamic Pricing System",
+    description:
+      "Optimize your rental rates with dynamic pricing tools. Adjust prices based on demand, vehicle category, or rental duration in real-time to maximize revenue while staying competitive.",
+    img: DynamicPricingSystemIcon,
+  },
+  {
+    id: 7,
+    title: "Reservation Conflict Resolution",
+    description:
+      "Eliminate double bookings and last-minute conflicts with automated reservation conflict checks. AutyCloud ensures your schedules are seamless and error-free.",
+    img: ReservationConflictResolutionIcon,
+  },
+  {
+    id: 8,
+    title: "Dynamic Pricing System",
+    description:
+      "Keep a detailed log of all fleet-related expenses, from fuel costs to repairs. This will help you monitor your spending and identify effective cost-cutting strategies.",
+    img: ExpenseTrackingIcon,
+  },
+  {
+    id: 9,
+    title: "Customizable Rental Agreements",
+    description:
+      "Create and manage rental agreements tailored to your business policies. Automate the generation of contracts with digital signatures for a paperless, streamlined process.",
+    img: CustomizableRentalAgreementsIcon,
+  },
+  {
+    id: 10,
+    title: "Real-Time Reservation Management",
+    description:
+      "Handle reservations across multiple channels in real time. Whether bookings come via phone, website, or in-person, AutyCloud centralizes them into one easy-to-manage system.",
+    img: RealTimeReservationManagementIcon,
+  },
+  {
+    id: 11,
+    title: "Owner Management Tools",
+    description:
+      "Easily manage your vehicle owner network by storing all agreements, payouts, and correspondence in one place. Keep relationships professional and efficient with organized data.",
+    img: OwnerManagementToolsIcon,
+  },
+  {
+    id: 12,
+    title: "Integrated Identity Verification",
+    description:
+      "Verify customer identities securely and quickly with built-in ID verification processes. AutyCloud helps reduce risks and ensures customer eligibility before a reservation.",
+    img: IntegratedIdentityVerificationIcon,
+  },
+  {
+    id: 13,
+    title: "Revenue Projection Analytics",
+    description:
+      "Use advanced analytics to forecast future revenues, helping you plan your business growth while balancing costs and investments.",
+    img: RevenueProjectionAnalyticsIcon,
+  },
+  {
+    id: 14,
+    title: "Fleet Health Monitoring",
+    description:
+      "Health monitoring tools can help you gain insights into your fleet's overall condition. You can also receive alerts about vehicle performance and see when it's time for repairs or replacement.",
+    img: FleetHealthMonitoringIcon,
+  },
+  {
+    id: 15,
+    title: "Instant Damage Reporting",
+    description:
+      "With integrated photo and note features, your team can document vehicle damages instantly. Then, keep detailed records for insurance claims and customer accountability.",
+    img: InstantDamageReportingIcon,
+  },
+  {
+    id: 16,
+    title: "Settlement & Fine Management",
+    description:
+      "Handle fines and penalties efficiently with automation. Assign responsibility, generate invoices, and maintain accurate records for quick resolution.",
+    img: SettlementFineManagementIcon,
+  },
+  {
+    id: 17,
+    title: "Comprehensive Reporting Tools",
+    description:
+      "You can access detailed reports on revenue, fleet utilization, customer demographics, and more. Then, you can make data-driven decisions to improve your business operations.",
+    img: ComprehensiveReportingToolsIcon,
+  },
+  {
+    id: 18,
+    title: "Mileage Tracking & Analysis",
+    description:
+      "Track mileage automatically for each vehicle, ensuring accurate billing and efficient planning for maintenance scheduling.",
+    img: MileageTrackingAnalysisIcon,
+  },
+  {
+    id: 19,
+    title: "Company Settings Customization",
+    description:
+      "Flexible company settings allow you to configure the platform to your needs. You can adjust roles, permissions, and workflows to fit your unique operational structure.",
+    img: CompanySettingsCustomizationIcon,
+  },
+  {
+    id: 20,
+    title: "Integrated CRM Functionality",
+    description:
+      "Integrated CRM tools can strengthen customer relationships. They can also track customer histories, preferences, and feedback to enhance loyalty and create repeat business opportunities.",
+    img: IntegratedCRMFunctionalityIcon,
+  },
+  {
+    id: 21,
+    title: "Automated Invoice Generation",
+    description:
+      "Automated invoice generation and distribution will simplify billing and ensure faster payments and error-free transactions for customers and partners.",
+    img: AutomatedInvoiceGenerationIcon,
+  },
+  {
+    id: 22,
+    title: "Digital Vehicle Inspections",
+    description:
+      "Switch to paperless and efficient vehicle inspections. Use digital forms and checklists to speed up inspections and ensure accuracy.",
+    img: DigitalVehicleInspectionsIcon,
+  },
+  {
+    id: 23,
+    title: "Real-Time Fleet Usage Analytics",
+    description:
+      "Understand how your vehicles are being used with real-time data on mileage, timeframes, and revenue per car to optimize decisions about your fleet.",
+    img: RealTimeFleetUsageAnalyticsIcon,
+  },
+  {
+    id: 24,
+    title: "Reservation Reminders",
+    description:
+      "Send automated reminders to customers about their upcoming reservations, reducing no-shows and increasing operational efficiency.",
+    img: ReservationRemindersIcon,
+  },
+  {
+    id: 25,
+    title: "Customizable Rate Management",
+    description:
+      "Set flexible rental rates by hour, day, week, or month. Customize rates for different vehicle types and adjust for special promotions whenever needed.",
+    img: CustomizableRateManagementIcon,
+  },
+  {
+    id: 26,
+    title: "Predictive Maintenance Tracking",
+    description:
+      "Use advanced analytics to predict when a vehicle will need servicing, ensuring proactive fleet management and uninterrupted availability.",
+    img: PredictiveMaintenanceTrackingIcon,
+  },
+  {
+    id: 27,
+    title: "Fuel Cost Monitoring",
+    description:
+      "Track fuel expenses across your fleet to monitor costs and spot inefficiencies. Use this data to find savings opportunities.",
+    img: FuelCostMonitoringIcon,
+  },
+  {
+    id: 28,
+    title: "API Integrations",
+    description:
+      "Connect AutyCloud with your existing tools and software using API integrations to create a seamless workflow tailored to your business processes.",
+    img: APIIntegrationsIcon,
+  },
+  {
+    id: 29,
+    title: "Utilization Rate Reports",
+    description:
+      "Analyze fleet utilization and identify underused vehicles. Use these insights to redistribute resources and maximize profitability.",
+    img: UtilizationRateReportsIcon,
+  },
+];

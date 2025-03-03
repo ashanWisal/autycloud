@@ -35,7 +35,7 @@ const Navbar = (props: NavbarProps) => {
               <Link href={"/#home"}>Home</Link>
             </li>
             <li>
-              <Link href={"/#features"}>Features</Link>
+              <Link href={"/features"}>Features</Link>
             </li>
             <li>
               <Link href={"/price"}>Pricing</Link>
@@ -98,7 +98,7 @@ const Navbar = (props: NavbarProps) => {
                   <Link href={"/home"}>Home</Link>
                 </li>
                 <li>
-                  <Link href={"/#features"}>Features</Link>
+                  <Link href={"/features"}>Features</Link>
                 </li>
                 <li>
                   <Link href={"/price"}>Pricing</Link>

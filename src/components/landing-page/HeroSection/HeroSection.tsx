@@ -24,7 +24,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ sectionId }) => {
         {sectionData.isBtn && (
           <div className="mt-4 sm:mt-6">
             <ButtonLink
-              className="w-full sm:w-[325px] h-[50px] sm:h-[56px] rounded-[12px] border border-[rgba(255,255,255,0.15)] backdrop-blur-[24px] 
+              className="rounded-[12px] border border-[rgba(255,255,255,0.15)] backdrop-blur-[24px] 
                  shadow-md font-lato font-normal text-[16px] leading-[28px] text-center bg-[rgba(255,255,255,0.15)]"
               buttonTitle={sectionData.buttonText}
               buttonRoute={sectionData.buttonRoute}

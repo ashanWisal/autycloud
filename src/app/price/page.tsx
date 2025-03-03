@@ -11,6 +11,7 @@ function Price() {
       <div className="backgound-img relative">
         <Navbar />
         <HeroSection sectionId="heroSection2" />
+        </div>
         <PricingProducts />
         <CommunityEdition />
         <NewTestimonial />
@@ -18,7 +19,7 @@ function Price() {
         <div className="mt-10">
           <Footer />
         </div>
-      </div>
+      
     </div>
   );
 }

@@ -5,7 +5,7 @@ import CommunityEdition from "@/components/landing-page/Community-Edition";
 import NewTestimonial from "@/components/landing-page/NewTestimonial";
 import CTA from "@/components/landing-page/CTA";
 import Footer from "@/components/landing-page/footer";
-function Price() {
+function Pricing() {
   return (
     <div>
       <div className="backgound-img relative">
@@ -24,4 +24,4 @@ function Price() {
   );
 }
 
-export default Price;
+export default Pricing;

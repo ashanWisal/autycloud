@@ -32,19 +32,19 @@ const Navbar = (props: NavbarProps) => {
         <div className="menu hidden sm:hidden lg:block">
           <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg navbar-text">
             <li>
-              <Link href={"/#home"}>Home</Link>
-            </li>
-            <li>
               <Link href={"/features"}>Features</Link>
             </li>
             <li>
-              <Link href={"/price"}>Pricing</Link>
+              <Link href={"/pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"/#testimonial"}>Testimonial</Link>
+              <Link href={"/FAQ"}>FAQ&apos;s</Link>
             </li>
             <li>
-              <Link href={"/ContactUs"}>Contact Us</Link>
+              <Link href={"/Contact-us"}>Contact Us</Link>
+            </li>
+            <li>
+              <Link href={"#blog"}>Blogs</Link>
             </li>
             <li>{/* <Link href={"/#faqs"}>FAQs</Link> */}</li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}
@@ -95,22 +95,19 @@ const Navbar = (props: NavbarProps) => {
             <div className="menu bg-white text-black bg-opacity-25 rounded-xl">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
                 <li>
-                  <Link href={"/home"}>Home</Link>
-                </li>
-                <li>
                   <Link href={"/features"}>Features</Link>
                 </li>
                 <li>
-                  <Link href={"/price"}>Pricing</Link>
-                </li>
-                {/* <li>
-                  <Link href={"/#services"}>Services</Link>
-                </li> */}
-                <li>
-                  <Link href={"/#testomonial"}>Testomonial</Link>
+                  <Link href={"/pricing"}>Pricing</Link>
                 </li>
                 <li>
-                  <Link href={"/contactUs"}>Contact Us</Link>
+                  <Link href={"/FAQ"}>FAQ&apos;s</Link>
+                </li>
+                <li>
+                  <Link href={"/Contact-us"}>Contact Us</Link>
+                </li>
+                <li>
+                  <Link href={"#blog"}>Blogs</Link>
                 </li>
                 <Button
                   buttonTitle="Login"

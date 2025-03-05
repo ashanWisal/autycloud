@@ -137,6 +137,16 @@ export const heroSections = [
     isBtn: true,
     imageSrc: "",
   },
+  {
+    id: "heroSection5",
+    mainText: "Frequently Asked Questions",
+    subText:
+      "Have questions or need assistance? We're here to help! Reach out to us for inquiries, bookings, or support, and our team will get back to you as soon as possible",
+    buttonText: "FAQ's",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: "",
+  },
 ];
 export const testimonials = [
   {
@@ -446,4 +456,179 @@ export const features = [
       "Analyze fleet utilization and identify underused vehicles. Use these insights to redistribute resources and maximize profitability.",
     img: UtilizationRateReportsIcon,
   },
+];
+
+
+export const categories = [
+  "General Information",
+  "Booking & Reservations",
+  "Fleet & Vehicle Management",
+  "Customer Management",
+  "Insurance & Damage Claims",
+  "Security & Fraud Prevention",
+  "Reports & Analytics",
+];
+
+export const questionsData = [
+  
+  [
+    {
+      question: "What is AutyCloud?",
+      answer: "AutyCloud is a car rental management software designed to simplify rental operations and enhance customer management.",
+    },
+    {
+      question: "Who can use AutyCloud?",
+      answer: "AutyCloud is ideal for businesses managing car rentals, from small operators to large fleets.",
+    },
+    {
+      question: "Is AutyCloud cloud-based?",
+      answer: "Yes, AutyCloud operates on the cloud, ensuring your data is always secure and accessible.",
+    },
+    {
+      question: "Does AutyCloud offer customer support?",
+      answer: "Yes, we provide 24/7 customer support to assist with any queries.",
+    },
+    {
+      question: "Can I try AutyCloud before purchasing?",
+      answer: "Yes, we offer a free trial to explore the platform’s functionalities.",
+    },
+  ],
+ 
+  [
+    {
+      question: "How does AutyCloud handle bookings?",
+      answer: "AutyCloud allows quick and easy reservation management for past, current, and future bookings.",
+    },
+    {
+      question: "Can I customize rental quotes?",
+      answer: "Yes, you can generate personalized rental quotes with a few clicks.",
+    },
+    {
+      question: "Does it track car availability?",
+      answer: "Yes, AutyCloud monitors vehicle availability in real time for efficient operations.",
+    },
+    {
+      question: "Can customers modify their bookings?",
+      answer: "Yes, AutyCloud lets customers easily update or modify their reservations.",
+    },
+    {
+      question: "Is the booking system mobile-friendly?",
+      answer: "Yes, our booking system is optimized for both desktop and mobile use.",
+    },
+  ],
+
+  [
+    {
+      question: "Can I manage all my vehicles in one place?",
+      answer: "Yes, AutyCloud centralizes fleet and vehicle management on a single dashboard.",
+    },
+    {
+      question: "Does AutyCloud track vehicle usage?",
+      answer: "Yes, it tracks mileage, availability, and maintenance schedules for all vehicles.",
+    },
+    {
+      question: "Can I customize rental rates per vehicle?",
+      answer: "Yes, you can set hourly, daily, weekly, or monthly rates for each vehicle.",
+    },
+    {
+      question: "Does it support vehicle maintenance tracking?",
+      answer: "Yes, AutyCloud notifies you of upcoming vehicle maintenance requirements.",
+    },
+    {
+      question: "Can I monitor fuel and fine costs?",
+      answer: "Yes, the platform tracks fuel expenses and integrates fine management features.",
+    },
+  ],
+ 
+  [
+    {
+      question: "How does AutyCloud store customer information?",
+      answer: "AutyCloud securely stores all customer data in an easily accessible system.",
+    },
+    {
+      question: "Can customers manage their own accounts?",
+      answer: "Yes, customers can update their details and preferences through the self-service portal.",
+    },
+    {
+      question: "Does it support customer communication?",
+      answer: "Yes, it simplifies customer interactions with built-in communication tools.",
+    },
+    {
+      question: "Can I track customer history?",
+      answer: "Yes, AutyCloud provides a detailed history of customers’ bookings and activities.",
+    },
+    {
+      question: "How does AutyCloud improve customer service?",
+      answer: "It automates tasks, stores data centrally, and facilitates quick responses to customer needs.",
+    },
+  ],
+ 
+  [
+    {
+      question: "Does AutyCloud support insurance management?",
+      answer: "Yes, it streamlines insurance claims and related processes.",
+    },
+    {
+      question: "How does it track damage claims?",
+      answer: "Damage claims are logged, tracked, and categorized for easy management.",
+    },
+    {
+      question: "Can I upload documents for claims?",
+      answer: "Yes, you can upload and organize necessary claim documents within the platform.",
+    },
+    {
+      question: "Does it support recurring claim scenarios?",
+      answer: "Yes, recurring scenarios are pre-set for quicker claim resolution.",
+    },
+    {
+      question: "Can AutyCloud include claim details in reports?",
+      answer: "Yes, claim specifics can be integrated into financial or operational reports.",
+    },
+  ],
+
+  [
+    {
+      question: "How does AutyCloud ensure transaction security?",
+      answer: "We utilize real-time KYC checks and risk management tools to secure all transactions.",
+    },
+    {
+      question: "Does it protect sensitive customer data?",
+      answer: "Yes, AutyCloud prioritizes data security with robust encryption measures.",
+    },
+    {
+      question: "Can it detect fraudulent activities?",
+      answer: "Yes, risk analysis tools identify and alert you about potential fraud.",
+    },
+    {
+      question: "Is AutyCloud compliant with data protection regulations?",
+      answer: "Yes, the platform adheres to global data protection and privacy standards.",
+    },
+    {
+      question: "Does AutyCloud provide fraud prevention reports?",
+      answer: "Yes, you can generate risk and fraud prevention analytical reports.",
+    },
+  ],
+
+  [
+    {
+      question: "What type of reports can I generate?",
+      answer: "You can create reports on bookings, finances, customer data, and vehicle usage.",
+    },
+    {
+      question: "Are custom reports supported?",
+      answer: "Yes, AutyCloud allows you to design tailored reports based on your requirements.",
+    },
+    {
+      question: "Does it offer real-time analytics?",
+      answer: "Yes, real-time insights help you make fast, informed business decisions.",
+    },
+    {
+      question: "Can I track revenue performance?",
+      answer: "Yes, AutyCloud tracks earnings, bookings, and cost metrics in detail.",
+    },
+    {
+      question: "Are reports visualized on dashboards?",
+      answer: "Yes, dynamic dashboards present data visually for quick analysis.",
+    },
+  ],
 ];

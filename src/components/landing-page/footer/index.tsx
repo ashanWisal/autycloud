@@ -3,7 +3,7 @@ import React from "react";
 import Link from "next/link";
 import AutCloud from "../../../public/home-images/AutyCloudDark.svg";
 import footerbg from "../../../public/home-images/footerbg.png";
-import { FacebookIcon, InstaIcon, LinkedInIcon} from "../../../../svg";
+import { FacebookIcon, InstaIcon, LinkedInIcon } from "../../../../svg";
 
 const FooterLargeScreen = () => {
   return (
@@ -42,7 +42,7 @@ const FooterLargeScreen = () => {
               <Link href={"/#whyautycloud"}>Why Auty Cloud</Link>
             </li> */}
             <li>
-              <Link href={"/price"}>Pricing</Link>
+              <Link href={"/pricing"}>Pricing</Link>
             </li>
             <li>
               <Link href={"/#privacy-policy"}>FAQs</Link>
@@ -60,30 +60,38 @@ const FooterLargeScreen = () => {
           </ul>
 
           <div className="flex flex-col md:flex-row items-center justify-between pl-6 md:pl-[30px] w-full mt-12 md:mt-36">
- 
-  <div className="w-full mt-20 md:w-auto flex flex-col md:text-left">
-    <p className="font-bold text-lg text-white">Contact Us</p>
-    <p className="font-medium text-base text-[#8F9FA3]">+971 56 559 6329‬</p>
-    <p className="font-medium text-base text-[#8F9FA3]">info@autycloud.com</p>
-  </div>
+            <div className="w-full mt-20 md:w-auto flex flex-col md:text-left">
+              <p className="font-bold text-lg text-white">Contact Us</p>
+              <p className="font-medium text-base text-[#8F9FA3]">
+                <a href="tel:+971565596329" className="hover:text-[#5236FF]">
+                  +971 56 559 6329‬
+                </a>
+              </p>
+              <p className="font-medium text-base text-[#8F9FA3]">
+                <a
+                  href="mailto:info@autycloud.com"
+                  className="hover:text-[#5236FF]"
+                >
+                  info@autycloud.com
+                </a>
+              </p>
+            </div>
 
-
-  <div className="flex flex-col space-y-4 mt-4 md:mt-0">
-    <Link href="https://www.facebook.com/autycloud">
-      <FacebookIcon />
-    </Link>
-    <Link href="https://www.instagram.com/autycloud/">
-      <InstaIcon />
-    </Link>
-    <Link href="https://www.linkedin.com/company/autycloud">
-      <LinkedInIcon />
-    </Link>
-    {/* <Link href="https://www.pinterest.com/autycloud/">
+            <div className="flex flex-col space-y-4 mt-4 md:mt-0">
+              <Link href="https://www.facebook.com/autycloud">
+                <FacebookIcon />
+              </Link>
+              <Link href="https://www.instagram.com/autycloud/">
+                <InstaIcon />
+              </Link>
+              <Link href="https://www.linkedin.com/company/autycloud">
+                <LinkedInIcon />
+              </Link>
+              {/* <Link href="https://www.pinterest.com/autycloud/">
       <Pinterest />
     </Link> */}
-  </div>
-</div>
-
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -125,7 +133,7 @@ const FooterSmallScreen = () => {
               <Link href={"/#whyautycloud"}>Why Auty Cloud</Link>
             </li> */}
             <li>
-              <Link href={"/price"}>Pricing</Link>
+              <Link href={"/pricing"}>Pricing</Link>
             </li>
             <li>
               <Link href={"/#privacy-policy"}>FAQs</Link>
@@ -135,7 +143,7 @@ const FooterSmallScreen = () => {
             </li> */}
 
             <li>
-              <Link href={"/ContactUs"}>Contact Us</Link>
+              <Link href={"/Contact-us"}>Contact Us</Link>
             </li>
             <li>
               <Link href={"#blog"}>Blog</Link>
@@ -145,10 +153,17 @@ const FooterSmallScreen = () => {
           <div className="mt-8 md:mt-12 text-center md:text-left">
             <p className="font-bold text-lg text-white">Contact Us</p>
             <p className="font-medium text-base text-[#8F9FA3]">
-              +971 56 559 6329‬
+              <a href="tel:+971565596329" className="hover:text-[#5236FF]">
+                +971 56 559 6329‬
+              </a>
             </p>
             <p className="font-medium text-base text-[#8F9FA3]">
-              info@autycloud.com
+              <a
+                href="mailto:info@autycloud.com"
+                className="hover:text-[#5236FF]"
+              >
+                info@autycloud.com
+              </a>
             </p>
           </div>
 

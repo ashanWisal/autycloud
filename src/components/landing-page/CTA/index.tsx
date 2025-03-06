@@ -1,5 +1,6 @@
 import Image from "next/image";
 import React from "react";
+import Link from "next/link";
 import CTAsite from "../../../public/Global-Images/CTA-Site.svg";
 
 export default function CTA() {
@@ -19,9 +20,11 @@ export default function CTA() {
           SmartOptimizer
         </p>
 
-        <button className="mt-6 w-[160px] sm:w-[180px] md:w-[184px] h-[50px] sm:h-[55px] md:h-[61px] rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[16px] sm:text-[18px] leading-[24px] sm:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC]">
-          Start Free Trial
-        </button>
+        <Link href="/Contact-us" passHref>
+          <button className="mt-6 w-[160px] sm:w-[180px] md:w-[184px] h-[50px] sm:h-[55px] md:h-[61px] rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[16px] sm:text-[18px] leading-[24px] sm:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC]">
+            Start Free Trial
+          </button>
+        </Link>
       </div>
     </div>
   );

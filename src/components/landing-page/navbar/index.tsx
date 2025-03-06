@@ -1,13 +1,13 @@
 "use client";
 import React, { useState } from "react";
-import Logo from "../../../public/home-images/Rentfly-logo.png";
+// import Logo from "../../../public/home-images/Rentfly-logo.png";
 import AutCloud from "../../../public/home-images/AutCloud.svg";
 import Link from "next/link";
 import Image from "next/image";
 import Button from "../button";
 import { MdNoEncryption } from "react-icons/md";
 import { GiCancel, GiHamburgerMenu } from "react-icons/gi";
-import Rent_logo from "../../../public/home-images/Rent_logo.png";
+// import Rent_logo from "../../../public/home-images/Rent_logo.png";
 
 export interface NavbarProps {
   bgColor?: string;
@@ -20,7 +20,7 @@ const Navbar = (props: NavbarProps) => {
         className={`absolute  top-12 res-pad 2xl: px-[110px] flex items-center custom-nvabr  justify-between   w-full  home-section ${props?.bgColor}`}
       >
         <div className=" hidden sm:hidden lg:block">
-          <Link href={"/#home"}>
+          <Link href={"/home"}>
             <Image
               src={AutCloud}
               width={220}

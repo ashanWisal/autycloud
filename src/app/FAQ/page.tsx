@@ -16,10 +16,6 @@ function Faq() {
         <div className="mt-[-250px] mb-16">
         <Accordion />
         </div>
-    
-
-      <CTA />
-      
       <div className="mt-10">
         <Footer />
       </div>

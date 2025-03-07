@@ -5,7 +5,7 @@ import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 import Navbar from "@/components/landing-page/navbar";
 import { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Features - AutyCloud",
+  title: "Our Features - AutyCloud",
   description:
     "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
   alternates: {

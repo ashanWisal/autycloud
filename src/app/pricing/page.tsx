@@ -7,7 +7,7 @@ import NewTestimonial from "@/components/landing-page/NewTestimonial";
 import { Metadata } from "next";
 import PricingProducts from "../../components/landing-page/Pricing-Products";
 export const metadata: Metadata = {
-  title: "Pricing - AutyCloud",
+  title: "Our Pricing - AutyCloud",
   description:
     "Explore AutyCloud flexible pricing plans for car rental businesses. Select the right package to enhance vehicle management, reporting, and customer service.",
   alternates: {

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description:
     "Boost your car rental business with AutyCloud’s all-in-one management software and CRM. Streamline operations, manage reservations, and grow faster.",
   alternates: {
-    canonical: "https://www.autycloud.com/",
+    canonical: "https://www.autycloud.com/home",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

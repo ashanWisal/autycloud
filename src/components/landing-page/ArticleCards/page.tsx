@@ -1,19 +1,15 @@
 "use client";
-import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
-import Navbar from "@/components/landing-page/navbar";
-import CTA from "@/components/landing-page/CTA";
+import { Card } from "@/components/card/Card";
 import Footer from "@/components/landing-page/footer";
-import Link from "next/link";
-import blogs_bg from "../../../public/blogs-image/blogs_bg.jpg";
+import Navbar from "@/components/landing-page/navbar";
 import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import styles from "../../../../src/app/blog/ArticleCard.module.css";
 import { CalenderIcon, WhiteArrowIcon } from "../../../../svg";
 import ArticleApi from "../../../app/api/articleapi";
-import { useEffect, useState } from "react";
-import car_img from "../../public/blogs-image/car_img.jpg";
-import { data } from "autoprefixer";
-import breakImage from "../../../components/images/image.png";
-import { Card } from "@/components/card/Card";
-import styles from "../../../../src/app/blog/ArticleCard.module.css";
+import breakImage from "../../../public/blogs-image/image.png";
+import blogs_bg from "../../../public/blogs-image/blogs_bg.jpg";
 
 interface DataProps {
   meta_title?: string;
@@ -62,8 +58,6 @@ function Page() {
   if (isError || !article) {
     return <div className="text-center mt-[200px]">Blog not found</div>;
   }
-
- 
 
   return (
     <div className=" au-base bg-white text-black relative img-Wrapper">

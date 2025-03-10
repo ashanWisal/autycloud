@@ -1,12 +1,12 @@
 "use client";
 
-import { useRouter, useParams } from "next/navigation";
-import { useEffect, useState } from "react";
-import Image from "next/image";
-import ArticleApi from "../../../../src/app/api/articleapi";
+import breakImage from "@/public/blogs-image/image.png";
 import useCheckMobileScreen from "@/hooks/UseCheckMobileScreen";
+import Image from "next/image";
 import Link from "next/link";
-import breakImage from "@/components/images/image.png";
+import { useParams, useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import ArticleApi from "../../../../src/app/api/articleapi";
 
 interface ArticleData {
   _id?: string;

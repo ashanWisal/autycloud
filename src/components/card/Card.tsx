@@ -2,15 +2,16 @@ import React from "react";
 import styles from "./Card.module.css";
 
 interface CardProps {
-  children: any;
-  className: any;
-  onClick?: any;
-  onMouseEnter?: any;
-  onMouseLeave?: any;
+  children: React.ReactNode;
+  className?: string;
+  onClick?: React.MouseEventHandler<HTMLDivElement>;
+  onMouseEnter?: React.MouseEventHandler<HTMLDivElement>;
+  onMouseLeave?: React.MouseEventHandler<HTMLDivElement>;
 }
+
 export const Card: React.FC<CardProps> = ({
   children,
-  className,
+  className = "",
   onClick,
   onMouseEnter,
   onMouseLeave,

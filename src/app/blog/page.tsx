@@ -1,12 +1,11 @@
-import React from 'react'
-import ArticleCards from "@/components/landing-page/ArticleCards/page"
+import ArticleCards from "@/components/landing-page/articleCards/page";
 
 const page = () => {
   return (
     <div>
-      <ArticleCards/>
+      <ArticleCards />
     </div>
-  )
-}
+  );
+};
 
-export default page
+export default page;

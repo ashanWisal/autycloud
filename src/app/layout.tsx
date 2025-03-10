@@ -1,4 +1,3 @@
-import { QueryClient } from "@tanstack/react-query";
 import "./globals.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import type { Metadata } from "next";
@@ -12,14 +11,11 @@ import Script from "next/script";
 //     "Enhance your car rental business efficiency with AutyCloud's comprehensive management software and CRM solutions. Streamline operations, manage reservations, and boost growth with our user-friendly platform",
 // };
 
-// const queryClient=new QueryClient();
-
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  
   return (
     <>
       <Script

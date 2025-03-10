@@ -8,7 +8,6 @@ import blogs_bg from "../../../public/blogs-image/blogs_bg.jpg";
 import Image from "next/image";
 import { CalenderIcon, WhiteArrowIcon } from "../../../../svg";
 import ArticleApi from "../../../app/api/articleapi";
-import { useQuery } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
 import car_img from "../../public/blogs-image/car_img.jpg";
 import { data } from "autoprefixer";
@@ -86,7 +85,7 @@ function Page() {
               </p>
             </div>
             <p className="font-normal text-[18px] text-white">
-              Nevertheless, the RAV4's powerplant is certainly adequate for the
+              Nevertheless, the RAV4 s powerplant is certainly adequate for the
               task, but no one will accuse the RAV4 of having best-in-class
               power handling, or driver engagement.
             </p>
@@ -103,7 +102,7 @@ function Page() {
       </div>
 
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mt-[60px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mt-[60px] article-content">
           {mydata?.data &&
             mydata?.data?.map((item, index) => (
               <Card
@@ -124,7 +123,7 @@ function Page() {
                         alt="car_img"
                         width={100}
                         height={100}
-                        className="w-full h-[253px] rounded-t-lg"
+                        className="w-full h-[253px] !rounded-2xl px-2 "
                       />
                     </div>
 

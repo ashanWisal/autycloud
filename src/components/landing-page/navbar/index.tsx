@@ -44,7 +44,7 @@ const Navbar = (props: NavbarProps) => {
               <Link href={"/Contact-us"}>Contact Us</Link>
             </li>
             <li>
-              <Link href={"#blog"}>Blogs</Link>
+              <Link href={"/blog"}>Blogs</Link>
             </li>
             <li>{/* <Link href={"/#faqs"}>FAQs</Link> */}</li>
             {/* <Button buttonTitle="Demo Version" buttonRoute={"/"} /> */}

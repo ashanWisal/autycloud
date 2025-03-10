@@ -17,7 +17,6 @@ const FeatureList = () => {
   }, []);
 
   return isMobile ? (
-
     <div className="container mx-auto px-6 py-12">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {features.map((feature) => (
@@ -47,7 +46,6 @@ const FeatureList = () => {
       </div>
     </div>
   ) : (
-
     <div className="container grid grid-cols-1 md:grid-cols-2 gap-6 p-6 !mt-[-300px]">
       {features.map((feature) => (
         <div

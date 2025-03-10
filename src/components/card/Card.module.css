@@ -1,0 +1,15 @@
+.card {
+  /* box-shadow: -05px 05px 10px 0px #dbdee166; */
+  padding: 30px;
+  border-radius: 20px;
+}
+/* .card:hover{
+  box-shadow: -10px 30px 70px 0px #dbdee166;
+  
+} */
+
+@media (max-width: 767px) {
+  .card {
+    padding: 30px 20px;
+  }
+}

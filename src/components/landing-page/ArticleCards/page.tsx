@@ -25,7 +25,7 @@ interface DataProps {
 interface DataPropsArray {
   data?: DataProps[];
 }
-function Page() {
+function ArticleCards() {
   const articleapi = new ArticleApi();
 
   const [article, setArticle] = useState<DataProps | null>(null);
@@ -167,4 +167,4 @@ function Page() {
   );
 }
 
-export default Page;
+export default ArticleCards;

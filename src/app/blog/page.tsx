@@ -1,9 +1,11 @@
-import ArticleCards from "@/components/landing-page/articleCards/page";
+
+import ArticleCards from "../../components/landing-page/ArticleCards/page"
 
 const page = () => {
   return (
     <div>
-      <ArticleCards />
+
+      <ArticleCards/>
     </div>
   );
 };

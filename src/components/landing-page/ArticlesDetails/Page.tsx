@@ -81,7 +81,7 @@ export default function ArticlesDetail() {
     return <div className="text-center mt-[200px]">Blog not found</div>;
   }
 
-  console.log("Meta Description:", article);
+
 
   return (
     <div className="container my-28 mb-50 flex flex-row ">

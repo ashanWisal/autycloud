@@ -84,7 +84,7 @@ export default function ArticlesDetail() {
   console.log("Meta Description:", article);
 
   return (
-    <div className="container my-28 mb-50 flex flex-row">
+    <div className="container my-28 mb-50 flex flex-row ">
       <div className="w-full md:w-[70%] mx-auto px-1.5  ">
         {article && article?.img && (
           <div className="w-full h-64 md:h-[550px]">

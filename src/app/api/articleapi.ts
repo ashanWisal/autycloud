@@ -16,3 +16,4 @@ export default class ArticleApi extends BaseApi{
         return data
       }
 }
+ 

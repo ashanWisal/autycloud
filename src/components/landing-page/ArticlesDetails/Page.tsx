@@ -76,15 +76,19 @@ export default function ArticlesDetail() {
   if (isLoading) {
     return <div className="text-center mt-[200px]">Loading...</div>;
   }
+  const cleanDescription = article?.main_description
+    ?.replace(/<p[^>]*>(&nbsp;|\s)*<\/p>/gi, "") 
+    ?.trim();
+
+  if (isLoading) {
+    return <div className="text-center mt-[200px]">Loading...</div>;
+  }
 
   if (isError || !article) {
     return <div className="text-center mt-[200px]">Blog not found</div>;
   }
-
-
-
   return (
-    <div className="container my-28 mb-50 flex flex-row ">
+    <div className="px-2 md:mx-40 md:my-28 mb-50 flex flex-row ">
       <div className="w-full md:w-[70%] mx-auto px-1.5  ">
         {article && article?.img && (
           <div className="w-full h-64 md:h-[550px]">
@@ -115,15 +119,15 @@ export default function ArticlesDetail() {
           {article?.meta_title}
         </h1>
         <div
-          dangerouslySetInnerHTML={{ __html: article?.main_description || "" }}
-          className="font-titillium mt-5 article-content"
-          style={
-            {
-              "--link-color": "#007bff",
-              "--link-hover-color": "#0056b3",
-            } as React.CSSProperties
-          }
-        />
+       dangerouslySetInnerHTML={{ __html: cleanDescription || "" }}
+       className="font-titillium mt-5 article-content"
+       style={
+         {
+           "--link-color": "#007bff",
+           "--link-hover-color": "#0056b3",
+         } as React.CSSProperties
+       }
+     />
       </div>
       {!isItMobile && (
         <div className="w-full md:w-[30%] ml-8 px-8 border-l-2 border-[#CC99F4]">

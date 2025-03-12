@@ -6,7 +6,7 @@ import Footer from '@/components/landing-page/footer'
 const page = () => {
   return (
     <div >
-      <div className='backgound-img relative  h-[200px]'>
+      <div className='backgound-img relative  md:h-[200px]'>
 
        <Navbar />
       </div>

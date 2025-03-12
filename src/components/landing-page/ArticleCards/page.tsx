@@ -121,17 +121,17 @@ function ArticleCards() {
                       />
                     </div>
 
-                    <p className="text-[24px] font-bold mt-2 mb-0 text-[#151418] px-3">
+                    <p className="text-[24px] font-bold mt-2 mb-0 text-[#151418]">
                       {item?.meta_title}
                     </p>
 
                     <div className="flex gap-2">
-                      <p className="text-[16px] font-normal text-[#4D4D4D] px-3">
+                      <p className="text-[16px] font-normal text-[#4D4D4D] ">
                         {item?.meta_descrption}
                       </p>
                     </div>
                     <div>
-                      <div className="flex gap-2 ml-4">
+                      <div className="flex gap-2">
                         <span>
                           <CalenderIcon />
                         </span>
@@ -147,7 +147,7 @@ function ArticleCards() {
                         </p>
                       </div>
                       <Link href={`/blog/${item?.url_name}`}>
-                        <span className="text-[#5236FF] font-semibold cursor-pointer pl-4">
+                        <span className="text-[#5236FF] font-semibold cursor-pointer">
                           Read More
                         </span>
                       </Link>

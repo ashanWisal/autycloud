@@ -869,6 +869,9 @@ input:checked + .slider:before {
   color: var(--link-color);
   text-decoration: underline;
   transition: color 0.2s ease;
+  color: #4286f4 !important ;
+  border-bottom:1px solid #4286f4 !important;
+
 }
 .article-content a:hover {
   color: var(--link-hover-color);
@@ -889,3 +892,6 @@ input:checked + .slider:before {
 }
 
 
+.article-content p:empty {
+  display: none;
+}

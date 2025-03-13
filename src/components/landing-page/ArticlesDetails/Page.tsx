@@ -1,7 +1,7 @@
 "use client";
 
-import breakImage from "@/public/blogs-image/image.png";
 import useCheckMobileScreen from "@/hooks/UseCheckMobileScreen";
+import breakImage from "@/public/blogs-image/image.png";
 import Image from "next/image";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
@@ -76,9 +76,6 @@ export default function ArticlesDetail() {
   if (isLoading) {
     return <div className="text-center mt-[200px]">Loading...</div>;
   }
-  const cleanDescription = article?.main_description
-    ?.replace(/<p[^>]*>(&nbsp;|\s)*<\/p>/gi, "") 
-    ?.trim();
 
   if (isLoading) {
     return <div className="text-center mt-[200px]">Loading...</div>;
@@ -88,11 +85,10 @@ export default function ArticlesDetail() {
     return <div className="text-center mt-[200px]">Blog not found</div>;
   }
   return (
-    <div className="px-2 md:mx-40 md:my-28 mb-50 flex flex-row ">
-      <div className="w-full md:w-[70%] mx-auto px-1.5  ">
+    <div className="container my-28 mb-50 flex flex-row">
+      <div className="w-full md:w-[70%] mx-auto px-1.5">
         {article && article?.img && (
           <div className="w-full h-64 md:h-[550px]">
-            {" "}
             <Image
               src={
                 article?.img !== ""
@@ -103,11 +99,10 @@ export default function ArticlesDetail() {
               height={150}
               width={200}
               className="mb-5 rounded-2xl w-full h-full"
-            />{" "}
+            />
           </div>
         )}
         <p className="font-bold font-titillium text-2xl pt-10">
-          {" "}
           {article?.createdAt &&
             new Date(article.createdAt).toLocaleDateString("en-US", {
               month: "long",
@@ -115,23 +110,30 @@ export default function ArticlesDetail() {
               year: "numeric",
             })}
         </p>
-        <h1 className="md:text-5xl text-3xl	font-bold capitalize text-[#071B2C] font-titillium text-left mt-6 ">
+        <h1 className="md:text-5xl text-3xl font-bold capitalize text-[#071B2C] font-titillium text-left mt-6 ">
           {article?.meta_title}
         </h1>
         <div
-       dangerouslySetInnerHTML={{ __html: cleanDescription || "" }}
-       className="font-titillium mt-5 article-content"
-       style={
-         {
-           "--link-color": "#007bff",
-           "--link-hover-color": "#0056b3",
-         } as React.CSSProperties
-       }
-     />
+          dangerouslySetInnerHTML={{
+            __html:
+              article?.main_description?.replace(
+                /<p[^>]*>(\s|&nbsp;|<strong>\s*(&nbsp;)*\s*<\/strong>)*<\/p>/g,
+                ""
+              ) || "",
+          }}
+          className="font-titillium text-lg text-gray-500 mt-5 article-content my-blog"
+          style={
+            {
+              "--link-color": "#007bff",
+              "--link-hover-color": "#0056b3",
+            } as React.CSSProperties
+          }
+        />
       </div>
+
       {!isItMobile && (
         <div className="w-full md:w-[30%] ml-8 px-8 border-l-2 border-[#CC99F4]">
-          <h1 className=" text-[27px]	font-bold capitalize text-[#071B2C] font-titillium text-center mt-6 ">
+          <h1 className="text-[27px] font-bold capitalize text-[#071B2C] font-titillium text-center mt-6">
             Recent Posts
           </h1>
           <div className="w-[70%] mx-auto mt-8">
@@ -142,7 +144,7 @@ export default function ArticlesDetail() {
                 onClick={() => console.log("clicking", post?.url_name)}
                 className="flex items-center justify-between flex-col mb-[40px]"
               >
-                <div className={`mb-[15px] `}>
+                <div className="mb-[15px]">
                   <Image
                     src={
                       post?.img !== ""
@@ -152,12 +154,12 @@ export default function ArticlesDetail() {
                     width={100}
                     height={100}
                     alt={post?.meta_title}
-                    className="w-full rounded-lg "
+                    className="w-full rounded-lg"
                   />
-                </div>{" "}
+                </div>
                 <h4 className="!text-[16px] font-bold leading-[20px] font-clash text-[#071B2C]">
                   {post?.meta_title}
-                </h4>{" "}
+                </h4>
               </Link>
             ))}
           </div>

@@ -873,25 +873,28 @@ input:checked + .slider:before {
   border-bottom:1px solid #4286f4 !important;
 
 }
-.article-content a:hover {
-  color: var(--link-hover-color);
-}
-.article-content ul {
-  list-style-type: disc;
-  padding-left: 2rem;
-}
-.article-content ol {
-  list-style-type: decimal;
-  padding-left: 2rem;
-}
-.article-content img {
-  max-width: 100%;
-  height: auto;
-  margin: 1rem 0;
-  border-radius: 0.5rem;
-}
 
 
-.article-content p:empty {
-  display: none;
-}
+  .article-content a {
+    color: var(--link-color) !important;
+    text-decoration: underline !important;
+    transition: color 0.2s ease !important;
+  }
+  .article-content a:hover {
+    color: var(--link-hover-color) !important;
+  }
+  .article-content ul {
+    list-style-type: disc !important;
+    padding-left: 2rem !important;
+  }
+  .article-content ol {
+    list-style-type: decimal !important;
+    padding-left: 2rem !important;
+  }
+  .article-content img {
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 1rem 0 !important;
+    border-radius: 0.5rem !important;
+  }
+

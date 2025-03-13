@@ -463,3 +463,17 @@ export const CalenderIcon = () => {
     </svg>
   );
 };
+
+
+export const NewWhiteCalender=()=>{
+  return(
+    <svg width="21" height="22" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M16.5 1V3M4.5 1V3" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.5 16L8.49999 12.3472C8.49999 12.1555 8.36325 12 8.19458 12H7.5M12.1297 16L13.4842 12.3492C13.5475 12.1785 13.4128 12 13.2207 12H11.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1 11.2432C1 6.88594 1 4.70728 2.25212 3.35364C3.50424 2 5.51949 2 9.55 2H11.45C15.4805 2 17.4958 2 18.7479 3.35364C20 4.70728 20 6.88594 20 11.2432V11.7568C20 16.1141 20 18.2927 18.7479 19.6464C17.4958 21 15.4805 21 11.45 21H9.55C5.51949 21 3.50424 21 2.25212 19.6464C1 18.2927 1 16.1141 1 11.7568V11.2432Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.5 7H16.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+
+  )
+}

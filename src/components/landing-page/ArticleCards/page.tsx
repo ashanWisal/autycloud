@@ -6,10 +6,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import styles from "../../../../src/app/blog/ArticleCard.module.css";
-import { CalenderIcon, WhiteArrowIcon } from "../../../../svg";
+import {
+  CalenderIcon,
+  NewWhiteCalender,
+  WhiteArrowIcon,
+} from "../../../../svg";
 import ArticleApi from "../../../app/api/articleapi";
-import breakImage from "../../../public/blogs-image/image.png";
 import blogs_bg from "../../../public/blogs-image/blogs_bg.jpg";
+import breakImage from "../../../public/blogs-image/image.png";
 
 interface DataProps {
   meta_title?: string;
@@ -23,30 +27,34 @@ interface DataProps {
 }
 
 interface DataPropsArray {
-  data?: DataProps[];
+  data: DataProps[];
 }
+
 function ArticleCards() {
   const articleapi = new ArticleApi();
+  const [mydata, setMyData] = useState<DataPropsArray | null>();
 
-  const [article, setArticle] = useState<DataProps | null>(null);
-
-  const [mydata, setMyData] = useState<DataPropsArray>();
+  const [newData, setNewData] = useState<DataProps | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
   const [isError, setIsError] = useState<boolean>(false);
 
   const getAllArticle = async () => {
     try {
       const data = await articleapi.getAllArticle();
-
-      setArticle(data?.data);
-
-      setMyData(data);
+      if (data?.data) {
+        setMyData(data);
+        setNewData(data.data[0]);
+      } else {
+        setIsError(true);
+      }
     } catch (error) {
-      console.log("error is", error);
+      console.error("Error fetching articles:", error);
+      setIsError(true);
     } finally {
       setLoading(false);
     }
   };
+
   useEffect(() => {
     getAllArticle();
   }, []);
@@ -55,40 +63,63 @@ function ArticleCards() {
     return <div className="text-center mt-[200px]">Loading...</div>;
   }
 
-  if (isError || !article) {
+  if (isError || !newData) {
     return <div className="text-center mt-[200px]">Blog not found</div>;
   }
 
+  const stripHtmlTags = (html: string) => {
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    return doc.body.textContent || "";
+  };
+
   return (
-    <div className=" au-base bg-white text-black relative img-Wrapper">
-      <div className="backgound-img-features relative  h-[200px]">
+    <div className="au-base bg-white text-black relative img-Wrapper">
+      <div className="backgound-img-features relative h-[200px]">
         <Navbar />
       </div>
+
       <div className="flex justify-center">
         <div
-          className="relative flex !justify-center items-center h-[616px] w-[1333px] bg-cover bg-center"
-          style={{ backgroundImage: `url(${blogs_bg.src})` }}
+          className="relative h-[616px] w-[1333px] bg-cover bg-center rounded-3xl"
+          style={{
+            backgroundImage: newData?.img
+              ? `url(${process.env.NEXT_PUBLIC_SERVER_URL}/${newData.img})`
+              : `url(${blogs_bg.src})`,
+          }}
         >
-          <div className="absolute bottom-0 left-0 p-6 backdrop-blur-xl rounded-[25px] ">
-            <div className="flex justify-between">
+          <div className="absolute bottom-0 left-0 p-6 backdrop-blur-xl rounded-[25px] w-full">
+            <div className="flex justify-between pl-11">
               <p className="text-white text-3xl font-bold">
-                Thinking about buying a Toyota RAV4?
+                {newData?.meta_title || "No Title"}
               </p>
-              <p className="cursor-pointer">
-                <WhiteArrowIcon />
-              </p>
+              <Link href={`/blog/${newData?.url_name}`}>
+                <p className="cursor-pointer">
+                  <WhiteArrowIcon />
+                </p>
+              </Link>
             </div>
-            <p className="font-normal text-[18px] text-white">
-              Nevertheless, the RAV4 s powerplant is certainly adequate for the
-              task, but no one will accuse the RAV4 of having best-in-class
-              power handling, or driver engagement.
+
+            <p className="font-normal text-[18px] text-white pl-11">
+              {newData?.meta_descrption
+                ? stripHtmlTags(newData?.meta_descrption).length > 1001
+                  ? stripHtmlTags(newData?.meta_descrption).substring(0, 100) +
+                    "..."
+                  : stripHtmlTags(newData?.meta_descrption)
+                : "No Description"}
             </p>
-            <div className="flex gap-4">
+
+            <div className="flex gap-4 pl-11">
               <p>
-                <CalenderIcon />
+                <NewWhiteCalender />
               </p>
-              <p className="text-[16px] font-normal text-[white]">
-                January 25, 2025
+              <p className="text-[16px] font-normal text-white">
+                {newData?.createdAt
+                  ? new Date(newData.createdAt).toLocaleDateString("en-US", {
+                      month: "long",
+                      day: "2-digit",
+                      year: "numeric",
+                    })
+                  : "No Date"}
               </p>
             </div>
           </div>
@@ -96,70 +127,67 @@ function ArticleCards() {
       </div>
 
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mt-[60px] article-content">
-          {mydata?.data &&
-            mydata?.data?.map((item, index) => (
-              <Card
-                className={`${styles.blogCard} border border-[#E4E8EE]`}
-                key={index}
-              >
-                <div key={index} className="w-full md:w-[48%] lg:w-[100%]">
-                  <div className="rounded-xl h-auto">
-                    <div
-                      className={`mb-[32px] md:!mt-[-30px] md:!mx-[-30px]  ${styles.blogImage}`}
-                    >
-                      <Image
-                        src={
-                          item?.img !== ""
-                            ? `${process.env.NEXT_PUBLIC_SERVER_URL}/${item?.img}`
-                            : breakImage
-                        }
-                        alt="car_img"
-                        width={100}
-                        height={100}
-                        className="w-full h-[253px] !rounded-2xl px-2 "
-                      />
-                    </div>
-
-                    <p className="text-[24px] font-bold mt-2 mb-0 text-[#151418]">
-                      {item?.meta_title}
-                    </p>
-
-                    <div className="flex gap-2">
-                      <p className="text-[16px] font-normal text-[#4D4D4D] ">
-                        {item?.meta_descrption}
-                      </p>
-                    </div>
-                    <div>
-                      <div className="flex gap-2">
-                        <span>
-                          <CalenderIcon />
-                        </span>
-                        <p>
-                          {new Date(item?.createdAt || "").toLocaleDateString(
-                            "en-US",
-                            {
-                              month: "long",
-                              day: "2-digit",
-                              year: "numeric",
-                            }
-                          )}
-                        </p>
-                      </div>
-                      <Link href={`/blog/${item?.url_name}`}>
-                        <span className="text-[#5236FF] font-semibold cursor-pointer">
-                          Read More
-                        </span>
-                      </Link>
-                    </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mt-[60px]">
+          {mydata?.data?.map((item, index) => (
+            <Card
+              className={`${styles.blogCard} border border-[#E4E8EE]`}
+              key={index}
+            >
+              <div key={index} className="w-full md:w-[48%] lg:w-[100%]">
+                <div className="rounded-xl h-auto">
+                  <div
+                    className={`mb-[32px] md:!mt-[-30px] md:!mx-[-30px] ${styles.blogImage}`}
+                  >
+                    <Image
+                      src={
+                        item?.img
+                          ? `${process.env.NEXT_PUBLIC_SERVER_URL}/${item.img}`
+                          : breakImage
+                      }
+                      alt="Blog Image"
+                      width={100}
+                      height={100}
+                      className="w-full h-[253px] !rounded-2xl px-2"
+                    />
                   </div>
+
+                  <Link href={`/blog/${item?.url_name}`}>
+                    <p className="text-[24px] font-bold mt-2 mb-0 text-[#151418]">
+                      {item?.meta_title || "No Title"}
+                    </p>
+                  </Link>
+
+                  <p className="text-[16px] font-normal text-[#4D4D4D]">
+                    {item?.meta_descrption || "No Description"}
+                  </p>
+
+                  <div className="flex gap-2">
+                    <span>
+                      <CalenderIcon />
+                    </span>
+                    <p>
+                      {item?.createdAt
+                        ? new Date(item.createdAt).toLocaleDateString("en-US", {
+                            month: "long",
+                            day: "2-digit",
+                            year: "numeric",
+                          })
+                        : "No Date"}
+                    </p>
+                  </div>
+
+                  <Link href={`/blog/${item?.url_name}`}>
+                    <span className="text-[#5236FF] font-semibold cursor-pointer">
+                      Read More
+                    </span>
+                  </Link>
                 </div>
-              </Card>
-            ))}
+              </div>
+            </Card>
+          ))}
         </div>
       </div>
 
-      {/* <CTA /> */}
       <div className="mt-10">
         <Footer />
       </div>

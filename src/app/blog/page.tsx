@@ -1,5 +1,5 @@
 
-import ArticleCards from "../../components/landing-page/ArticleCards/page"
+import ArticleCards from "../../components/landing-page/ArticleCards/page";
 
 const page = () => {
   return (

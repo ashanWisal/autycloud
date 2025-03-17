@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Explore the latest insights, tips, and trends on AutyCloud. Stay informed and inspired with our expertly crafted blogs!",
   alternates: {
-    canonical: "https://www.autycloud.com/blogs",
+    canonical: "https://www.autycloud.com/blog",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

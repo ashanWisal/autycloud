@@ -48,7 +48,6 @@ function ArticleCards() {
         setIsError(true);
       }
     } catch (error) {
-      console.error("Error fetching articles:", error);
       setIsError(true);
     } finally {
       setLoading(false);
@@ -83,8 +82,8 @@ function ArticleCards() {
           className="relative h-[616px] w-[1333px] bg-cover bg-center rounded-3xl"
           style={{
             backgroundImage: newData?.img
-              ? `url(${process.env.NEXT_PUBLIC_SERVER_URL}/${newData.img})`
-              : `url(${blogs_bg.src})`,
+              ? `url("${process.env.NEXT_PUBLIC_SERVER_URL}/${newData?.img}")`
+              : `url(${blogs_bg.src})`
           }}
         >
           <div className="absolute bottom-0 left-0 p-6 backdrop-blur-xl rounded-[25px] w-full">

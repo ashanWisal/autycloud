@@ -1,4 +1,4 @@
-import ArticleApi from "@/app/api/articleapi"; // Adjust if path differs
+import ArticleApi from "@/app/api/articleapi"; 
 
 export async function GET() {
   const baseUrl = process.env.FRONTEND_BASE_URL || "https://autycloud.com";
@@ -30,12 +30,13 @@ export async function GET() {
     const response = await articleApi.getAllArticle();
 
     const articles = Array.isArray(response?.data) ? response.data : [];
-console.log(articles, "articles")
+    console.log(articles, "articles");
+
     blogUrls = articles
       .filter((article) => article?.url_name)
       .map((article) => ({
         loc: `${baseUrl}/blog/${article.url_name}`,
-        lastmod: article.createdAt || new Date().toISOString(),
+        lastmod: article.updatedAt || new Date().toISOString(), // ✅ Use updatedAt instead of createdAt
       }));
   } catch (error) {
     console.error("❌ Failed to fetch blog articles for sitemap:", error);

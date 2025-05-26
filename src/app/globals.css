@@ -898,3 +898,8 @@ input:checked + .slider:before {
     border-radius: 0.5rem !important;
   }
 
+/* Add this CSS class to remove inline styles */
+.gtm-noscript-iframe {
+  display: none;
+  visibility: hidden;
+}

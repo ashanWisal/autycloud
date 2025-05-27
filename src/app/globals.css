@@ -903,3 +903,13 @@ input:checked + .slider:before {
   display: none;
   visibility: hidden;
 }
+/* globals.css */
+
+.hidden-img {
+  display: none;
+}
+
+.hidden-iframe {
+  display: none;
+  visibility: hidden;
+}

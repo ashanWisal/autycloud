@@ -1,6 +1,15 @@
+// src/app/layout.tsx
 import "./globals.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Script from "next/script";
+import Image from "next/image";
+import type { Metadata } from "next";
+
+// Optional: Define metadata for SEO
+export const metadata: Metadata = {
+  title: "AutyCloud Landing Page",
+  description: "Landing page with analytics integration",
+};
 
 export default function RootLayout({
   children,
@@ -8,28 +17,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
-      {/* Google Analytics (existing) */}
-      <Script
-        strategy="lazyOnload"
-        src={`https://www.googletagmanager.com/gtag/js?id=G-8F13FEB2H3`}
-      />
-      <Script strategy="lazyOnload" id="G-8F13FEB2H3">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-8F13FEB2H3');
-        `}
-      </Script>
-
-      <html lang="en">
-        {/* Google Analytics second ID (existing) */}
+    <html lang="en">
+      <head>
+        {/* Google Analytics - First ID */}
         <Script
           strategy="lazyOnload"
-          src={`https://www.googletagmanager.com/gtag/js?id=G-SDZ9G3GFP5`}
+          src="https://www.googletagmanager.com/gtag/js?id=G-8F13FEB2H3"
         />
-        <Script strategy="lazyOnload" id="6382138766">
+        <Script strategy="lazyOnload" id="google-analytics-1">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-8F13FEB2H3');
+          `}
+        </Script>
+
+        {/* Google Analytics - Second ID */}
+        <Script
+          strategy="lazyOnload"
+          src="https://www.googletagmanager.com/gtag/js?id=G-SDZ9G3GFP5"
+        />
+        <Script strategy="lazyOnload" id="google-analytics-2">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -40,7 +49,7 @@ export default function RootLayout({
           `}
         </Script>
 
-        {/* Microsoft Clarity (existing) */}
+        {/* Microsoft Clarity */}
         <Script id="microsoft-clarity" strategy="afterInteractive">
           {`
             (function(c,l,a,r,i,t,y){
@@ -51,7 +60,7 @@ export default function RootLayout({
           `}
         </Script>
 
-        {/* Google Tag Manager Script */}
+        {/* Google Tag Manager */}
         <Script id="gtm-script" strategy="afterInteractive">
           {`
             (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -86,20 +95,45 @@ export default function RootLayout({
           `}
         </Script>
 
-        <body>
-          {/* Google Tag Manager (noscript) iframe */}
-          <noscript>
-            <iframe
-              src="https://www.googletagmanager.com/ns.html?id=GTM-TGNWRTVP"
-              height="0"
-              width="0"
-              className="gtm-noscript-iframe"
-            />
-          </noscript>
+        {/* Facebook Meta Pixel */}
+        <Script id="facebook-pixel" strategy="afterInteractive">
+          {`
+            !function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', 'YOUR_PIXEL_ID');
+            fbq('track', 'PageView');
+          `}
+        </Script>
 
-          <div>{children}</div>
-        </body>
-      </html>
-    </>
+        {/* Facebook Pixel fallback */}
+        <noscript>
+          <Image
+            alt="Facebook Pixel"
+            height={1}
+            width={1}
+            src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"
+            className="hidden-img"
+          />
+        </noscript>
+      </head>
+      <body>
+        {/* GTM fallback */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-TGNWRTVP"
+            height="0"
+            width="0"
+            className="hidden-iframe"
+          />
+        </noscript>
+        <div>{children}</div>
+      </body>
+    </html>
   );
 }

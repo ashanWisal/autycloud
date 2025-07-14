@@ -45,10 +45,10 @@ const FooterLargeScreen = () => {
               <Link href={"/FAQ"}>FAQs</Link>
             </li>
             <li>
-              <Link href={"/ContactUs"}>Contact Us</Link>
+              <Link href={"/Contact-us"}>Contact Us</Link>
             </li>
             <li>
-              <Link href={"#"}>Blog</Link>
+              <Link href={"/blog"}>Blog</Link>
             </li>
           </ul>
 

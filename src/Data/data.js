@@ -33,6 +33,8 @@ import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
 import seamlessData from "../public/home-images/SeamlessData.svg";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
+<script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"></script>
+
 export const pricingPlans = [
   {
     id: "free",

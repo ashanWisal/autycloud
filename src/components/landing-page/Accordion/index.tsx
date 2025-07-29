@@ -20,7 +20,7 @@ const Accordion = () => {
   };
 
   return (
-    <div className="relative z-[9999] container flex flex-col sm:flex-row rounded-lg p-4 space-y-4 sm:space-y-0 sm:space-x-4">
+    <div className="relative max-w-[1328px] z-[9999] container flex flex-col sm:flex-row rounded-lg p-4 space-y-4 sm:space-y-0 sm:space-x-4">
 
       <div className="sm:basis-[40%] space-y-3 sm:space-y-4">
         {categories.map((category, index) => (

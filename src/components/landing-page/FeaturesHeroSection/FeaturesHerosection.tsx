@@ -1,0 +1,97 @@
+import React from "react";
+import ButtonLink from "../button";
+import Image from "next/image";
+import tickIcon from "@/public/Features-images/checkboxfeatures.png";
+import { featuresHeroSections } from "@/Data/data";
+import Link from "next/link";
+
+interface FeaturesHeroSectionProps {
+  sectionId: string;
+}
+
+const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
+  sectionId,
+}) => {
+  const sectionData = featuresHeroSections.find(
+    (section) => section.id === sectionId
+  );
+
+  if (!sectionData) {
+    return (
+      <div className="text-red-600 text-center">
+        Error: Feature section not found.
+      </div>
+    );
+  }
+
+  return (
+    <div className="w-full px-4 sm:px-6 md:px-10 lg:px-20 xl:px-32 py-8 sm:py-12 md:py-16 bg-white">
+      <div className="flex flex-col lg:flex-row items-center gap-6 sm:gap-8 md:gap-10 lg:gap-20 max-w-7xl mx-auto mt-16 sm:mt-24 md:mt-32 mb-16 sm:mb-24 md:mb-32">
+        {/* Left Side: Text - Left Aligned */}
+        <div className="flex-1 text-left w-full lg:w-auto">
+          {/* Main Heading */}
+          <h1 className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] font-bold text-[#5236FF] leading-[120%] tracking-[0%] mb-4 sm:mb-6 text-left font-lato">
+            {sectionData.mainText}
+          </h1>
+          
+          <p className="font-lato font-semibold text-[18px] sm:text-[20px] md:text-[22px] leading-[26px] sm:leading-[28px] md:leading-[30.8px] tracking-[0] text-[#000000] mb-6 sm:mb-8 text-left align-middle">
+            {sectionData.tagline}
+          </p>
+
+          {/* Subheading / Description */}
+          <p className="text-[14px] sm:text-[15px] md:text-[16px] font-normal text-[#4D4D4D] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0%] mb-6 sm:mb-8 text-left font-lato">
+            {sectionData.subText}
+          </p>
+
+          {/* CTA Button */}
+          {sectionData.isBtn && (
+            <div className="mt-4 sm:mt-6">
+              <Link href={sectionData.buttonRoute} passHref>
+                <button className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC] focus:outline-none">
+                  {sectionData.buttonText}
+                </button>
+              </Link>
+            </div>
+          )}
+
+          {/* Optional Extra Info - Feature Assurance List */}
+          {sectionData.featureAssuranceList && (
+            <ul className="space-y-2 sm:space-y-3 text-left mt-4 sm:mt-6">
+              {sectionData.featureAssuranceList.map((item, index) => (
+                <li
+                  key={index}
+                  className="flex items-center gap-2 sm:gap-3 text-black text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0] align-middle font-lato font-normal"
+                >
+                  <Image
+                    src={tickIcon}
+                    alt="tick"
+                    width={16}
+                    height={16}
+                    className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0"
+                  />
+                  <span className="flex-1">{item}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        {/* Right Side: Image */}
+        <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl h-[250px] sm:h-[300px] md:h-[350px] lg:h-[407px] mx-auto mt-8 lg:mt-0">
+          {sectionData.imageSrc && (
+            <Image
+              src={sectionData.imageSrc}
+              alt="Feature visual"
+              layout="fill"
+              objectFit="contain"
+              className="w-full h-full"
+              priority
+            />
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default FeaturesHeroSection;

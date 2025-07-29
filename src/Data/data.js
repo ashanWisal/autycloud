@@ -47,6 +47,12 @@ import airportCarRentalAgencies from "../public/Features-images/Car-Rentle.jpg";
 import fleetManagers from "../public/Features-images/FleetManagers .png";
 import carDealershipOfferingRentals from "../public/Features-images/CarDealershipofferingRentals.png";
 import tourOperatorsWithFleetManagementService from "../public/Features-images/Touroperators.png";
+import customerManagement from "../public/Features-images/customer-dashboard.png";
+import enhanceProductivity from "../public/Features-images/EnhanceProductivity.png";
+import superfastCRM from "../public/Features-images/SuperfastCRM .png";
+import customer from "../public/Features-images/Customerfriendlydashboard.png";
+import realtimeCustomer from "../public/Features-images/realtimecustomer.png";
+import savedUnlimitedCustomerRecords from "../public/Features-images/SavedUnlimitedCustomerRecords.png";
 <script
   async
   src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"
@@ -183,6 +189,21 @@ export const featuresHeroSections = [
       "Signup without Payment",
     ],
   },
+  {
+    id: "featuresHero2",
+    mainText: "Streamline Your Customer Workflow For Smarter Decisions",
+    // tagline: "Insight | Automation | Control",
+    subText:
+      "Auty Cloud Car Rental Software simplifies customer interactions with a seamless workflow, helping you make faster decisions, improve service, and grow your rental operations effortlessly.",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: customerManagement, // make sure this is imported at the top
+    featureAssuranceList: [
+      "No Payment Needed",
+      "Expert Support From Our Team",
+    ],
+  }
 ];
 
 // Define feature item type
@@ -252,13 +273,42 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 3,
+    heading: "Automated Customer For Rental Growth",
+    description:
+      "Auty Cloud Automates Customer management to boost rental growth, save time, and improve service. So you can focus on your scaling business.",
+    features: [
+      {
+        image: airportCarRentalAgencies, // Replace with actual image
+        title: "Safe and Reliable",
+      },
+      {
+        image: enhanceProductivity, // Replace with actual image
+        title: "Enhance Productivity",
+      },
+      {
+        image: superfastCRM, // Replace with actual image
+        title: "Superfast CRM",
+      },
+      {
+        image: savedUnlimitedCustomerRecords, // Replace with actual image
+        title: "Saved Unlimited Customer Records",
+      },
+    ],
+  },
 ];
 
 
 // Define features management data type
-export const featuresManagementData = {
-  heading: "Vehicle Management",
-  description: `
+
+
+// Dynamic Features Management Data
+export const featuresManagementDataArray = [
+  {
+    id: 1,
+    heading: "Vehicle Management",
+    description: `
 Auty Cloud enhances fleet management with practical and efficient features. The owner selection functions allow users to easily manage vehicle data by choosing specific owners from a simple drop down menu.
 
 Real-time status updates provide instant visibility into vehicle availability, reservation, and maintenance through dynamic counters. With clear insights and organized fleet monitoring, businesses can improve operational efficiency and maximize vehicle utilization.
@@ -269,11 +319,49 @@ Real-time status updates provide instant visibility into vehicle availability, r
 * Track and manage vehicle data with simplified controls  
 * Enhance operational efficiency and visibility with status updates  
 `,
-  image: vehicleManagement,
-};
-export const featuresRevenueData = {
-  heading: "Review your Revenue on Dashboard",
-  description: `
+    image: vehicleManagement,
+  },
+  {
+    id: 2,
+    heading: "User-Friendly Platform for Customers",
+    description: `
+  With Auty Cloud Car Rental Software, quickly find customers by name, Email, or phone number using a powerful real time search feature. View the complete customer profile, including contact details and Rental history, to gain full insight at a glance. Easily add new customers or update existing records to keep your customer database accurate and up-to-date.
+  
+  Track customer preferences, manage loyalty programs, and maintain detailed records of all interactions. The system offers automated follow-ups and personalized communication to improve customer satisfaction and retention rates.
+  
+  * Smart Customer Search  
+  * Complete Customer Profile  
+  * Easy Add & Edit  
+  * Centralized Customer Management  
+  * Faster Support and Service  
+  `,
+    image: customer,
+  },
+  {
+    id: 3,
+    heading: "Reservation Management",
+    description: `
+Optimize your booking process with advanced reservation management features. The system provides real-time availability tracking, automated booking confirmations, and flexible scheduling options to maximize your fleet utilization.
+
+Manage bookings across multiple channels, handle modifications efficiently, and provide instant confirmations to customers. The integrated calendar view and conflict resolution tools ensure smooth operations and customer satisfaction.
+
+* Real-time availability tracking  
+* Multi-channel booking management  
+* Automated confirmation system  
+* Flexible scheduling options  
+* Conflict resolution tools  
+`,
+    image: dashboardPreview,
+  },
+];
+
+
+// Dynamic Features Revenue Data
+export const featuresRevenueDataArray = [
+  {
+    id: 1,
+    heading: "Review your Revenue on Dashboard",
+    description: `
 Admins can track revenue effectively by selecting a custom date range (daily, weekly, monthly) based on their needs. The system provides a detailed earnings breakdown that updates in real time, allowing for clear visibility into daily performance. Additionally, a dynamic earnings graph helps visualize trends over time, making it easier to monitor business growth and make informed decisions.
 
 * Flexible data selection: Daily, weekly, or monthly ranges  
@@ -281,8 +369,39 @@ Admins can track revenue effectively by selecting a custom date range (daily, we
 * Trend visualization through interactive earnings graph  
 * Performance monitoring for smarter business decisions  
 `,
-  image: revenueOptimization,
-};
+    image: revenueOptimization,
+  },
+  {
+    id: 2,
+    heading: "Real Time Data Visibility",
+    description: `
+  Auty Cloud's dynamic customer table organizes essential data—such as ID, license number, and contact information—into a clear and accessible format for quick reference. Any updates made to customers' details are instantly reflected in the system, ensuring your records remain accurate and up-to-date in real time.
+  
+  * Organized Customer Data  
+  * Easy Data Access  
+  * Instant Data Synchronized  
+  * Real Time Accuracy  
+  * Streamline Management  
+  `,
+    image: realtimeCustomer, // Make sure this is imported correctly
+  },
+  {
+    id: 3,
+    heading: "Revenue Optimization Tools",
+    description: `
+Maximize your rental business revenue with intelligent pricing strategies and dynamic rate management. The system provides real-time pricing recommendations based on market demand, seasonal trends, and competitor analysis.
+
+Implement dynamic pricing rules, set up promotional campaigns, and track revenue performance with advanced analytics to ensure optimal profitability across all your rental operations.
+
+* Dynamic pricing strategies  
+* Market-based rate optimization  
+* Promotional campaign management  
+* Revenue performance tracking  
+* Competitive pricing analysis  
+`,
+    image: smartVehicleInsightExport,
+  },
+];
 // Features CTA Data
 export const featuresCTAData = [
   {
@@ -295,13 +414,13 @@ export const featuresCTAData = [
   },
   {
     id: 2,
-    mainText: "Transform your fleet management with powerful features",
+    mainText: "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
     buttonText: "Start Free Trial",
     buttonLink: "/Contact-us",
   },
   {
     id: 3,
-    mainText: "Boost your rental business with smart automation",
+    mainText: "Boost Customer Interest and Bookings with AutyCloud’s Smart Platform  – Book a Demo",
     buttonText: "Try for Free",
     buttonLink: "/Contact-us",
   },

@@ -1,9 +1,14 @@
 import React from "react";
 import Image from "next/image";
-import { featuresManagementData } from "@/Data/data";
+import { featuresManagementDataArray } from "@/Data/data";
 
-const FeaturesManagement: React.FC = () => {
-  const { heading, description, image } = featuresManagementData;
+interface FeaturesManagementProps {
+  managementId?: number;
+}
+
+const FeaturesManagement: React.FC<FeaturesManagementProps> = ({ managementId = 1 }) => {
+  const managementData = featuresManagementDataArray.find(item => item.id === managementId) || featuresManagementDataArray[0];
+  const { heading, description, image } = managementData;
 
   const renderDescription = (desc: string) => {
     const lines = desc.trim().split("\n").filter((line) => line.trim() !== "");

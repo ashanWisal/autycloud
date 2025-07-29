@@ -32,7 +32,7 @@ const Navbar = (props: NavbarProps) => {
   const featuresMenuItems = [
     { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
     { name: "Owner Page", href: "/features#owner" },
-    { name: "Customer Page", href: "/features#customer" },
+    { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
     { name: "Vehicles", href: "/features#vehicles" },
     { name: "Reservation", href: "/features#reservation" },
     { name: "Report", href: "/features#report" },

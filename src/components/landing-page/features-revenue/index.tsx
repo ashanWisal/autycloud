@@ -1,9 +1,14 @@
 import React from "react";
 import Image from "next/image";
-import { featuresRevenueData } from "@/Data/data"; 
+import { featuresRevenueDataArray } from "@/Data/data"; 
 
-const FeaturesManagementReverse: React.FC = () => {
-  const { heading, description, image } = featuresRevenueData;
+interface FeaturesRevenueProps {
+  revenueId?: number;
+}
+
+const FeaturesRevenue: React.FC<FeaturesRevenueProps> = ({ revenueId = 1 }) => {
+  const revenueData = featuresRevenueDataArray.find(item => item.id === revenueId) || featuresRevenueDataArray[0];
+  const { heading, description, image } = revenueData;
 
   const renderDescription = (desc: string) => {
     const lines = desc.trim().split("\n").filter((line) => line.trim() !== "");
@@ -33,7 +38,7 @@ const FeaturesManagementReverse: React.FC = () => {
         <div className="flex justify-center">
           <Image
             src={image}
-            alt="Features Management"
+            alt="Features Revenue"
             width={500}
             height={400}
             className="rounded-lg object-contain"
@@ -52,4 +57,4 @@ const FeaturesManagementReverse: React.FC = () => {
   );
 };
 
-export default FeaturesManagementReverse;
+export default FeaturesRevenue;

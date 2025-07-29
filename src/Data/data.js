@@ -32,8 +32,25 @@ import LockIcon from "../public/home-images/LockIconSheild.svg";
 import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
 import seamlessData from "../public/home-images/SeamlessData.svg";
+import dashboardPreview from "../public/Features-images/feature_dashboard.png";
+import mobileFriendlyDesign from "../public/Features-images/mobilefriendlydesign.png";
+import smartVehicleInsightExport from "../public/Features-images/SmartVehicleInsightExport.png";
+import revenueOptimization from "../public/Features-images/revenue_dashboard.png";
+import vehicleManagement from "../public/Features-images/vechicle-management.jpg";
+import powerfulSearchFilter from "../public/Features-images/PowerfulSearchFIlter.png";
+import errorFreeOperations from "../public/Features-images/ErrorFreeOperations.png";
+import enhancedBusinessVisibility from "../public/Features-images/EnhancedBusinessVisibility.png";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
-<script async src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"></script>
+import realtimeFeatures from "../public/Features-images/RealTimeReservation.png";
+import streamlineFeature from "../public/Features-images/Streamline.png";
+import airportCarRentalAgencies from "../public/Features-images/Car-Rentle.jpg";
+import fleetManagers from "../public/Features-images/FleetManagers .png";
+import carDealershipOfferingRentals from "../public/Features-images/CarDealershipofferingRentals.png";
+import tourOperatorsWithFleetManagementService from "../public/Features-images/Touroperators.png";
+<script
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"
+></script>;
 
 export const pricingPlans = [
   {
@@ -150,6 +167,171 @@ export const heroSections = [
     imageSrc: "",
   },
 ];
+export const featuresHeroSections = [
+  {
+    id: "featuresHero1",
+    mainText: "All in One Dashboard to Manage your Rental Business",
+    tagline: "Insight | Automation | Control",
+    subText:
+      "Auto Cloud's is your All in one control center for managing rentals fleet and finances. Get real time insights, automate routine tasks, and monitor performance across locations. Designed for simplicity and speed.",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: dashboardPreview,
+    featureAssuranceList: [
+      "Premium Business Support",
+      "Signup without Payment",
+    ],
+  },
+];
+
+// Define feature item type
+export const FeatureItem = {
+  image: "",
+  title: "",
+};
+
+// Define features section content type
+const FeaturesSectionContent = {
+  heading: "",
+  description: "",
+  features: [],
+};
+
+export const featuresSectionContent = [
+  {
+    id: 1,
+    heading: "Smart Features for Auty Cloud",
+    description:
+      "Auty Cloud delivers innovative solutions designed to future-proof your car rental business. Maintain a competitive edge with intelligent solutions that optimize operations and accelerate business growth.",
+    features: [
+      {
+        image: mobileFriendlyDesign,
+        title: "Mobile Friendly Design",
+      },
+      {
+        image: smartVehicleInsightExport,
+        title: "Smart Vehicle Insight Export",
+      },
+      {
+        image: powerfulSearchFilter,
+        title: "Powerful Search Filter",
+      },
+      {
+        image: errorFreeOperations,
+        title: "Error Free Operations",
+      },
+      {
+        image: enhancedBusinessVisibility,
+        title: "Enhanced Business Visibility",
+      },
+    ],
+  },
+
+  {
+    id: 2,
+    heading: "One Smart Solution for all vehicle rental operators in one place",
+    // description:
+    //   "Track all reservations live with up-to-date status like in-progress, confirmed, completed, or canceled. Real-time visualization and advanced filtering give actionable business insights.",
+    features: [
+      {
+        image: airportCarRentalAgencies, // Replace with actual image
+        title: "Airport car rental agencies",
+      },
+      {
+        image: fleetManagers, // Replace with actual image
+        title: "Fleet Managers ",
+      },
+      {
+        image: carDealershipOfferingRentals, // Replace with actual image
+        title: "Car Dealership offering Rentals ",
+      },
+      {
+        image: tourOperatorsWithFleetManagementService, // Replace with actual image
+        title: "Tour operators with fleet management service",
+      },
+    ],
+  },
+];
+
+
+// Define features management data type
+export const featuresManagementData = {
+  heading: "Vehicle Management",
+  description: `
+Auty Cloud enhances fleet management with practical and efficient features. The owner selection functions allow users to easily manage vehicle data by choosing specific owners from a simple drop down menu.
+
+Real-time status updates provide instant visibility into vehicle availability, reservation, and maintenance through dynamic counters. With clear insights and organized fleet monitoring, businesses can improve operational efficiency and maximize vehicle utilization.
+
+* Select vehicles easily using drop-down menu  
+* View real-time status of reserved, available, or under-maintenance vehicles  
+* Monitor fleet availability and maintenance efficiently  
+* Track and manage vehicle data with simplified controls  
+* Enhance operational efficiency and visibility with status updates  
+`,
+  image: vehicleManagement,
+};
+export const featuresRevenueData = {
+  heading: "Review your Revenue on Dashboard",
+  description: `
+Admins can track revenue effectively by selecting a custom date range (daily, weekly, monthly) based on their needs. The system provides a detailed earnings breakdown that updates in real time, allowing for clear visibility into daily performance. Additionally, a dynamic earnings graph helps visualize trends over time, making it easier to monitor business growth and make informed decisions.
+
+* Flexible data selection: Daily, weekly, or monthly ranges  
+* Real-time insights into revenue and performance  
+* Trend visualization through interactive earnings graph  
+* Performance monitoring for smarter business decisions  
+`,
+  image: revenueOptimization,
+};
+// Features CTA Data
+export const featuresCTAData = [
+  {
+    id: 1,
+    mainText:
+      "Start Your Journey today and unlock full access to all features with a 30 Days free trial - No Payment Required",
+
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
+  {
+    id: 2,
+    mainText: "Transform your fleet management with powerful features",
+    buttonText: "Start Free Trial",
+    buttonLink: "/Contact-us",
+  },
+  {
+    id: 3,
+    mainText: "Boost your rental business with smart automation",
+    buttonText: "Try for Free",
+    buttonLink: "/Contact-us",
+  },
+];
+
+export const realtimeFeaturesData = {
+  heading: "Real-Time Features & Analytics",
+  description: `
+Effectively monitor all reservations in real time, with precise status indicators reflecting whether booking is in progress, confirmed, completed, or canceled. Leverage a dynamic data-driven visualization that highlights reservation trends over time, complemented by advanced filtering options to analyze specific booking statuses, enabling informed operational and strategic decision making.
+
+* Instant reservation visibility  
+* Clear booking insights  
+* Enhanced analytics for business insights  
+`,
+  image: realtimeFeatures,
+};
+export const streamlineFeatureData = {
+  heading: "Streamline Your Operations",
+  description: `
+The dashboard features a mobile-ready, responsive design that ensures seamless functionality and an optimal user experience across all devices—from desktop to mobile. It offers easy export functionality, allowing users to download data in Excel or PDF formats for detailed analysis or team sharing. Advanced search and filtering options enable quick and precise location of specific vehicles, reservations, or earnings.
+
+* Responsive for all devices  
+* One-click data download  
+* Powerful lookup software  
+* Smart search & filters  
+`,
+  image: streamlineFeature,
+};
+
+
 export const testimonials = [
   {
     quote:
@@ -460,7 +642,6 @@ export const features = [
   },
 ];
 
-
 export const categories = [
   "General Information",
   "Booking & Reservations",
@@ -472,99 +653,118 @@ export const categories = [
 ];
 
 export const questionsData = [
-  
   [
     {
       question: "What is AutyCloud?",
-      answer: "AutyCloud is a car rental management software designed to simplify rental operations and enhance customer management.",
+      answer:
+        "AutyCloud is a car rental management software designed to simplify rental operations and enhance customer management.",
     },
     {
       question: "Who can use AutyCloud?",
-      answer: "AutyCloud is ideal for businesses managing car rentals, from small operators to large fleets.",
+      answer:
+        "AutyCloud is ideal for businesses managing car rentals, from small operators to large fleets.",
     },
     {
       question: "Is AutyCloud cloud-based?",
-      answer: "Yes, AutyCloud operates on the cloud, ensuring your data is always secure and accessible.",
+      answer:
+        "Yes, AutyCloud operates on the cloud, ensuring your data is always secure and accessible.",
     },
     {
       question: "Does AutyCloud offer customer support?",
-      answer: "Yes, we provide 24/7 customer support to assist with any queries.",
+      answer:
+        "Yes, we provide 24/7 customer support to assist with any queries.",
     },
     {
       question: "Can I try AutyCloud before purchasing?",
-      answer: "Yes, we offer a free trial to explore the platform’s functionalities.",
+      answer:
+        "Yes, we offer a free trial to explore the platform’s functionalities.",
     },
   ],
- 
+
   [
     {
       question: "How does AutyCloud handle bookings?",
-      answer: "AutyCloud allows quick and easy reservation management for past, current, and future bookings.",
+      answer:
+        "AutyCloud allows quick and easy reservation management for past, current, and future bookings.",
     },
     {
       question: "Can I customize rental quotes?",
-      answer: "Yes, you can generate personalized rental quotes with a few clicks.",
+      answer:
+        "Yes, you can generate personalized rental quotes with a few clicks.",
     },
     {
       question: "Does it track car availability?",
-      answer: "Yes, AutyCloud monitors vehicle availability in real time for efficient operations.",
+      answer:
+        "Yes, AutyCloud monitors vehicle availability in real time for efficient operations.",
     },
     {
       question: "Can customers modify their bookings?",
-      answer: "Yes, AutyCloud lets customers easily update or modify their reservations.",
+      answer:
+        "Yes, AutyCloud lets customers easily update or modify their reservations.",
     },
     {
       question: "Is the booking system mobile-friendly?",
-      answer: "Yes, our booking system is optimized for both desktop and mobile use.",
+      answer:
+        "Yes, our booking system is optimized for both desktop and mobile use.",
     },
   ],
 
   [
     {
       question: "Can I manage all my vehicles in one place?",
-      answer: "Yes, AutyCloud centralizes fleet and vehicle management on a single dashboard.",
+      answer:
+        "Yes, AutyCloud centralizes fleet and vehicle management on a single dashboard.",
     },
     {
       question: "Does AutyCloud track vehicle usage?",
-      answer: "Yes, it tracks mileage, availability, and maintenance schedules for all vehicles.",
+      answer:
+        "Yes, it tracks mileage, availability, and maintenance schedules for all vehicles.",
     },
     {
       question: "Can I customize rental rates per vehicle?",
-      answer: "Yes, you can set hourly, daily, weekly, or monthly rates for each vehicle.",
+      answer:
+        "Yes, you can set hourly, daily, weekly, or monthly rates for each vehicle.",
     },
     {
       question: "Does it support vehicle maintenance tracking?",
-      answer: "Yes, AutyCloud notifies you of upcoming vehicle maintenance requirements.",
+      answer:
+        "Yes, AutyCloud notifies you of upcoming vehicle maintenance requirements.",
     },
     {
       question: "Can I monitor fuel and fine costs?",
-      answer: "Yes, the platform tracks fuel expenses and integrates fine management features.",
+      answer:
+        "Yes, the platform tracks fuel expenses and integrates fine management features.",
     },
   ],
- 
+
   [
     {
       question: "How does AutyCloud store customer information?",
-      answer: "AutyCloud securely stores all customer data in an easily accessible system.",
+      answer:
+        "AutyCloud securely stores all customer data in an easily accessible system.",
     },
     {
       question: "Can customers manage their own accounts?",
-      answer: "Yes, customers can update their details and preferences through the self-service portal.",
+      answer:
+        "Yes, customers can update their details and preferences through the self-service portal.",
     },
     {
       question: "Does it support customer communication?",
-      answer: "Yes, it simplifies customer interactions with built-in communication tools.",
+      answer:
+        "Yes, it simplifies customer interactions with built-in communication tools.",
     },
     {
       question: "Can I track customer history?",
-      answer: "Yes, AutyCloud provides a detailed history of customers’ bookings and activities.",
+      answer:
+        "Yes, AutyCloud provides a detailed history of customers’ bookings and activities.",
     },
     {
       question: "How does AutyCloud improve customer service?",
-      answer: "It automates tasks, stores data centrally, and facilitates quick responses to customer needs.",
+      answer:
+        "It automates tasks, stores data centrally, and facilitates quick responses to customer needs.",
     },
   ],
- 
+
   [
     {
       question: "Does AutyCloud support insurance management?",
@@ -572,65 +772,79 @@ export const questionsData = [
     },
     {
       question: "How does it track damage claims?",
-      answer: "Damage claims are logged, tracked, and categorized for easy management.",
+      answer:
+        "Damage claims are logged, tracked, and categorized for easy management.",
     },
     {
       question: "Can I upload documents for claims?",
-      answer: "Yes, you can upload and organize necessary claim documents within the platform.",
+      answer:
+        "Yes, you can upload and organize necessary claim documents within the platform.",
     },
     {
       question: "Does it support recurring claim scenarios?",
-      answer: "Yes, recurring scenarios are pre-set for quicker claim resolution.",
+      answer:
+        "Yes, recurring scenarios are pre-set for quicker claim resolution.",
     },
     {
       question: "Can AutyCloud include claim details in reports?",
-      answer: "Yes, claim specifics can be integrated into financial or operational reports.",
+      answer:
+        "Yes, claim specifics can be integrated into financial or operational reports.",
     },
   ],
 
   [
     {
       question: "How does AutyCloud ensure transaction security?",
-      answer: "We utilize real-time KYC checks and risk management tools to secure all transactions.",
+      answer:
+        "We utilize real-time KYC checks and risk management tools to secure all transactions.",
     },
     {
       question: "Does it protect sensitive customer data?",
-      answer: "Yes, AutyCloud prioritizes data security with robust encryption measures.",
+      answer:
+        "Yes, AutyCloud prioritizes data security with robust encryption measures.",
     },
     {
       question: "Can it detect fraudulent activities?",
-      answer: "Yes, risk analysis tools identify and alert you about potential fraud.",
+      answer:
+        "Yes, risk analysis tools identify and alert you about potential fraud.",
     },
     {
       question: "Is AutyCloud compliant with data protection regulations?",
-      answer: "Yes, the platform adheres to global data protection and privacy standards.",
+      answer:
+        "Yes, the platform adheres to global data protection and privacy standards.",
     },
     {
       question: "Does AutyCloud provide fraud prevention reports?",
-      answer: "Yes, you can generate risk and fraud prevention analytical reports.",
+      answer:
+        "Yes, you can generate risk and fraud prevention analytical reports.",
     },
   ],
 
   [
     {
       question: "What type of reports can I generate?",
-      answer: "You can create reports on bookings, finances, customer data, and vehicle usage.",
+      answer:
+        "You can create reports on bookings, finances, customer data, and vehicle usage.",
     },
     {
       question: "Are custom reports supported?",
-      answer: "Yes, AutyCloud allows you to design tailored reports based on your requirements.",
+      answer:
+        "Yes, AutyCloud allows you to design tailored reports based on your requirements.",
     },
     {
       question: "Does it offer real-time analytics?",
-      answer: "Yes, real-time insights help you make fast, informed business decisions.",
+      answer:
+        "Yes, real-time insights help you make fast, informed business decisions.",
     },
     {
       question: "Can I track revenue performance?",
-      answer: "Yes, AutyCloud tracks earnings, bookings, and cost metrics in detail.",
+      answer:
+        "Yes, AutyCloud tracks earnings, bookings, and cost metrics in detail.",
     },
     {
       question: "Are reports visualized on dashboards?",
-      answer: "Yes, dynamic dashboards present data visually for quick analysis.",
+      answer:
+        "Yes, dynamic dashboards present data visually for quick analysis.",
     },
   ],
 ];

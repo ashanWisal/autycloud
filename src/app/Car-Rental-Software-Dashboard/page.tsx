@@ -41,11 +41,11 @@ function Features() {
         </div>
 
         <div>
-          <FeaturesManagement />
+          <FeaturesManagement managementId={1} />
         </div>
 
         <div>
-          <FeaturesRevenue />
+          <FeaturesRevenue revenueId={1} />
         </div>
 
         <div>

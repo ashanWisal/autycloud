@@ -21,7 +21,6 @@ const Accordion = () => {
 
   return (
     <div className="relative max-w-[1328px] z-[9999] container flex flex-col sm:flex-row rounded-lg p-4 space-y-4 sm:space-y-0 sm:space-x-4">
-
       <div className="sm:basis-[40%] space-y-3 sm:space-y-4">
         {categories.map((category, index) => (
           <div
@@ -49,7 +48,6 @@ const Accordion = () => {
         ))}
       </div>
 
-
       <div className="sm:basis-[60%] space-y-3 sm:space-y-4">
         {questionsData[selectedCategory].map((item, index) => (
           <div
@@ -65,9 +63,19 @@ const Accordion = () => {
               {item.question}
               <div className="w-4 h-4">
                 {selectedQuestion === index ? (
-                  <Image src={FAQMinusIcon} alt="Minus Icon" width={20} height={20} />
+                  <Image
+                    src={FAQMinusIcon}
+                    alt="Minus Icon"
+                    width={20}
+                    height={20}
+                  />
                 ) : (
-                  <Image src={FAQPlusIcon} alt="Plus Icon" width={20} height={20} />
+                  <Image
+                    src={FAQPlusIcon}
+                    alt="Plus Icon"
+                    width={20}
+                    height={20}
+                  />
                 )}
               </div>
             </div>

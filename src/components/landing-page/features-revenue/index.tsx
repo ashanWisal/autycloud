@@ -1,17 +1,22 @@
 import React from "react";
 import Image from "next/image";
-import { featuresRevenueDataArray } from "@/Data/data"; 
+import { featuresRevenueDataArray } from "@/Data/data";
 
 interface FeaturesRevenueProps {
   revenueId?: number;
 }
 
 const FeaturesRevenue: React.FC<FeaturesRevenueProps> = ({ revenueId = 1 }) => {
-  const revenueData = featuresRevenueDataArray.find(item => item.id === revenueId) || featuresRevenueDataArray[0];
+  const revenueData =
+    featuresRevenueDataArray.find((item) => item.id === revenueId) ||
+    featuresRevenueDataArray[0];
   const { heading, description, image } = revenueData;
 
   const renderDescription = (desc: string) => {
-    const lines = desc.trim().split("\n").filter((line) => line.trim() !== "");
+    const lines = desc
+      .trim()
+      .split("\n")
+      .filter((line) => line.trim() !== "");
     return (
       <div className="text-[16px] font-lato font-normal text-[#4D4D4D] leading-[150%] space-y-3">
         {lines.map((line, idx) => {

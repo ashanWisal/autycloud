@@ -6,7 +6,10 @@ const RealtimeFeatures: React.FC = () => {
   const { heading, description, image } = realtimeFeaturesData;
 
   const renderDescription = (desc: string) => {
-    const lines = desc.trim().split("\n").filter((line) => line.trim() !== "");
+    const lines = desc
+      .trim()
+      .split("\n")
+      .filter((line) => line.trim() !== "");
     return (
       <div className="text-[16px] font-lato font-normal text-[#4D4D4D] leading-[150%] space-y-3">
         {lines.map((line, idx) => {

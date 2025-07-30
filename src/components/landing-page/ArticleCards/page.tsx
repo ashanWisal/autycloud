@@ -83,7 +83,7 @@ function ArticleCards() {
           style={{
             backgroundImage: newData?.img
               ? `url("${process.env.NEXT_PUBLIC_SERVER_URL}/${newData?.img}")`
-              : `url(${blogs_bg.src})`
+              : `url(${blogs_bg.src})`,
           }}
         >
           <div className="absolute bottom-0 left-0 p-6 backdrop-blur-xl rounded-[25px] w-full">

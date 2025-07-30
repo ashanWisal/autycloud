@@ -1,4 +1,3 @@
-
 import Navbar from "@/components/landing-page/navbar";
 import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 import CTA from "@/components/landing-page/CTA";

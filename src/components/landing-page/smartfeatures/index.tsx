@@ -21,21 +21,26 @@ interface SmartFeaturesProps {
 }
 
 const SmartFeatures: React.FC<SmartFeaturesProps> = ({ featureId }) => {
-  const content = featuresSectionContent.find((item: any) => item.id === featureId);
+  const content = featuresSectionContent.find(
+    (item: any) => item.id === featureId,
+  );
 
   if (!content) return null;
 
   const { heading, description, features } = content;
 
   const renderDescription = (desc: string | undefined) => {
-    if (!desc || typeof desc !== 'string') return null;
+    if (!desc || typeof desc !== "string") return null;
 
-    if (desc.includes('**')) {
-      const parts = desc.split('**');
+    if (desc.includes("**")) {
+      const parts = desc.split("**");
       return (
         <div className="font-lato font-normal text-[#4D4D4D] text-base sm:text-lg leading-relaxed mx-auto">
           {parts.map((part, index) => (
-            <span key={index} className={index % 2 === 1 ? 'font-bold text-[#5236FF]' : ''}>
+            <span
+              key={index}
+              className={index % 2 === 1 ? "font-bold text-[#5236FF]" : ""}
+            >
               {part}
             </span>
           ))}
@@ -43,21 +48,28 @@ const SmartFeatures: React.FC<SmartFeaturesProps> = ({ featureId }) => {
       );
     }
 
-    if (desc.includes('*')) {
-      const lines = desc.split('\n').filter(line => line.trim() !== '');
+    if (desc.includes("*")) {
+      const lines = desc.split("\n").filter((line) => line.trim() !== "");
       return (
         <div className="font-lato font-normal text-[#4D4D4D] text-base sm:text-lg leading-relaxed mx-auto">
           {lines.map((line, index) => {
             const trimmed = line.trim();
-            if (trimmed.startsWith('*')) {
+            if (trimmed.startsWith("*")) {
               return (
-                <div key={index} className="flex items-start gap-2 justify-center mt-2">
+                <div
+                  key={index}
+                  className="flex items-start gap-2 justify-center mt-2"
+                >
                   <span className="text-[#5236FF] mt-1">•</span>
-                  <p className="m-0 p-0">{trimmed.replace('*', '').trim()}</p>
+                  <p className="m-0 p-0">{trimmed.replace("*", "").trim()}</p>
                 </div>
               );
             } else {
-              return <p key={index} className="mb-2">{trimmed}</p>;
+              return (
+                <p key={index} className="mb-2">
+                  {trimmed}
+                </p>
+              );
             }
           })}
         </div>
@@ -82,13 +94,18 @@ const SmartFeatures: React.FC<SmartFeaturesProps> = ({ featureId }) => {
         </div>
 
         <div className="flex flex-wrap justify-center gap-6">
-          {features.map((feature: { image: StaticImageData; title: string }, index: number) => (
-            <FeatureCard
-              key={index}
-              image={feature.image.src}
-              title={feature.title}
-            />
-          ))}
+          {features.map(
+            (
+              feature: { image: StaticImageData; title: string },
+              index: number,
+            ) => (
+              <FeatureCard
+                key={index}
+                image={feature.image.src}
+                title={feature.title}
+              />
+            ),
+          )}
         </div>
       </div>
     </section>

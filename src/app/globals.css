@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 /* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap"); */
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 @import "../../styles/font.css";
 .custom-radial-color {
   background-image: radial-gradient(rgba(33, 33, 86, 1), rgba(4, 4, 21, 1));
@@ -40,8 +40,7 @@ p {
   font-size: 16px;
   font-weight: 400;
   /* font-family: "Roboto", "regular" !important; */
-  font-family:"lato"
-  
+  font-family: "lato";
 }
 
 div {
@@ -862,41 +861,36 @@ input:checked + .slider:before {
   }
 }
 
-
-
-
 .article-content a {
   color: var(--link-color);
   text-decoration: underline;
   transition: color 0.2s ease;
   color: #4286f4 !important ;
-  border-bottom:1px solid #4286f4 !important;
-
+  border-bottom: 1px solid #4286f4 !important;
 }
 
-
-  .article-content a {
-    color: var(--link-color) !important;
-    text-decoration: underline !important;
-    transition: color 0.2s ease !important;
-  }
-  .article-content a:hover {
-    color: var(--link-hover-color) !important;
-  }
-  .article-content ul {
-    list-style-type: disc !important;
-    padding-left: 2rem !important;
-  }
-  .article-content ol {
-    list-style-type: decimal !important;
-    padding-left: 2rem !important;
-  }
-  .article-content img {
-    max-width: 100% !important;
-    height: auto !important;
-    margin: 1rem 0 !important;
-    border-radius: 0.5rem !important;
-  }
+.article-content a {
+  color: var(--link-color) !important;
+  text-decoration: underline !important;
+  transition: color 0.2s ease !important;
+}
+.article-content a:hover {
+  color: var(--link-hover-color) !important;
+}
+.article-content ul {
+  list-style-type: disc !important;
+  padding-left: 2rem !important;
+}
+.article-content ol {
+  list-style-type: decimal !important;
+  padding-left: 2rem !important;
+}
+.article-content img {
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 1rem 0 !important;
+  border-radius: 0.5rem !important;
+}
 
 /* Add this CSS class to remove inline styles */
 .gtm-noscript-iframe {

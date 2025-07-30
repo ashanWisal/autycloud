@@ -20,7 +20,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({ sectionId }) => {
   return (
     <div className="container mx-auto px-4 sm:px-10 lg:px-20 xl:px-40 text-center car-animation pt-10 sm:pt-20 pb-10">
       <div className="max-w-5xl mx-auto mt-20">
-        
         {sectionData.isBtn && (
           <div className="mt-4 sm:mt-6">
             <ButtonLink

@@ -26,8 +26,8 @@ export default function Card() {
               {index === 0
                 ? data.heading
                 : index === 1
-                ? data.heading1
-                : data.heading2}
+                  ? data.heading1
+                  : data.heading2}
             </h2>
 
             <p className="text-[#4D4D4D] text-sm leading-[24px] mb-4 text-left w-full">

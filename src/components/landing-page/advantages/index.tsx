@@ -34,7 +34,9 @@ const Advantages = (props: AdvantagesProps) => {
             <div className="extra-content mt-3 font-SFPRO">
               {!!props?.additionals?.length && (
                 <ul className="list-disc">
-                  {props?.additionals?.map((v, i) => <li key={i}> {v} </li>)}
+                  {props?.additionals?.map((v, i) => (
+                    <li key={i}> {v} </li>
+                  ))}
                 </ul>
               )}
               <p>{props?.advantagesPara}</p>

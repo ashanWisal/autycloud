@@ -2,57 +2,60 @@ import APIIntegrationsIcon from "../public/Features-images/API Integrations.svg"
 import AutomatedInvoiceGenerationIcon from "../public/Features-images/Automated Invoice Generation.svg";
 import AutomatedMaintenanceAlertsIcon from "../public/Features-images/Automated Maintenance Alerts.svg";
 import AutomatedOwnerPayoutsIcon from "../public/Features-images/Automated Owner Payouts.svg";
+import airportCarRentalAgencies from "../public/Features-images/Car-Rentle.jpg";
+import carDealershipOfferingRentals from "../public/Features-images/CarDealershipofferingRentals.png";
 import CompanySettingsCustomizationIcon from "../public/Features-images/Company Settings Customization.svg";
 import ComprehensiveReportingToolsIcon from "../public/Features-images/Comprehensive Reporting Tools.svg";
+import customerManagement from "../public/Features-images/customer-dashboard.png";
+import customer from "../public/Features-images/Customerfriendlydashboard.png";
 import CustomerSelfServicePortalIcon from "../public/Features-images/CustomerSelf-ServicePortal.svg";
 import CustomizableRateManagementIcon from "../public/Features-images/Customizable Rate Management.svg";
 import CustomizableRentalAgreementsIcon from "../public/Features-images/Customizable Rental Agreements.svg";
 import DigitalVehicleInspectionsIcon from "../public/Features-images/Digital Vehicle Inspections.svg";
 import DynamicPricingSystemIcon from "../public/Features-images/Dynamic Pricing System.svg";
+import effectData from "../public/Features-images/effectdata.png";
+import enhancedBusinessVisibility from "../public/Features-images/EnhancedBusinessVisibility.png";
 import EnhancedStatisticsIcon from "../public/Features-images/EnhancedStatistics.svg";
+import enhanceProductivity from "../public/Features-images/EnhanceProductivity.png";
+import errorFreeOperations from "../public/Features-images/ErrorFreeOperations.png";
+import dashboardPreview from "../public/Features-images/feature_dashboard.png";
 import ExpenseTrackingIcon from "../public/Features-images/Fleet Expense Tracking.svg";
 import FleetHealthMonitoringIcon from "../public/Features-images/Fleet Health Monitoring.svg";
+import fleetManagers from "../public/Features-images/FleetManagers .png";
 import FuelCostMonitoringIcon from "../public/Features-images/Fuel Cost Monitoring.svg";
 import InstantDamageReportingIcon from "../public/Features-images/Instant Damage Reporting.svg";
 import IntegratedCRMFunctionalityIcon from "../public/Features-images/Integrated CRM Functionality.svg";
 import IntegratedIdentityVerificationIcon from "../public/Features-images/Integrated Identity Verification.svg";
 import MileageTrackingAnalysisIcon from "../public/Features-images/Mileage Tracking & Analysis.svg";
+import mobileFriendlyDesign from "../public/Features-images/mobilefriendlydesign.png";
 import OwnerManagementToolsIcon from "../public/Features-images/Owner Management Tools.svg";
+import ownerManagement from "../public/Features-images/ownerManagement.png";
+import powerfulSearchFilter from "../public/Features-images/PowerfulSearchFIlter.png";
 import PredictiveMaintenanceTrackingIcon from "../public/Features-images/Predictive Maintenance Tracking.svg";
 import RealTimeFleetUsageAnalyticsIcon from "../public/Features-images/Real-Time Fleet Usage Analytics.svg";
 import RealTimeReservationManagementIcon from "../public/Features-images/Real-Time Reservation Management.svg";
+import realtimeCustomer from "../public/Features-images/realtimecustomer.png";
+import realtimeFeatures from "../public/Features-images/RealTimeReservation.png";
 import ReservationConflictResolutionIcon from "../public/Features-images/Reservation Conflict Resolution.svg";
 import ReservationRemindersIcon from "../public/Features-images/Reservation Reminders.svg";
 import RevenueProjectionAnalyticsIcon from "../public/Features-images/Revenue Projection Analytics.svg";
+import revenueOptimization from "../public/Features-images/revenue_dashboard.png";
+import savedUnlimitedCustomerRecords from "../public/Features-images/SavedUnlimitedCustomerRecords.png";
 import SettlementFineManagementIcon from "../public/Features-images/Settlement & Fine Management.svg";
+import smartVehicleInsightExport from "../public/Features-images/SmartVehicleInsightExport.png";
+import streamlineFeature from "../public/Features-images/Streamline.png";
+import superfastCRM from "../public/Features-images/SuperfastCRM .png";
+import tourOperatorsWithFleetManagementService from "../public/Features-images/Touroperators.png";
+import usercentric from "../public/Features-images/usercentric.png";
 import UtilizationRateReportsIcon from "../public/Features-images/Utilization Rate Reports.svg";
+import vehicleManagement from "../public/Features-images/vechicle-management.jpg";
 import VehicleAvailabilityTrackingIcon from "../public/Features-images/VehicleAvailabilityTracking.svg";
 import CustomerInformation from "../public/home-images/CustomerInfo.svg";
 import LockIcon from "../public/home-images/LockIconSheild.svg";
 import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
 import seamlessData from "../public/home-images/SeamlessData.svg";
-import dashboardPreview from "../public/Features-images/feature_dashboard.png";
-import mobileFriendlyDesign from "../public/Features-images/mobilefriendlydesign.png";
-import smartVehicleInsightExport from "../public/Features-images/SmartVehicleInsightExport.png";
-import revenueOptimization from "../public/Features-images/revenue_dashboard.png";
-import vehicleManagement from "../public/Features-images/vechicle-management.jpg";
-import powerfulSearchFilter from "../public/Features-images/PowerfulSearchFIlter.png";
-import errorFreeOperations from "../public/Features-images/ErrorFreeOperations.png";
-import enhancedBusinessVisibility from "../public/Features-images/EnhancedBusinessVisibility.png";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
-import realtimeFeatures from "../public/Features-images/RealTimeReservation.png";
-import streamlineFeature from "../public/Features-images/Streamline.png";
-import airportCarRentalAgencies from "../public/Features-images/Car-Rentle.jpg";
-import fleetManagers from "../public/Features-images/FleetManagers .png";
-import carDealershipOfferingRentals from "../public/Features-images/CarDealershipofferingRentals.png";
-import tourOperatorsWithFleetManagementService from "../public/Features-images/Touroperators.png";
-import customerManagement from "../public/Features-images/customer-dashboard.png";
-import enhanceProductivity from "../public/Features-images/EnhanceProductivity.png";
-import superfastCRM from "../public/Features-images/SuperfastCRM .png";
-import customer from "../public/Features-images/Customerfriendlydashboard.png";
-import realtimeCustomer from "../public/Features-images/realtimecustomer.png";
-import savedUnlimitedCustomerRecords from "../public/Features-images/SavedUnlimitedCustomerRecords.png";
 <script
   async
   src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"
@@ -199,11 +202,23 @@ export const featuresHeroSections = [
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: customerManagement, // make sure this is imported at the top
+    featureAssuranceList: ["No Payment Needed", "Expert Support From Our Team"],
+  },
+  {
+    id: "featuresHero3",
+    mainText: "Streamline Management of Vehicle Owner Details",
+    tagline: "Smooth | Quick | Integrated",
+    subText:
+      "Maintain accurate and organized owner records with a centralized system designed to support seamless data management and operational efficiency.",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: ownerManagement, // make sure this is imported at the top
     featureAssuranceList: [
-      "No Payment Needed",
-      "Expert Support From Our Team",
+      "Professional Support Team",
+      "Free access without Payment",
     ],
-  }
+  },
 ];
 
 // Define feature item type
@@ -275,13 +290,13 @@ export const featuresSectionContent = [
   },
   {
     id: 3,
-    heading: "Automated Customer For Rental Growth",
+    heading: "Fleet Owner Integration",
     description:
-      "Auty Cloud Automates Customer management to boost rental growth, save time, and improve service. So you can focus on your scaling business.",
+      "Fleet owner integration helps you manage different vehicle owners easily in one place. You can track which vehicles belong to which owner and share earnings correctly. It keeps everything clear and organized for smooth daily operations",
     features: [
       {
         image: airportCarRentalAgencies, // Replace with actual image
-        title: "Safe and Reliable",
+        title: "Improve Fleet Management",
       },
       {
         image: enhanceProductivity, // Replace with actual image
@@ -297,12 +312,31 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 4,
+    heading: "One Smart Solution for all vehicle rental operators in one place",
+    // description:
+    //   "Fleet owner integration helps you manage different vehicle owners easily in one place. You can track which vehicles belong to which owner and share earnings correctly. It keeps everything clear and organized for smooth daily operations",
+    features: [
+      {
+        image: airportCarRentalAgencies, // Replace with actual image
+        title: "Airport car rental agencies",
+      },
+      {
+        image: fleetManagers, // Replace with actual image
+        title: "Fleet Managers ",
+      },
+      {
+        image: carDealershipOfferingRentals, // Replace with actual image
+        title: "Car Dealership offering Rentals ",
+      },
+      {
+        image: tourOperatorsWithFleetManagementService, // Replace with actual image
+        title: "Tour operators with fleet management service",
+      },
+    ],
+  },
 ];
-
-
-// Define features management data type
-
-
 // Dynamic Features Management Data
 export const featuresManagementDataArray = [
   {
@@ -339,22 +373,19 @@ Real-time status updates provide instant visibility into vehicle availability, r
   },
   {
     id: 3,
-    heading: "Reservation Management",
+    heading: "User Centric Interface",
     description: `
-Optimize your booking process with advanced reservation management features. The system provides real-time availability tracking, automated booking confirmations, and flexible scheduling options to maximize your fleet utilization.
-
-Manage bookings across multiple channels, handle modifications efficiently, and provide instant confirmations to customers. The integrated calendar view and conflict resolution tools ensure smooth operations and customer satisfaction.
-
-* Real-time availability tracking  
-* Multi-channel booking management  
-* Automated confirmation system  
-* Flexible scheduling options  
-* Conflict resolution tools  
-`,
-    image: dashboardPreview,
+  Auty Cloud platform features a quick search function that lets you find any vehicle owner instantly using a dynamic search bar. The owner dashboard provides a comprehensive view of owner details, including contact information and vehicle data, all of which are accessible at a glance. Additionally, adding new owners is made simple with an easy-to-use interface that streamlines data entry and management.
+  
+  * Quickly find any vehicle owner with a smart search bar  
+  * View full owner details in a clear, organized dashboard  
+  * Add new owners easily using a simple input form  
+  * Keep all owner information in one central place  
+  * Update and manage owner records with minimal effort  
+  `,
+    image: usercentric,
   },
 ];
-
 
 // Dynamic Features Revenue Data
 export const featuresRevenueDataArray = [
@@ -387,19 +418,17 @@ Admins can track revenue effectively by selecting a custom date range (daily, we
   },
   {
     id: 3,
-    heading: "Revenue Optimization Tools",
+    heading: "Efficient Data Navigation",
     description: `
-Maximize your rental business revenue with intelligent pricing strategies and dynamic rate management. The system provides real-time pricing recommendations based on market demand, seasonal trends, and competitor analysis.
-
-Implement dynamic pricing rules, set up promotional campaigns, and track revenue performance with advanced analytics to ensure optimal profitability across all your rental operations.
-
-* Dynamic pricing strategies  
-* Market-based rate optimization  
-* Promotional campaign management  
-* Revenue performance tracking  
-* Competitive pricing analysis  
-`,
-    image: smartVehicleInsightExport,
+  Real-time data updates ensure that any changes made to owner details are instantly reflected across the platform, maintaining consistency and accuracy at all times. To further enhance data management, easy pagination allows users to efficiently navigate large data sets with customizable display options such as viewing 10, 20, or 50 entries per page, enabling a smoother and more organized user experience.
+  
+  * Quickly locate specific records without any delay  
+  * Save time with streamlined table browsing  
+  * Easily switch between data pages with smooth pagination  
+  * Access large datasets without system confusion  
+  * Improve productivity with intuitive data control  
+  `,
+    image: effectData,
   },
 ];
 // Features CTA Data
@@ -414,13 +443,22 @@ export const featuresCTAData = [
   },
   {
     id: 2,
-    mainText: "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
+    mainText:
+      "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
     buttonText: "Start Free Trial",
     buttonLink: "/Contact-us",
   },
   {
     id: 3,
-    mainText: "Boost Customer Interest and Bookings with AutyCloud’s Smart Platform  – Book a Demo",
+    mainText:
+      "Get Started Today and Explore All Features Free For 30 Days - No Cost Required",
+    buttonText: "Try for Free",
+    buttonLink: "/Contact-us",
+  },
+  {
+    id: 4,
+    mainText:
+      "One Smart Solution for all vehicle rental operators in one place",
     buttonText: "Try for Free",
     buttonLink: "/Contact-us",
   },
@@ -449,7 +487,6 @@ The dashboard features a mobile-ready, responsive design that ensures seamless f
 `,
   image: streamlineFeature,
 };
-
 
 export const testimonials = [
   {

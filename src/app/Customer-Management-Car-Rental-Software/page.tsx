@@ -57,17 +57,19 @@ function Features() {
           <SmartFeatures featureId={2} />
         </div>
         <div className="px-4 sm:px-6 lg:px-8">
-        <div className="mt-12 sm:mt-10 lg:mt-12">
-          <h1 className="font-lato font-bold text-[28px] sm:text-[36px] lg:text-[48px] text-center leading-[120%] text-[#5236FF] capitalize mb-4 sm:mb-6 px-4 sm:px-6 lg:px-8">
-            Frequently Asked Questions
-          </h1>
-          <p className="font-lato font-normal text-[14px] sm:text-[16px] leading-[140%] sm:leading-[120%] text-[#1E1E1E] text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
-          Have questions or need assistance? We&apos;re here to help! Reach out to us for inquiries, bookings, or support, and our team will get back to you as soon as possible
-          </p>
-        </div>
-        <div className="px-4 mb-10 sm:px-6 lg:px-8">
-          <Accordion />
-        </div>
+          <div className="mt-12 sm:mt-10 lg:mt-12">
+            <h1 className="font-lato font-bold text-[28px] sm:text-[36px] lg:text-[48px] text-center leading-[120%] text-[#5236FF] capitalize mb-4 sm:mb-6 px-4 sm:px-6 lg:px-8">
+              Frequently Asked Questions
+            </h1>
+            <p className="font-lato font-normal text-[14px] sm:text-[16px] leading-[140%] sm:leading-[120%] text-[#1E1E1E] text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+              Have questions or need assistance? We&apos;re here to help! Reach
+              out to us for inquiries, bookings, or support, and our team will
+              get back to you as soon as possible
+            </p>
+          </div>
+          <div className="px-4 mb-10 sm:px-6 lg:px-8">
+            <Accordion />
+          </div>
         </div>
         <div>
           <Footer />

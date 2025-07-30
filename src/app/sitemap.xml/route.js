@@ -1,4 +1,4 @@
-import ArticleApi from "@/app/api/articleapi"; 
+import ArticleApi from "@/app/api/articleapi";
 
 export async function GET() {
   const baseUrl = process.env.FRONTEND_BASE_URL || "https://autycloud.com";
@@ -53,7 +53,7 @@ ${[
     <lastmod>${new Date().toISOString()}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-  </url>`
+  </url>`,
   ),
   ...externalUrls.map(
     (url) => `
@@ -62,7 +62,7 @@ ${[
     <lastmod>${new Date().toISOString()}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>`
+  </url>`,
   ),
   ...blogUrls.map(
     ({ loc, lastmod }) => `
@@ -71,7 +71,7 @@ ${[
     <lastmod>${new Date(lastmod).toISOString()}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>`
+  </url>`,
   ),
 ].join("")}
 </urlset>`;

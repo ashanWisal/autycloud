@@ -6,12 +6,19 @@ interface FeaturesManagementProps {
   managementId?: number;
 }
 
-const FeaturesManagement: React.FC<FeaturesManagementProps> = ({ managementId = 1 }) => {
-  const managementData = featuresManagementDataArray.find(item => item.id === managementId) || featuresManagementDataArray[0];
+const FeaturesManagement: React.FC<FeaturesManagementProps> = ({
+  managementId = 1,
+}) => {
+  const managementData =
+    featuresManagementDataArray.find((item) => item.id === managementId) ||
+    featuresManagementDataArray[0];
   const { heading, description, image } = managementData;
 
   const renderDescription = (desc: string) => {
-    const lines = desc.trim().split("\n").filter((line) => line.trim() !== "");
+    const lines = desc
+      .trim()
+      .split("\n")
+      .filter((line) => line.trim() !== "");
     return (
       <div className="text-[16px] font-lato font-normal text-[#4D4D4D] leading-[150%] space-y-3">
         {lines.map((line, idx) => {

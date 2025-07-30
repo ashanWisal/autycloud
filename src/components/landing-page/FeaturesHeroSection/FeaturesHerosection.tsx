@@ -13,7 +13,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
   sectionId,
 }) => {
   const sectionData = featuresHeroSections.find(
-    (section) => section.id === sectionId
+    (section) => section.id === sectionId,
   );
 
   if (!sectionData) {
@@ -33,7 +33,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
           <h1 className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] font-bold text-[#5236FF] leading-[120%] tracking-[0%] mb-4 sm:mb-6 text-left font-lato">
             {sectionData.mainText}
           </h1>
-          
+
           <p className="font-lato font-semibold text-[18px] sm:text-[20px] md:text-[22px] leading-[26px] sm:leading-[28px] md:leading-[30.8px] tracking-[0] text-[#000000] mb-6 sm:mb-8 text-left align-middle">
             {sectionData.tagline}
           </p>

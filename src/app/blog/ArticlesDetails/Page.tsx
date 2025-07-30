@@ -100,7 +100,7 @@ export default function ArticlesDetail({ articleId }: ArticleDetailProps) {
     .sort(
       (a, b) =>
         new Date(b?.createdAt || 0).getTime() -
-        new Date(a?.createdAt || 0).getTime()
+        new Date(a?.createdAt || 0).getTime(),
     )
     .slice(0, 5);
 

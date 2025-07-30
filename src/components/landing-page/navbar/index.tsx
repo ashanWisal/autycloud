@@ -13,13 +13,17 @@ export interface NavbarProps {
 
 const Navbar = (props: NavbarProps) => {
   const [mobileShow, setMobileShow] = useState<boolean>(false);
-  const [featuresDropdownOpen, setFeaturesDropdownOpen] = useState<boolean>(false);
+  const [featuresDropdownOpen, setFeaturesDropdownOpen] =
+    useState<boolean>(false);
   const dropdownRef = useRef<HTMLLIElement>(null);
 
   // Close dropdown when clicking outside
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(event.target as Node)
+      ) {
         setFeaturesDropdownOpen(false);
       }
     };
@@ -31,7 +35,7 @@ const Navbar = (props: NavbarProps) => {
 
   const featuresMenuItems = [
     { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
-    { name: "Owner Page", href: "/features#owner" },
+    { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
     { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
     { name: "Vehicles", href: "/features#vehicles" },
     { name: "Reservation", href: "/features#reservation" },
@@ -41,11 +45,18 @@ const Navbar = (props: NavbarProps) => {
   return (
     <>
       {/* Desktop Navbar */}
-      <nav className={`absolute top-12 res-pad 2xl:px-[110px] flex items-center custom-nvabr justify-between w-full home-section ${props?.bgColor}`}>
+      <nav
+        className={`absolute top-12 res-pad 2xl:px-[110px] flex items-center custom-nvabr justify-between w-full home-section ${props?.bgColor}`}
+      >
         {/* Logo */}
         <div className="hidden sm:hidden lg:block">
           <Link href="/">
-            <Image src={AutCloud} width={220} alt="" className="cursor-pointer" />
+            <Image
+              src={AutCloud}
+              width={220}
+              alt=""
+              className="cursor-pointer"
+            />
           </Link>
         </div>
 
@@ -68,7 +79,9 @@ const Navbar = (props: NavbarProps) => {
                 className="flex items-center text-[#151418] hover:text-gray-700 transition-colors duration-200"
               >
                 Features
-                <IoChevronDown className={`ml-1 h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? 'rotate-180' : ''}`} />
+                <IoChevronDown
+                  className={`ml-1 h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? "rotate-180" : ""}`}
+                />
               </button>
 
               {featuresDropdownOpen && (
@@ -137,15 +150,24 @@ const Navbar = (props: NavbarProps) => {
           </div>
           <div className="flex justify-end w-full">
             {mobileShow ? (
-              <GiCancel onClick={() => setMobileShow(false)} className="text-black text-3xl" />
+              <GiCancel
+                onClick={() => setMobileShow(false)}
+                className="text-black text-3xl"
+              />
             ) : (
-              <GiHamburgerMenu onClick={() => setMobileShow(true)} className="text-black text-3xl" />
+              <GiHamburgerMenu
+                onClick={() => setMobileShow(true)}
+                className="text-black text-3xl"
+              />
             )}
           </div>
         </div>
 
         {mobileShow && (
-          <div className="text-center w-full left-0" style={{ transitionDuration: ".5s" }}>
+          <div
+            className="text-center w-full left-0"
+            style={{ transitionDuration: ".5s" }}
+          >
             <div className="menu bg-white text-black bg-opacity-25 rounded-xl">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
                 <li>
@@ -155,11 +177,15 @@ const Navbar = (props: NavbarProps) => {
                 {/* Mobile Features Dropdown */}
                 <li className="relative">
                   <button
-                    onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
+                    onClick={() =>
+                      setFeaturesDropdownOpen(!featuresDropdownOpen)
+                    }
                     className="flex items-center justify-between w-full text-black"
                   >
                     Features
-                    <IoChevronDown className={`h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? 'rotate-180' : ''}`} />
+                    <IoChevronDown
+                      className={`h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? "rotate-180" : ""}`}
+                    />
                   </button>
                   {featuresDropdownOpen && (
                     <div className="pl-4 space-y-1 mt-2">

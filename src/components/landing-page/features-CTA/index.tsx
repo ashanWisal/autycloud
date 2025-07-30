@@ -7,13 +7,13 @@ interface FeaturesCTAProps {
 }
 
 export default function FeaturesCTA({ ctaId = 1 }: FeaturesCTAProps) {
-  const ctaData = featuresCTAData.find(item => item.id === ctaId) || featuresCTAData[0];
+  const ctaData =
+    featuresCTAData.find((item) => item.id === ctaId) || featuresCTAData[0];
 
   return (
     <div className="w-full bg-[#5236FF] py-6 sm:py-10">
       <div className="max-w-[1328px] mx-auto px-4">
         <div className="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-8">
-          
           {/* Text (centered box, left-aligned content) */}
           <div className="w-full lg:w-[70%] mx-auto text-left ml-10">
             <p className="font-lato font-bold text-[18px] sm:text-[20px] leading-[120%] text-white">
@@ -31,7 +31,6 @@ export default function FeaturesCTA({ ctaId = 1 }: FeaturesCTAProps) {
               </button>
             </Link>
           </div>
-
         </div>
       </div>
     </div>

@@ -12,12 +12,20 @@ export interface NavbarProps {
 }
 
 const Navbar = (props: NavbarProps) => {
-  const [mobileShow, setMobileShow] = useState<boolean>(false);
-  const [featuresDropdownOpen, setFeaturesDropdownOpen] =
-    useState<boolean>(false);
+  const [mobileShow, setMobileShow] = useState(false);
+  const [featuresDropdownOpen, setFeaturesDropdownOpen] = useState(false);
   const dropdownRef = useRef<HTMLLIElement>(null);
+  const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Close dropdown when clicking outside
+  const featuresMenuItems = [
+    { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
+    { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
+    { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
+    { name: "Vehicles", href: "/features#vehicles" },
+    { name: "Reservation", href: "/features#reservation" },
+    { name: "Report", href: "/Reports-Car-Rental-Software" },
+  ];
+
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (
@@ -28,41 +36,36 @@ const Navbar = (props: NavbarProps) => {
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
+    return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  const featuresMenuItems = [
-    { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
-    { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
-    { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
-    { name: "Vehicles", href: "/features#vehicles" },
-    { name: "Reservation", href: "/features#reservation" },
-    { name: "Report", href: "/features#report" },
-  ];
+  const handleMouseEnter = () => {
+    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+    setFeaturesDropdownOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    hoverTimeoutRef.current = setTimeout(() => {
+      setFeaturesDropdownOpen(false);
+    }, 200);
+  };
 
   return (
     <>
       {/* Desktop Navbar */}
       <nav
-        className={`absolute top-12 res-pad 2xl:px-[110px] flex items-center custom-nvabr justify-between w-full home-section ${props?.bgColor}`}
+        className={`absolute top-12 w-full px-6 sm:px-10 xl:px-20 2xl:px-[110px] flex items-center justify-between ${props?.bgColor}`}
       >
         {/* Logo */}
         <div className="hidden sm:hidden lg:block">
           <Link href="/">
-            <Image
-              src={AutCloud}
-              width={220}
-              alt=""
-              className="cursor-pointer"
-            />
+            <Image src={AutCloud} width={220} alt="Auty Cloud Logo" className="cursor-pointer" />
           </Link>
         </div>
 
         {/* Desktop Navigation Links */}
-        <div className="menu hidden sm:hidden lg:block">
-          <ul className="!flex space-x-8 text-[#151418] justify-center items-center mb-0 font-light text-lg navbar-text">
+        <div className="hidden sm:hidden lg:block">
+          <ul className="flex space-x-8 text-[#151418] items-center mb-0 font-light text-lg navbar-text">
             <li>
               <Link href="#about">About Us</Link>
             </li>
@@ -71,12 +74,12 @@ const Navbar = (props: NavbarProps) => {
             <li
               className="relative group"
               ref={dropdownRef}
-              onMouseEnter={() => setFeaturesDropdownOpen(true)}
-              onMouseLeave={() => setFeaturesDropdownOpen(false)}
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
             >
               <button
                 onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
-                className="flex items-center text-[#151418] hover:text-gray-700 transition-colors duration-200"
+                className="flex items-center hover:text-gray-700 transition-colors duration-200"
               >
                 Features
                 <IoChevronDown
@@ -113,10 +116,10 @@ const Navbar = (props: NavbarProps) => {
         </div>
 
         {/* Desktop Right Side Buttons */}
-        <div className="space-x-3 items-center font-SFPRO hidden lg:flex">
+        <div className="space-x-3 items-center hidden lg:flex">
           <Button
             buttonTitle="Book a Demo"
-            className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg font-lato p-3 transition-colors duration-200"
+            className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg p-3 transition-colors duration-200"
             buttonRoute="/demo"
           />
           <Link
@@ -145,29 +148,18 @@ const Navbar = (props: NavbarProps) => {
       {/* Mobile Navbar */}
       <nav className="lg:hidden block mt-2 bg-[#FFFFFF29]">
         <div className="px-3 py-3 flex justify-between">
-          <div>
-            <Image src={AutCloud} width={200} alt="" />
-          </div>
+          <Image src={AutCloud} width={200} alt="Auty Cloud Logo" />
           <div className="flex justify-end w-full">
             {mobileShow ? (
-              <GiCancel
-                onClick={() => setMobileShow(false)}
-                className="text-black text-3xl"
-              />
+              <GiCancel onClick={() => setMobileShow(false)} className="text-black text-3xl" />
             ) : (
-              <GiHamburgerMenu
-                onClick={() => setMobileShow(true)}
-                className="text-black text-3xl"
-              />
+              <GiHamburgerMenu onClick={() => setMobileShow(true)} className="text-black text-3xl" />
             )}
           </div>
         </div>
 
         {mobileShow && (
-          <div
-            className="text-center w-full left-0"
-            style={{ transitionDuration: ".5s" }}
-          >
+          <div className="text-center w-full left-0 transition-all duration-500">
             <div className="menu bg-white text-black bg-opacity-25 rounded-xl">
               <ul className="grid space-y-5 p-3 text-md justify-center items-center">
                 <li>
@@ -177,9 +169,7 @@ const Navbar = (props: NavbarProps) => {
                 {/* Mobile Features Dropdown */}
                 <li className="relative">
                   <button
-                    onClick={() =>
-                      setFeaturesDropdownOpen(!featuresDropdownOpen)
-                    }
+                    onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
                     className="flex items-center justify-between w-full text-black"
                   >
                     Features
@@ -218,7 +208,7 @@ const Navbar = (props: NavbarProps) => {
 
                 <Button
                   buttonTitle="Book a Demo"
-                  className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg font-SFPRODISPLAYREGULAR p-3 transition-colors duration-200"
+                  className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg p-3 transition-colors duration-200"
                   buttonRoute="/demo"
                 />
                 <Button

@@ -52,10 +52,16 @@ import vehicleManagement from "../public/Features-images/vechicle-management.jpg
 import VehicleAvailabilityTrackingIcon from "../public/Features-images/VehicleAvailabilityTracking.svg";
 import CustomerInformation from "../public/home-images/CustomerInfo.svg";
 import LockIcon from "../public/home-images/LockIconSheild.svg";
-import ReportDashboard from "../public/home-images/ReportDasshboard.svg";
+import ReportDashboard from "../public/Features-images/report-dashboard.png";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
 import seamlessData from "../public/home-images/SeamlessData.svg";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
+import realTimeFleetMonitoring from "../public/Features-images/Real-Time-Fleet-Monitoring.png";
+import enhanceReservationManagement from "../public/Features-images/Enhance-Reservation-Management.png";
+import dataDrivenDecisions from "../public/Features-images/Data-Driven-Decisions.png";
+import StreamlinedReporting from "../public/Features-images/StreamlinedReporting.png";
+import improveOperationalEfficiency from "../public/Features-images/Improve-Operational-Efficiency.png";
+import enhanceCustomerSatisfaction from "../public/Features-images/Enhance-Customer-Satisfaction.png";
 <script
   async
   src="https://www.googletagmanager.com/gtag/js?id=YOUR-ID"
@@ -219,6 +225,21 @@ export const featuresHeroSections = [
       "Free access without Payment",
     ],
   },
+  {
+    id: "featuresHero4",
+    mainText: "Auty Cloud Reporting Dashboard",
+    tagline: "Performance | Reporting | Dashboard",
+    subText:
+      "AutyCloud Reporting Dashboard delivers real-time insights and key metrics to optimize fleet management and boost rental performance. All in one easy-to-use platform",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: ReportDashboard,
+    featureAssuranceList: [
+      "Built Customer Loyalty",
+      "Premium Business Support",
+    ],
+  },  
 ];
 
 // Define feature item type
@@ -336,6 +357,34 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 5,
+    heading: "Dashboard Features for Car Rental Businesses",
+    description:
+      "Our Car Rental Reporting features deliver real-time insights and customizable reports. To help car rental businesses optimize fleet usage, track reservations, and improve operational efficiency, all in one centralized platform.",
+    features: [
+      {
+        image: realTimeFleetMonitoring, // Replace with actual image
+        title: "Real-Time Fleet Monitoring",
+      },
+      {
+        image: enhanceReservationManagement, // Replace with actual image
+        title: "Enhance Reservation Management",
+      },
+      {
+        image: dataDrivenDecisions, // Replace with actual image
+        title: "Data-Driven Decisions",
+      },
+      {
+        image: improveOperationalEfficiency, // Replace with actual image
+        title: "Improve Operational Efficiency",
+      },
+      {
+        image: enhanceCustomerSatisfaction, // Replace with actual image
+        title: "Enhance Customer Satisfaction",
+      },
+    ],
+  },
 ];
 // Dynamic Features Management Data
 export const featuresManagementDataArray = [
@@ -385,6 +434,23 @@ Real-time status updates provide instant visibility into vehicle availability, r
   `,
     image: usercentric,
   },
+  {
+    id: 4,
+    heading: "Streamlined Reporting",
+    description: `
+  Auty Cloud gives you access to the data that matters most using advanced filters to sort reports by owner, vehicle, date range, or reservation status for precise insights. Instantly view total earnings for any report segments, helping you monitor financial performance and make smarter business decisions with ease.
+  
+  * Owner-Based Filtering  
+  * Vehicle-Specific Insights  
+  * Data Range Selection  
+  * Status-Based Reporting  
+  * Focused Data Access  
+  * Faster Decision Making  
+  `,
+    image: StreamlinedReporting, // keep or replace with a new image if needed
+  }
+  
+
 ];
 
 // Dynamic Features Revenue Data
@@ -430,6 +496,20 @@ Admins can track revenue effectively by selecting a custom date range (daily, we
   `,
     image: effectData,
   },
+  {
+    id: 4,
+    heading: "Smart Data Export Features",
+    description: `
+  With AutyCloud, exporting your filtered report data is simple and efficient; easily download reports in Excel and CSV format for further analysis or sharing with stakeholders. The comprehensive report table provides in-depth reservation details, earnings, and customer information, giving you the insights needed to make informed business decisions.
+  
+  * Easy Data Export  
+  * Quick Analysis  
+  * Sharing reports with clients  
+  * Comprehensive Report Table  
+  * Deeper Insights  
+  `,
+    image: ReportDashboard, // update if you have a more suitable export-related image
+  },  
 ];
 // Features CTA Data
 export const featuresCTAData = [
@@ -445,23 +525,38 @@ export const featuresCTAData = [
     id: 2,
     mainText:
       "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
-    buttonText: "Start Free Trial",
+      buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
   {
     id: 3,
     mainText:
       "Get Started Today and Explore All Features Free For 30 Days - No Cost Required",
-    buttonText: "Try for Free",
+      buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
   {
     id: 4,
     mainText:
       "One Smart Solution for all vehicle rental operators in one place",
-    buttonText: "Try for Free",
+    buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
+  {
+    id: 5,
+    mainText:
+      "Dive into the full power of our platform today. We are offering a 30-day free trial that grants you complete access to all premium features.",
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
+   {
+    id: 6,
+    mainText:
+      "Unlock Full Access with a Free Trial",
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
+
 ];
 
 export const realtimeFeaturesData = {

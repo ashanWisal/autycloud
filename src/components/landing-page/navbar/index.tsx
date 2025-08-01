@@ -7,26 +7,27 @@ import Button from "../button";
 import { GiHamburgerMenu, GiCancel } from "react-icons/gi";
 import { IoChevronDown } from "react-icons/io5";
 
-export interface NavbarProps {
-  bgColor?: string;
-}
-
-const Navbar = (props: NavbarProps) => {
+const Navbar = () => {
   const [mobileShow, setMobileShow] = useState(false);
   const [featuresDropdownOpen, setFeaturesDropdownOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const dropdownRef = useRef<HTMLLIElement>(null);
-  const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   const featuresMenuItems = [
     { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
     { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
     { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
-    { name: "Vehicles", href: "/features#vehicles" },
+    { name: "Vehicles", href: "/Vechicle-Car-Rental-Software" },
     { name: "Reservation", href: "/Reservation-Car-Rental-Software" },
     { name: "Report", href: "/Reports-Car-Rental-Software" },
   ];
 
   useEffect(() => {
+    const handleScroll = () => {
+      const isScrolled = window.scrollY > 10;
+      setScrolled(isScrolled);
+    };
+
     const handleClickOutside = (event: MouseEvent) => {
       if (
         dropdownRef.current &&
@@ -35,193 +36,223 @@ const Navbar = (props: NavbarProps) => {
         setFeaturesDropdownOpen(false);
       }
     };
+
+    window.addEventListener("scroll", handleScroll);
     document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
+    
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
   }, []);
 
-  const handleMouseEnter = () => {
-    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
-    setFeaturesDropdownOpen(true);
-  };
-
-  const handleMouseLeave = () => {
-    hoverTimeoutRef.current = setTimeout(() => {
-      setFeaturesDropdownOpen(false);
-    }, 200);
-  };
-
   return (
-    <>
-      {/* Desktop Navbar */}
-      <nav
-        className={`absolute top-12 w-full px-6 sm:px-10 xl:px-20 2xl:px-[110px] flex items-center justify-between ${props?.bgColor}`}
-      >
+    <header 
+      className={`w-full fixed top-0 left-0 z-50 transition-all duration-300 ${
+        scrolled 
+          ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100" 
+          : "bg-white/90 backdrop-blur-sm"
+      }`}
+    >
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-4">
         {/* Logo */}
-        <div className="hidden sm:hidden lg:block">
-          <Link href="/">
-            <Image src={AutCloud} width={220} alt="Auty Cloud Logo" className="cursor-pointer" />
-          </Link>
-        </div>
+        <Link href="/" className="flex items-center group">
+          <div className="transition-transform duration-300 group-hover:scale-105">
+            <Image src={AutCloud} width={180} alt="Auty Cloud Logo" />
+          </div>
+        </Link>
 
-        {/* Desktop Navigation Links */}
-        <div className="hidden sm:hidden lg:block">
-          <ul className="flex space-x-8 text-[#151418] items-center mb-0 font-light text-lg navbar-text">
+        {/* Desktop Navigation */}
+        <nav className="hidden lg:flex items-center space-x-8">
+          <ul className="flex space-x-8 text-gray-700 items-center text-base font-medium">
             <li>
-              <Link href="#about">About Us</Link>
+              <Link 
+                href="#about" 
+                className="relative group transition-colors duration-200 hover:text-[#5236FF]"
+              >
+                About Us
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5236FF] transition-all duration-300 group-hover:w-full"></span>
+              </Link>
             </li>
-
-            {/* Features Dropdown */}
             <li
               className="relative group"
               ref={dropdownRef}
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
+              onMouseEnter={() => setFeaturesDropdownOpen(true)}
+              onMouseLeave={() => setFeaturesDropdownOpen(false)}
             >
-              <button
-                onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
-                className="flex items-center hover:text-gray-700 transition-colors duration-200"
-              >
+              <button className="flex items-center gap-1 transition-colors duration-200 hover:text-[#5236FF] font-medium">
                 Features
                 <IoChevronDown
-                  className={`ml-1 h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? "rotate-180" : ""}`}
+                  className={`transition-transform duration-200 ${
+                    featuresDropdownOpen ? "rotate-180" : ""
+                  }`}
                 />
               </button>
-
               {featuresDropdownOpen && (
-                <div className="absolute top-full left-0 mt-1 w-48 bg-white rounded-md border border-gray-200 py-1 z-50">
-                  {featuresMenuItems.map((item) => (
-                    <Link
-                      key={item.name}
-                      href={item.href}
-                      className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900 transition-colors duration-150"
-                      onClick={() => setFeaturesDropdownOpen(false)}
-                    >
-                      {item.name}
-                    </Link>
-                  ))}
+                <div className="absolute top-full left-0 mt-3 bg-white border border-gray-200 rounded-xl shadow-xl w-56 z-50 transform opacity-100 scale-100 transition-all duration-200">
+                  <div className="py-2">
+                    {featuresMenuItems.map((item, index) => (
+                      <Link
+                        key={item.name}
+                        href={item.href}
+                        className="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#5236FF] transition-colors duration-200 first:rounded-t-xl last:rounded-b-xl"
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               )}
             </li>
-
             <li>
-              <Link href="/pricing">Pricing</Link>
+              <Link 
+                href="/pricing" 
+                className="relative group transition-colors duration-200 hover:text-[#5236FF]"
+              >
+                Pricing
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5236FF] transition-all duration-300 group-hover:w-full"></span>
+              </Link>
             </li>
             <li>
-              <Link href="/blog">Blog</Link>
+              <Link 
+                href="/blog" 
+                className="relative group transition-colors duration-200 hover:text-[#5236FF]"
+              >
+                Blog
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5236FF] transition-all duration-300 group-hover:w-full"></span>
+              </Link>
             </li>
             <li>
-              <Link href="/Contact-us">Contact Us</Link>
+              <Link 
+                href="/Contact-us" 
+                className="relative group transition-colors duration-200 hover:text-[#5236FF]"
+              >
+                Contact Us
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5236FF] transition-all duration-300 group-hover:w-full"></span>
+              </Link>
             </li>
           </ul>
-        </div>
+        </nav>
 
         {/* Desktop Right Side Buttons */}
-        <div className="space-x-3 items-center hidden lg:flex">
-          <Button
-            buttonTitle="Book a Demo"
-            className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg p-3 transition-colors duration-200"
-            buttonRoute="/demo"
-          />
+        <div className="hidden lg:flex items-center space-x-4">
           <Link
             href="https://app.autycloud.com/login"
-            className="font-light text-lg text-[#151418] hover:text-gray-700 transition-colors duration-200 ml-[20px]"
+            className="text-gray-700 text-base font-medium hover:text-[#5236FF] transition-colors duration-200"
           >
             Login
           </Link>
+          <Button
+            buttonTitle="Book a Demo"
+            className="text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-full text-base font-medium px-6 py-3 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+            buttonRoute="/demo"
+          />
         </div>
 
-        {/* Mobile menu toggle button */}
-        <div className="lg:hidden">
-          <button
-            onClick={() => setMobileShow(!mobileShow)}
-            className="text-[#151418] hover:text-gray-700 p-2"
-          >
-            {mobileShow ? (
-              <GiCancel className="h-6 w-6" />
-            ) : (
-              <GiHamburgerMenu className="h-6 w-6" />
-            )}
-          </button>
-        </div>
-      </nav>
+        {/* Mobile Hamburger */}
+        <button
+          className="lg:hidden text-2xl text-gray-700 hover:text-[#5236FF] transition-colors duration-200 p-2 rounded-lg hover:bg-gray-100"
+          onClick={() => setMobileShow(!mobileShow)}
+        >
+          {mobileShow ? <GiCancel /> : <GiHamburgerMenu />}
+        </button>
+      </div>
 
-      {/* Mobile Navbar */}
-      <nav className="lg:hidden block mt-2 bg-[#FFFFFF29]">
-        <div className="px-3 py-3 flex justify-between">
-          <Image src={AutCloud} width={200} alt="Auty Cloud Logo" />
-          <div className="flex justify-end w-full">
-            {mobileShow ? (
-              <GiCancel onClick={() => setMobileShow(false)} className="text-black text-3xl" />
-            ) : (
-              <GiHamburgerMenu onClick={() => setMobileShow(true)} className="text-black text-3xl" />
-            )}
-          </div>
-        </div>
+      {/* Mobile Menu */}
+      {mobileShow && (
+        <div className="lg:hidden bg-white border-t border-gray-100 shadow-lg">
+          <div className="px-4 py-6 space-y-4">
+            <ul className="space-y-4 text-base text-gray-700 font-medium">
+              <li>
+                <Link 
+                  href="/about" 
+                  onClick={() => setMobileShow(false)}
+                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  About Us
+                </Link>
+              </li>
 
-        {mobileShow && (
-          <div className="text-center w-full left-0 transition-all duration-500">
-            <div className="menu bg-white text-black bg-opacity-25 rounded-xl">
-              <ul className="grid space-y-5 p-3 text-md justify-center items-center">
-                <li>
-                  <Link href="/about">About Us</Link>
-                </li>
-
-                {/* Mobile Features Dropdown */}
-                <li className="relative">
-                  <button
-                    onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
-                    className="flex items-center justify-between w-full text-black"
-                  >
-                    Features
-                    <IoChevronDown
-                      className={`h-4 w-4 transition-transform duration-200 ${featuresDropdownOpen ? "rotate-180" : ""}`}
-                    />
-                  </button>
-                  {featuresDropdownOpen && (
-                    <div className="pl-4 space-y-1 mt-2">
-                      {featuresMenuItems.map((item) => (
+              {/* Mobile Dropdown */}
+              <li>
+                <button
+                  onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
+                  className="flex items-center justify-between w-full py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  Features
+                  <IoChevronDown
+                    className={`ml-2 transition-transform duration-200 ${
+                      featuresDropdownOpen ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+                {featuresDropdownOpen && (
+                  <ul className="mt-2 ml-4 space-y-2 border-l-2 border-gray-200 pl-4">
+                    {featuresMenuItems.map((item) => (
+                      <li key={item.name}>
                         <Link
-                          key={item.name}
                           href={item.href}
-                          className="block py-1 text-sm text-gray-600 hover:text-gray-900"
                           onClick={() => {
                             setFeaturesDropdownOpen(false);
                             setMobileShow(false);
                           }}
+                          className="block text-sm text-gray-600 hover:text-[#5236FF] transition-colors duration-200 py-1"
                         >
                           {item.name}
                         </Link>
-                      ))}
-                    </div>
-                  )}
-                </li>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
 
-                <li>
-                  <Link href="/pricing">Pricing</Link>
-                </li>
-                <li>
-                  <Link href="/blog">Blog</Link>
-                </li>
-                <li>
-                  <Link href="/Contact-us">Contact Us</Link>
-                </li>
-
-                <Button
-                  buttonTitle="Book a Demo"
-                  className="text-white bg-[#5236FF] hover:bg-[#4129CC] rounded-2xl font-light text-lg p-3 transition-colors duration-200"
-                  buttonRoute="/demo"
-                />
-                <Button
-                  buttonTitle="Login"
-                  className="text-black mt-2"
-                  buttonRoute="https://app.autycloud.com/login"
-                />
-              </ul>
+              <li>
+                <Link 
+                  href="/pricing" 
+                  onClick={() => setMobileShow(false)}
+                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  Pricing
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/blog" 
+                  onClick={() => setMobileShow(false)}
+                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  Blog
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/Contact-us" 
+                  onClick={() => setMobileShow(false)}
+                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  Contact Us
+                </Link>
+              </li>
+            </ul>
+            
+            <div className="pt-4 border-t border-gray-200 space-y-3">
+              <Link
+                href="https://app.autycloud.com/login"
+                onClick={() => setMobileShow(false)}
+                className="block w-full text-center py-3 text-gray-700 font-medium hover:text-[#5236FF] transition-colors duration-200"
+              >
+                Login
+              </Link>
+              <Button
+                buttonTitle="Book a Demo"
+                className="w-full text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-full text-base font-medium py-3 shadow-lg transition-all duration-300"
+                buttonRoute="/demo"
+              />
             </div>
           </div>
-        )}
-      </nav>
-    </>
+        </div>
+      )}
+    </header>
   );
 };
 

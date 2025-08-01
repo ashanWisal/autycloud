@@ -263,6 +263,21 @@ export const featuresHeroSections = [
       "Strengthen Customer Connection",
     ],
   },
+  {
+    id: "featuresHero6",
+    mainText: "AutyCloud's Streamline Vehicle Management",
+    tagline: "Simplified | Vehicle | Control",
+    subText:
+      "Easily manage your fleet with smart search, quick vehicle entry details, including profiles, registration ownership, and condition reports. Instantly view status updates like Available or Reserved to keep your operations efficient and up-to-date",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: vehicleManagement,
+    featureAssuranceList: [
+      "No Credit Card Required",
+      "Best in Class Dedicated Support",
+    ],
+  },
 ];
 
 // Define feature item type
@@ -436,6 +451,34 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 7,
+    heading: "Keep your Fleet Efficiently Organized with Auty Cloud",
+    description:
+      "Autycloud helps you efficiently organize and manage your entire fleet with real-time tracking, maintenance alerts, and easy scheduling. Keeping your rental operations running smoothly",
+    features: [
+      {
+        image: increasedBookingAccuracy,
+        title: "Fleet Controlling",
+      },
+      {
+        image: realTimeFleetMonitoring,
+        title: "Real Time Tracking",
+      },
+      {
+        image: enhancedCustomerExperience,
+        title: "Maintenance Alerts",
+      },
+      {
+        image: timeManagement,
+        title: "Smart Scheduling",
+      },
+      {
+        image: enhanceProductivity,
+        title: "Smooth Operations",
+      },
+    ],
+  },
 ];
 // Dynamic Features Management Data
 export const featuresManagementDataArray = [
@@ -515,6 +558,21 @@ Real-time status updates provide instant visibility into vehicle availability, r
   `,
     image: RealTimeReservation,
   },
+  {
+    id: 6,
+    heading: "Streamline Vehicle Management",
+    description: `
+  Auty Cloud makes fleet management effortless with smart search and filter options, allowing you to quickly locate vehicles by model, owner, and status. Easily add new vehicles to the system to keep your fleet data accurate and up to date, ensuring smooth and efficient operations.
+  
+  * Smart Search Filters  
+  * Quick Vehicle Lookup  
+  * Sort by Model, Owner, Status  
+  * Accurate Vehicle Records  
+  * Seamless Operations  
+  * Easy Fleet Expansion  
+  `,
+  image: RealTimeReservation,
+  },
 ];
 
 // Dynamic Features Revenue Data
@@ -589,6 +647,21 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
 `,
     image: SmoothBookingManagement, // replace or define the image as per your assets
   },
+  {
+    id: 6,
+    heading: "Fleet Data Records",
+    description: `
+  Auty Cloud provides a clear vehicle overview, allowing you to access essential details like Vehicle ID, Registration, Owner Information, and Damage Reports — all in one place. With built-in status tracking, you can easily monitor whether a vehicle is reserved, available, or under maintenance, helping you optimize fleet usage and improve rental efficiency.
+  
+  * Complete Vehicle Profiles  
+  * Vehicle ID & Registration Access  
+  * Owner Information Display  
+  * Damage Report Tracking  
+  * Real-Time Status Updates  
+  * Optimized Fleet Availability  
+  `,
+    image: SmoothBookingManagement, 
+  },
 ];
 // Features CTA Data
 export const featuresCTAData = [
@@ -638,6 +711,20 @@ export const featuresCTAData = [
     id: 7,
     mainText:
       "Start your journey today with full access to all features. Enjoy a 30-day free trial with no payment required. Experience the difference risk-free.",
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
+  {
+    id: 8,
+    mainText:
+      "AutyCloud’s cloud-based business software replaces manual tasks and streamlines your vehicle rental operations",
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
+  {
+    id: 9,
+    mainText:
+      "Unlock the Full Potential of your fleet with Auty Cloud  – Book Your Free Demo Today ",
     buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },

@@ -19,6 +19,9 @@ import EnhancedStatisticsIcon from "../public/Features-images/EnhancedStatistics
 import enhanceProductivity from "../public/Features-images/EnhanceProductivity.png";
 import errorFreeOperations from "../public/Features-images/ErrorFreeOperations.png";
 import dashboardPreview from "../public/Features-images/feature_dashboard.png";
+import increasedBookingAccuracy from "../public/Features-images/increased-Booking-Accuracy.png";
+import enhancedCustomerExperience from "../public/Features-images/EnhancedCustomerExperience.png";
+import timeManagement from "../public/Features-images/timemanagement.png";
 import ExpenseTrackingIcon from "../public/Features-images/Fleet Expense Tracking.svg";
 import FleetHealthMonitoringIcon from "../public/Features-images/Fleet Health Monitoring.svg";
 import fleetManagers from "../public/Features-images/FleetManagers .png";
@@ -54,12 +57,17 @@ import CustomerInformation from "../public/home-images/CustomerInfo.svg";
 import LockIcon from "../public/home-images/LockIconSheild.svg";
 import ReportDashboard from "../public/Features-images/report-dashboard.png";
 import ReservationDashboard from "../public/home-images/ReservationDashboard.svg";
+import reservationDashboard from "../public/Features-images/reservation-dashboard.png";
 import seamlessData from "../public/home-images/SeamlessData.svg";
 import ViolationDashboard from "../public/home-images/ViolationDashboard.svg";
 import realTimeFleetMonitoring from "../public/Features-images/Real-Time-Fleet-Monitoring.png";
 import enhanceReservationManagement from "../public/Features-images/Enhance-Reservation-Management.png";
 import dataDrivenDecisions from "../public/Features-images/Data-Driven-Decisions.png";
 import StreamlinedReporting from "../public/Features-images/StreamlinedReporting.png";
+import RealTimeReservation from "../public/Features-images/realtimereserv.png";
+import SmoothBookingManagement from "../public/Features-images/Smooth-Booking-Management.png";
+import realTimeAvailability from "../public/Features-images/Real-Time-Availability.png";
+
 import improveOperationalEfficiency from "../public/Features-images/Improve-Operational-Efficiency.png";
 import enhanceCustomerSatisfaction from "../public/Features-images/Enhance-Customer-Satisfaction.png";
 <script
@@ -239,7 +247,22 @@ export const featuresHeroSections = [
       "Built Customer Loyalty",
       "Premium Business Support",
     ],
-  },  
+  },
+  {
+    id: "featuresHero5",
+    mainText: "Book Smarter, Not Harder - Manage Reservations with Ease",
+    tagline: "Booking | Planning | Managing",
+    subText:
+      "Drive Your Booking Process Forward with Auty Cloud's Smart Reservation System. Automate, manage, and optimize every reservation with speed and precision.",
+    buttonText: "Get a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: reservationDashboard,
+    featureAssuranceList: [
+      "Built Customer Trust",
+      "Strengthen Customer Connection",
+    ],
+  },
 ];
 
 // Define feature item type
@@ -385,6 +408,34 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 6,
+    heading: "Automated Car Reservation Features",
+    description:
+      "Enhance operational efficiency with intelligent, automated reservation capabilities. Minimize human error, accelerate booking workflows, and deliver a seamless experience that drives customer satisfaction and maximizes fleet utilization.",
+    features: [
+      {
+        image: increasedBookingAccuracy,
+        title: "Increased Booking Accuracy",
+      },
+      {
+        image: enhanceProductivity,
+        title: "Improve Fleet Utilization",
+      },
+      {
+        image: enhancedCustomerExperience,
+        title: "Enhanced Customer Experience",
+      },
+      {
+        image: timeManagement,
+        title: "Time and Cost Savings",
+      },
+      {
+        image: realTimeAvailability,
+        title: "Real-Time Availability",
+      },
+    ],
+  },
 ];
 // Dynamic Features Management Data
 export const featuresManagementDataArray = [
@@ -448,9 +499,22 @@ Real-time status updates provide instant visibility into vehicle availability, r
   * Faster Decision Making  
   `,
     image: StreamlinedReporting, // keep or replace with a new image if needed
-  }
+  },
+  {
+    id: 5,
+    heading: "Real-Time Reservation Overview",
+    description: `
+  Easily track the progress of your reservations by viewing and managing them according to their status — whether booked, in progress, completed, or cancelled — all on one platform. Quickly find specific reservations using vehicle registration numbers with the convenient search features. Streamline your workflow and improve operational efficiency.
   
-
+  * Track Reservation Status Easily  
+  * View Booked, In Progress, Completed, and Cancelled  
+  * Get a Quick Overview at a Glance  
+  * Search Reservations Quickly  
+  * Find by Vehicle Registration Number  
+  * Boost Workflow Efficiency  
+  `,
+    image: RealTimeReservation,
+  },
 ];
 
 // Dynamic Features Revenue Data
@@ -509,7 +573,22 @@ Admins can track revenue effectively by selecting a custom date range (daily, we
   * Deeper Insights  
   `,
     image: ReportDashboard, // update if you have a more suitable export-related image
-  },  
+  },
+  {
+    id: 5,
+    heading: "Smooth Booking Management",
+    description: `
+Experience smooth booking management with Auty Cloud’s intuitive platform that simplifies every step of the reservation process. From real-time availability to effortless updates, our system ensures that your bookings are handled efficiently, reducing errors and saving time. Easily create new vehicle reservations using a user-friendly design for quick and efficient booking. Manage all reservation actions effortlessly — complete bookings, download contracts and invoices, or cancel reservations — all with just a few clicks.
+
+* Create a Reservation Quickly  
+* Use a Simple Booking Form  
+* Complete or Cancel Bookings  
+* Download the Contract and Invoices  
+* Manage Actions in One Place  
+* Reduce Errors and Save Time  
+`,
+    image: SmoothBookingManagement, // replace or define the image as per your assets
+  },
 ];
 // Features CTA Data
 export const featuresCTAData = [
@@ -525,14 +604,14 @@ export const featuresCTAData = [
     id: 2,
     mainText:
       "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
-      buttonText: "Get a Free Trial",
+    buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
   {
     id: 3,
     mainText:
       "Get Started Today and Explore All Features Free For 30 Days - No Cost Required",
-      buttonText: "Get a Free Trial",
+    buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
   {
@@ -549,14 +628,19 @@ export const featuresCTAData = [
     buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
-   {
+  {
     id: 6,
-    mainText:
-      "Unlock Full Access with a Free Trial",
+    mainText: "Unlock Full Access with a Free Trial",
     buttonText: "Get a Free Trial",
     buttonLink: "/Contact-us",
   },
-
+  {
+    id: 7,
+    mainText:
+      "Start your journey today with full access to all features. Enjoy a 30-day free trial with no payment required. Experience the difference risk-free.",
+    buttonText: "Get a Free Trial",
+    buttonLink: "/Contact-us",
+  },
 ];
 
 export const realtimeFeaturesData = {

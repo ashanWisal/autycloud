@@ -22,7 +22,7 @@ const Navbar = (props: NavbarProps) => {
     { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
     { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
     { name: "Vehicles", href: "/features#vehicles" },
-    { name: "Reservation", href: "/features#reservation" },
+    { name: "Reservation", href: "/Reservation-Car-Rental-Software" },
     { name: "Report", href: "/Reports-Car-Rental-Software" },
   ];
 

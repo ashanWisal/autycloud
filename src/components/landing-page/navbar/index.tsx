@@ -7,9 +7,14 @@ import Button from "../button";
 import { GiHamburgerMenu, GiCancel } from "react-icons/gi";
 import { IoChevronDown } from "react-icons/io5";
 
-const Navbar = () => {
+interface NavbarProps {
+  bgColor?: string;
+}
+
+const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
   const [mobileShow, setMobileShow] = useState(false);
   const [featuresDropdownOpen, setFeaturesDropdownOpen] = useState(false);
+  const [mobileFeaturesDropdownOpen, setMobileFeaturesDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const dropdownRef = useRef<HTMLLIElement>(null);
 
@@ -46,24 +51,37 @@ const Navbar = () => {
     };
   }, []);
 
+  // Close mobile dropdown when mobile menu closes
+  useEffect(() => {
+    if (!mobileShow) {
+      setMobileFeaturesDropdownOpen(false);
+    }
+  }, [mobileShow]);
+
+  // Determine background color based on prop or scroll state
+  const getBackgroundColor = () => {
+    if (bgColor) {
+      return bgColor;
+    }
+    return scrolled 
+      ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100" 
+      : "bg-white/90 backdrop-blur-sm";
+  };
+
   return (
     <header 
-      className={`w-full fixed top-0 left-0 z-50 transition-all duration-300 ${
-        scrolled 
-          ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100" 
-          : "bg-white/90 backdrop-blur-sm"
-      }`}
+      className={`w-full z-50 transition-all duration-300 ${getBackgroundColor()}`}
     >
-      <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-4">
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-4 relative">
         {/* Logo */}
-        <Link href="/" className="flex items-center group">
+        <Link href="/" className="flex items-center group z-10">
           <div className="transition-transform duration-300 group-hover:scale-105">
             <Image src={AutCloud} width={180} alt="Auty Cloud Logo" />
           </div>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center space-x-8">
+        <nav className="hidden lg:flex items-center space-x-8 absolute left-1/2 transform -translate-x-1/2">
           <ul className="flex space-x-8 text-gray-700 items-center text-base font-medium">
             <li>
               <Link 
@@ -135,7 +153,7 @@ const Navbar = () => {
         </nav>
 
         {/* Desktop Right Side Buttons */}
-        <div className="hidden lg:flex items-center space-x-4">
+        <div className="hidden lg:flex items-center space-x-4 z-10">
           <Link
             href="https://app.autycloud.com/login"
             className="text-gray-700 text-base font-medium hover:text-[#5236FF] transition-colors duration-200"
@@ -149,10 +167,12 @@ const Navbar = () => {
           />
         </div>
 
-        {/* Mobile Hamburger */}
+        {/* Mobile Hamburger - Only one instance */}
         <button
-          className="lg:hidden text-2xl text-gray-700 hover:text-[#5236FF] transition-colors duration-200 p-2 rounded-lg hover:bg-gray-100"
+          key="mobile-hamburger"
+          className="lg:hidden text-2xl text-gray-700 hover:text-[#5236FF] transition-colors duration-200 p-2 rounded-lg hover:bg-gray-100 z-20"
           onClick={() => setMobileShow(!mobileShow)}
+          aria-label="Toggle mobile menu"
         >
           {mobileShow ? <GiCancel /> : <GiHamburgerMenu />}
         </button>
@@ -160,7 +180,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {mobileShow && (
-        <div className="lg:hidden bg-white border-t border-gray-100 shadow-lg">
+        <div className="lg:hidden bg-white border-t border-gray-100 shadow-lg w-full">
           <div className="px-4 py-6 space-y-4">
             <ul className="space-y-4 text-base text-gray-700 font-medium">
               <li>
@@ -176,24 +196,24 @@ const Navbar = () => {
               {/* Mobile Dropdown */}
               <li>
                 <button
-                  onClick={() => setFeaturesDropdownOpen(!featuresDropdownOpen)}
+                  onClick={() => setMobileFeaturesDropdownOpen(!mobileFeaturesDropdownOpen)}
                   className="flex items-center justify-between w-full py-2 hover:text-[#5236FF] transition-colors duration-200"
                 >
                   Features
                   <IoChevronDown
                     className={`ml-2 transition-transform duration-200 ${
-                      featuresDropdownOpen ? "rotate-180" : ""
+                      mobileFeaturesDropdownOpen ? "rotate-180" : ""
                     }`}
                   />
                 </button>
-                {featuresDropdownOpen && (
+                {mobileFeaturesDropdownOpen && (
                   <ul className="mt-2 ml-4 space-y-2 border-l-2 border-gray-200 pl-4">
                     {featuresMenuItems.map((item) => (
                       <li key={item.name}>
                         <Link
                           href={item.href}
                           onClick={() => {
-                            setFeaturesDropdownOpen(false);
+                            setMobileFeaturesDropdownOpen(false);
                             setMobileShow(false);
                           }}
                           className="block text-sm text-gray-600 hover:text-[#5236FF] transition-colors duration-200 py-1"

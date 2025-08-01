@@ -17,6 +17,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
   const [mobileFeaturesDropdownOpen, setMobileFeaturesDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const dropdownRef = useRef<HTMLLIElement>(null);
+  const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   const featuresMenuItems = [
     { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
@@ -48,6 +49,9 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
       document.removeEventListener("mousedown", handleClickOutside);
+      if (dropdownTimeoutRef.current) {
+        clearTimeout(dropdownTimeoutRef.current);
+      }
     };
   }, []);
 
@@ -57,6 +61,20 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
       setMobileFeaturesDropdownOpen(false);
     }
   }, [mobileShow]);
+
+  // Handle dropdown hover with delay
+  const handleDropdownMouseEnter = () => {
+    if (dropdownTimeoutRef.current) {
+      clearTimeout(dropdownTimeoutRef.current);
+    }
+    setFeaturesDropdownOpen(true);
+  };
+
+  const handleDropdownMouseLeave = () => {
+    dropdownTimeoutRef.current = setTimeout(() => {
+      setFeaturesDropdownOpen(false);
+    }, 150); // 150ms delay to allow moving to dropdown
+  };
 
   // Determine background color based on prop or scroll state
   const getBackgroundColor = () => {
@@ -95,8 +113,8 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
             <li
               className="relative group"
               ref={dropdownRef}
-              onMouseEnter={() => setFeaturesDropdownOpen(true)}
-              onMouseLeave={() => setFeaturesDropdownOpen(false)}
+              onMouseEnter={handleDropdownMouseEnter}
+              onMouseLeave={handleDropdownMouseLeave}
             >
               <button className="flex items-center gap-1 transition-colors duration-200 hover:text-[#5236FF] font-medium">
                 Features
@@ -107,7 +125,11 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
                 />
               </button>
               {featuresDropdownOpen && (
-                <div className="absolute top-full left-0 mt-3 bg-white border border-gray-200 rounded-xl shadow-xl w-56 z-50 transform opacity-100 scale-100 transition-all duration-200">
+                <div 
+                  className="absolute top-full left-0 mt-3 bg-white border border-gray-200 rounded-xl shadow-xl w-56 z-50 transform opacity-100 scale-100 transition-all duration-200"
+                  onMouseEnter={handleDropdownMouseEnter}
+                  onMouseLeave={handleDropdownMouseLeave}
+                >
                   <div className="py-2">
                     {featuresMenuItems.map((item, index) => (
                       <Link

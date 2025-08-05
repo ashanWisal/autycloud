@@ -88,9 +88,9 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
 
   return (
     <header 
-      className={`w-full z-50 transition-all duration-300 ${getBackgroundColor()}`}
+      className={`w-full z-[9999] transition-all duration-300 navbar-header ${getBackgroundColor()}`}
     >
-      <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-4 relative">
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 lg:px-8 py-4 relative navbar-container">
         {/* Logo */}
         <Link href="/" className="flex items-center group z-10">
           <div className="transition-transform duration-300 group-hover:scale-105">
@@ -111,7 +111,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
               </Link>
             </li>
             <li
-              className="relative group"
+              className="relative group navbar-dropdown-item"
               ref={dropdownRef}
               onMouseEnter={handleDropdownMouseEnter}
               onMouseLeave={handleDropdownMouseLeave}
@@ -126,7 +126,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
               </button>
               {featuresDropdownOpen && (
                 <div 
-                  className="absolute top-full left-0 mt-3 bg-white border border-gray-200 rounded-xl shadow-xl w-56 z-50 transform opacity-100 scale-100 transition-all duration-200"
+                  className="absolute top-full left-0 mt-3 bg-white border border-gray-200 rounded-xl shadow-xl w-56 z-[9999] transform opacity-100 scale-100 transition-all duration-200 navbar-dropdown navbar-dropdown-content"
                   onMouseEnter={handleDropdownMouseEnter}
                   onMouseLeave={handleDropdownMouseLeave}
                 >
@@ -184,7 +184,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
           </Link>
           <Button
             buttonTitle="Book a Demo"
-            className="text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-full text-base font-medium px-6 py-3 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+            className="text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-lg text-base font-medium px-3 py-3 transition-all duration-300 transform hover:scale-105"
             buttonRoute="/demo"
           />
         </div>
@@ -287,7 +287,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
               </Link>
               <Button
                 buttonTitle="Book a Demo"
-                className="w-full text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-full text-base font-medium py-3 shadow-lg transition-all duration-300"
+                className="w-full text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-lg text-base font-medium py-3 transition-all duration-300"
                 buttonRoute="/demo"
               />
             </div>

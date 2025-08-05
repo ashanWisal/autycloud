@@ -189,6 +189,7 @@ export const heroSections = [
     isBtn: true,
     imageSrc: "",
   },
+  
 ];
 export const featuresHeroSections = [
   {
@@ -277,6 +278,19 @@ export const featuresHeroSections = [
       "No Credit Card Required",
       "Best in Class Dedicated Support",
     ],
+  },
+  {
+    id: "featuresHero7",
+    mainText: "Empowering Car Rental Owners to Work Smarter, Not Harder",
+    tagline: "Manage Bookings | Vehicles | Cutomers Satisfaction | Reports",
+    subText:
+      "Grow your car Rental business with easy and smart management. Handles Booking, Automate Tasks, and improve customer service all in one place ",
+    buttonText: "Start a Free Trial",
+    buttonRoute: "https://app.autycloud.com/signup",
+    isBtn: true,
+    imageSrc: dashboardPreview,
+    secondButtonText: "Book a Demo",
+    secondButtonRoute: "/features",
   },
 ];
 
@@ -573,6 +587,61 @@ Real-time status updates provide instant visibility into vehicle availability, r
   `,
   image: RealTimeReservation,
   },
+  {
+    id: 7,
+    heading: "Car Rental Dashboard",
+    description: `
+  Streamline bookings, oversee your fleet, and optimize your profits — all within one powerful management dashboard.
+  
+  * Vehicle Ownership  
+  * Vehicle Availability  
+  * Fleet Insights  
+  * Revenue Performance  
+  * Revenue Trend Charts  
+  * Booking Insights  
+  * Responsive Dashboard  
+  * Export Reports  
+  `,
+  image: vehicleManagement,
+  buttonText: "Know More",
+  buttonRoute: "/car-rental-dashboard",
+  },
+  {
+    id: 8,
+    heading: "Car Rental Customer Management",
+    description: `
+  Effortless management of customer details, bookings, and communication — all in one place with Auty Cloud.
+  
+  * Customer Search  
+  * Customer Details Profile  
+  * Quick Add/Edit  
+  * Organized Customer Table  
+  * Streamlined Interface  
+  * Responsive Design  
+  * Custom Filters  
+  * Export Customer Data  
+  `,
+  image: customer,
+  buttonText: "Know More",
+  buttonRoute: "/car-rental-customer-management",
+  },
+  {
+    id: 9,
+    heading: "Car Rental Reservation Management",
+    description: `
+AutyCloud simplifies car rental reservation management by streamlining booking, preventing conflicts, and enhancing customer satisfaction.
+
+* Reservation Status Tabs  
+* Quick Progress Overview  
+* Reservation Search  
+* User-Friendly Reservation Form  
+* Extract Invoices, Contracts  
+* Reservation Status  
+`,
+    image: RealTimeReservation,
+    buttonText: "Know More",
+    buttonRoute: "/car-rental-reservation-management",
+  },
 ];
 
 // Dynamic Features Revenue Data
@@ -662,6 +731,61 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
   `,
     image: SmoothBookingManagement, 
   },
+  {
+    id: 7,
+    heading: "Car Rental Owner Management",
+    description: `
+  Auty Cloud’s Owner Management simplifies tracking and managing vehicle owners, ensuring transparency and seamless operations.
+  
+  * User-Friendly Interface  
+  * Quick Search  
+  * Owner Details  
+  * Owner Dashboard  
+  * Real-Time Data Updates  
+  * Flexible Pagination Options  
+  * Seamless Data Sync  
+  * Responsive Design  
+  `,
+  image: usercentric,
+  buttonText: "Know More",
+  buttonRoute: "/car-rental-owner-management",
+  },
+  {
+    id: 8,
+    heading: "Vehicle Rental Management",
+    description: `
+  Auty Cloud makes vehicle rental management simple by organizing your fleet, reservations, and customer data in one easy-to-use platform.
+  
+  * Streamlined Vehicle Management  
+  * Advanced Search and Filters  
+  * Add New Vehicles  
+  * Vehicle Overview  
+  * Vehicle Status Tracking  
+  * Scalable and Growing Vehicles  
+  * User-Friendly Interface  
+  `,
+  image: vehicleManagement,
+  buttonText: "Know More",
+  buttonRoute: "/car-rental-vehicle-management",
+  },
+  {
+    id: 9,
+    heading: "Car Rental Reports",
+    description: `
+AutyCloud's reporting feature provides real-time insights into revenue, reservations, and fleet performance, helping rental businesses make data-driven decisions and drive growth.
+
+* Advance Filtering  
+* Total Earnings Graph  
+* Easy Data Exports  
+* Interactive Data Tables  
+* Real Time Report Updates  
+* Exports Data to Excel or CSV  
+`,
+    image: ReportDashboard, // Reusing the report-related image as instructed
+    buttonText: "Know More",
+    buttonRoute: "/car-rental-reports",
+  },
+
 ];
 // Features CTA Data
 export const featuresCTAData = [
@@ -1269,4 +1393,25 @@ export const questionsData = [
         "Yes, dynamic dashboards present data visually for quick analysis.",
     },
   ],
+];
+
+export const testimonialsData = [
+  {
+    quote: "Switching to Auty Cloud was a game-changer for our business. The intuitive dashboard gives us a complete overview of our fleet in real-time, and the automated booking system has saved us countless hours. Our efficiency has skyrocketed!",
+    name: "Maria Rodriguez",
+    title: "Operations Manager",
+    company: "Apex Rentals"
+  },
+  {
+    quote: "When we grew our fleet from just 15 to over 50 cars, I was worried about the operational chaos. But Auty Cloud scaled with us seamlessly, without a single hiccup. The customer management tools are fantastic; they allow us to track preferences and rental history, which helps us provide truly personalized service and build lasting customer loyalty. I can't imagine running Horizon Drive without it. It's the backbone of our operations and a key driver of our growth.",
+    name: "David Chen",
+    title: "Owner",
+    company: "Horizon Drive"
+  },
+  {
+    quote: "The detailed reporting and analytics from Auty Cloud have been invaluable. We can now track revenue trends and vehicle utilization with precision, allowing us to make smarter, data-driven decisions for our business growth.",
+    name: "Priya Sharma",
+    title: "CEO",
+    company: "Coastal Cruisers"
+  }
 ];

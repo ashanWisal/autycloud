@@ -907,3 +907,76 @@ input:checked + .slider:before {
   display: none;
   visibility: hidden;
 }
+
+/* Fix for dropdown visibility */
+.navbar-dropdown {
+  position: absolute !important;
+  z-index: 9999 !important;
+  background: white !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Ensure navbar stays on top */
+.navbar-header {
+  position: relative !important;
+  z-index: 9999 !important;
+}
+
+/* Home page background styles */
+.home-page-bg {
+  background-image: url('/home-images/home_Page-bg.png');
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: auto 60%;
+}
+
+/* Main page background container */
+.main-bg-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Navbar container styles */
+.navbar-container {
+  position: relative;
+  z-index: 9999;
+}
+
+/* Navbar dropdown item styles */
+.navbar-dropdown-item {
+  position: relative;
+  z-index: 9999;
+}
+
+/* Navbar dropdown styles */
+.navbar-dropdown-content {
+  position: absolute;
+  z-index: 99999;
+  background-color: white;
+}
+
+/* Footer background styles */
+.footer-bg {
+  background-image: url('/home-images/footerbg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Dynamic blog background styles */
+.blog-dynamic-bg {
+  background-size: cover;
+  background-position: center;
+}
+
+/* Article content styles */
+.article-content-custom {
+  --link-color: #007bff;
+  --link-hover-color: #0056b3;
+}
+
+.home-page-BG{
+  background-image: url('../public/home-images/home_Page-bg.png');
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: auto 30%;
+}

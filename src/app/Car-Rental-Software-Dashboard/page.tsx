@@ -1,19 +1,16 @@
 // app/features/page.tsx or wherever Features component is located
 
-import CTA from "@/components/landing-page/CTA";
+import Accordion from "@/components/landing-page/Accordion";
 import FeaturesHeroSection from "@/components/landing-page/FeaturesHeroSection/FeaturesHerosection";
+import FeaturesCTA from "@/components/landing-page/features-CTA";
 import FeaturesManagement from "@/components/landing-page/features-managment";
 import FeaturesRevenue from "@/components/landing-page/features-revenue";
-import FeaturesCTA from "@/components/landing-page/features-CTA";
-import RealtimeFeatures from "@/components/landing-page/realtime-features";
-import StreamlineFeature from "@/components/landing-page/streamline-feature";
 import Footer from "@/components/landing-page/footer";
 import Navbar from "@/components/landing-page/navbar";
+import RealtimeFeatures from "@/components/landing-page/realtime-features";
 import SmartFeatures from "@/components/landing-page/smartfeatures";
+import StreamlineFeature from "@/components/landing-page/streamline-feature";
 import { Metadata } from "next";
-import Faq from "@/components/landing-page/faq";
-import Accordion from "@/components/landing-page/Accordion";
-import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 
 export const metadata: Metadata = {
   title: "Our Features - AutyCloud",
@@ -26,10 +23,10 @@ export const metadata: Metadata = {
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
 };
 
-function Features() {
+function Features() { 
   return (
     <div className="au-base bg-white text-black relative img-Wrapper">
-      <div className="backgound-img-features relative h-[700px]">
+      <div className=" relative h-[700px]">
         <Navbar />
 
         <div>

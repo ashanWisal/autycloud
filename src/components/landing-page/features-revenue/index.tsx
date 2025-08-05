@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { featuresRevenueDataArray } from "@/Data/data";
 
 interface FeaturesRevenueProps {
@@ -10,7 +11,7 @@ const FeaturesRevenue: React.FC<FeaturesRevenueProps> = ({ revenueId = 1 }) => {
   const revenueData =
     featuresRevenueDataArray.find((item) => item.id === revenueId) ||
     featuresRevenueDataArray[0];
-  const { heading, description, image } = revenueData;
+  const { heading, description, image, buttonText, buttonRoute } = revenueData;
 
   const renderDescription = (desc: string) => {
     const lines = desc
@@ -56,6 +57,16 @@ const FeaturesRevenue: React.FC<FeaturesRevenueProps> = ({ revenueId = 1 }) => {
             {heading}
           </h2>
           {renderDescription(description)}
+
+          {buttonText && buttonRoute && (
+            <div className="mt-5">
+              <Link href={buttonRoute} passHref>
+                <button className="w-[130px] sm:w-[140px] md:w-[150px] h-[40px] sm:h-[44px] md:h-[48px] rounded-[10px] bg-[#5236FF] border border-[#5236FF] text-[#ffffff] font-lato font-normal text-[13px] sm:text-[14px] md:text-[15px] leading-[18px] sm:leading-[20px] md:leading-[22px] text-center transition duration-300 hover:bg-[#f4f2ff] focus:outline-none">
+                  {buttonText}
+                </button>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

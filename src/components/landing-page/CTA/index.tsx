@@ -1,30 +1,54 @@
 import Image from "next/image";
 import React from "react";
 import Link from "next/link";
-import CTAsite from "../../../public/Global-Images/CTA-Site.svg";
+import BackgroundImage from "../../../public/about-us-images/gradient.png";
+import GroupCar from "../../../public/about-us-images/Group 1171274868.png";
 
 export default function CTA() {
   return (
-    <div className="relative w-[90%] max-w-[1328px] mx-auto h-[300px] sm:h-[400px] md:h-[500px] lg:h-[520px] overflow-hidden rounded-[24px]">
+    <div className="relative w-[90%] max-w-[1328px] mx-auto rounded-[24px] overflow-hidden h-auto min-h-[300px] lg:h-[400px]">
+      {/* Background image */}
       <Image
-        src={CTAsite}
-        alt="Footer illustration"
+        src={BackgroundImage}
+        alt="Background gradient"
         layout="fill"
         objectFit="cover"
-        className="rounded-[24px]"
+        className="z-0 rounded-[24px]"
+        priority
       />
 
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-4">
-        <p className="w-full max-w-[800px] text-white font-lato font-bold text-[20px] sm:text-[28px] md:text-[32px] lg:text-[36px] leading-[28px] sm:leading-[36px] md:leading-[42px] lg:leading-[48px] px-4">
-          Start increasing vehicle utilization by up to 40% with our AI-driven
-          SmartOptimizer
-        </p>
+      {/* Content container */}
+      <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between h-full w-full px-4 sm:px-6 md:px-10 py-4 lg:py-0">
+        {/* Left Image (Tablet + Car) */}
+        <div className="w-full lg:w-1/2 flex justify-center items-center mb-4 lg:mb-0">
+          <Image
+            src={GroupCar}
+            alt="Tablet and Car"
+            width={400}
+            height={300}
+            className="object-contain"
+          />
+        </div>
 
-        <Link href="/Contact-us" passHref>
-          <button className="mt-6 w-[160px] sm:w-[180px] md:w-[184px] h-[50px] sm:h-[55px] md:h-[61px] rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[16px] sm:text-[18px] leading-[24px] sm:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC]">
-            Start Free Trial
-          </button>
-        </Link>
+        {/* Text + Button */}
+        <div className="text-white text-center lg:text-left w-full lg:w-1/2 space-y-3">
+          <h2 className="font-bold font-lato text-[20px] sm:text-[26px] md:text-[30px] lg:text-[32px] leading-[26px] sm:leading-[34px] md:leading-[38px] lg:leading-[40px] text-start">
+            Streamline Your Entire Rental Booking Process with AutyCloud
+          </h2>
+
+          <p className="text-sm sm:text-base md:text-lg lg:text-lg leading-[22px] sm:leading-[26px] md:leading-[28px] lg:leading-[30px] max-w-2xl mx-auto lg:mx-0 text-start">
+            AutyCloud supports all types of rental businesses—manage every interaction from
+            <span className="block">booking to return in one smart platform.</span>
+          </p>
+
+          <div className="flex items-start">
+            <Link href="/Contact-us" passHref>
+              <button className="mt-3 w-[150px] sm:w-[170px] md:w-[180px] h-[44px] sm:h-[50px] md:h-[55px] rounded-[14px] bg-white text-[#5236FF] font-lato text-[16px] sm:text-[17px] leading-[24px] sm:leading-[26px] text-center hover:bg-[#4129CC] hover:text-white transition duration-300">
+                Book your Demo
+              </button>
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );

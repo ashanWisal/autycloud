@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 function ContactUs() {
   return (
     <div>
-      <div className="backgound-img relative">
+      <div className=" relative">
         <Navbar />
         <HeroSection sectionId="heroSection3" />
         <ContactUsForm />

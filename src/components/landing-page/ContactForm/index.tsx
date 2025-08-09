@@ -29,8 +29,8 @@ const ContactUsForm = () => {
               </div>
             </div>
           </div>
-
-          <div className="m-8 p-6 mt-4 rounded-[24px] bg-pink-50">
+{/* bg-pink-50 */}
+          <div className="m-8 p-6 mt-4 rounded-[24px] ">
             <h1 className="text-xl font-bold mb-4">Write us a message</h1>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>

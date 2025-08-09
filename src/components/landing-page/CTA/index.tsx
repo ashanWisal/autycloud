@@ -6,7 +6,7 @@ import GroupCar from "../../../public/about-us-images/Group 1171274868.png";
 
 export default function CTA() {
   return (
-    <div className="relative w-[90%] max-w-[1328px] mx-auto rounded-[24px] overflow-hidden h-auto min-h-[300px] lg:h-[400px]">
+    <div className="relative w-[90%] max-w-[1328px] mx-auto rounded-[24px] overflow-hidden h-[400px] min-h-[300px] lg:h-[400px]">
       {/* Background image */}
       <Image
         src={BackgroundImage}
@@ -20,7 +20,7 @@ export default function CTA() {
       {/* Content container */}
       <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between h-full w-full px-4 sm:px-6 md:px-10 py-4 lg:py-0">
         {/* Left Image (Tablet + Car) */}
-        <div className="w-full lg:w-1/2 flex justify-center items-center mb-4 lg:mb-0">
+        <div className="w-full lg:w-1/2 flex mb-4 lg:mb-0">
           <Image
             src={GroupCar}
             alt="Tablet and Car"
@@ -37,8 +37,7 @@ export default function CTA() {
           </h2>
 
           <p className="text-sm sm:text-base md:text-lg lg:text-lg leading-[22px] sm:leading-[26px] md:leading-[28px] lg:leading-[30px] max-w-2xl mx-auto lg:mx-0 text-start">
-            AutyCloud supports all types of rental businesses—manage every interaction from
-            <span className="block">booking to return in one smart platform.</span>
+            AutyCloud supports all types of rental businesses—manage every interaction from booking to return in one smart platform.
           </p>
 
           <div className="flex items-start">

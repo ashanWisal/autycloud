@@ -21,7 +21,7 @@ export const Card: React.FC<CardProps> = ({
       onClick={onClick}
       onMouseEnter={onMouseEnter}
       onMouseLeave={onMouseLeave}
-      className={`bg-[#FFFFFF] ${styles.card} ${className}`}
+      className={`bg-[#FFFFFF] ${styles.card} shadow-sm hover:shadow-lg transition-shadow ${className}`}
     >
       {children}
     </div>

@@ -103,7 +103,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
           <ul className="flex space-x-8 text-gray-700 items-center text-base font-medium">
             <li>
               <Link 
-                href="#about" 
+                href="/about-us" 
                 className="relative group transition-colors duration-200 hover:text-[#5236FF]"
               >
                 About Us
@@ -207,7 +207,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
             <ul className="space-y-4 text-base text-gray-700 font-medium">
               <li>
                 <Link 
-                  href="/about" 
+                  href="/about-us" 
                   onClick={() => setMobileShow(false)}
                   className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
                 >

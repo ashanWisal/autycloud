@@ -94,7 +94,7 @@ const SmartFeatures: React.FC<SmartFeaturesProps> = ({ featureId }) => {
         </div>
 
         <div className="flex flex-wrap justify-center gap-6">
-          {features.map(
+          {features && features.map(
             (
               feature: { image: StaticImageData; title: string },
               index: number,

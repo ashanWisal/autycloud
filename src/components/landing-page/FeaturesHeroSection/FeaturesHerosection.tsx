@@ -44,24 +44,24 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
         isHomePage ? "home-page-BG" : ""
       } bg-white`}
     >
-      <div className="flex flex-col lg:flex-row items-center gap-6 sm:gap-8 md:gap-10 lg:gap-20 max-w-7xl mx-auto mt-16 sm:mt-24 md:mt-32 mb-16 sm:mb-24 md:mb-32">
+      <div className="flex flex-col lg:flex-row items-center gap-4 sm:gap-6 md:gap-8 lg:gap-16 max-w-7xl mx-auto mt-8 sm:mt-12 md:mt-16 mb-8 sm:mb-12 md:mb-16">
         {/* Left Side */}
         <div className="flex-1 text-left w-full lg:w-auto">
-          <h1 className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] font-bold text-[#5236FF] leading-[120%] tracking-[0%] mb-4 sm:mb-6 text-left font-lato">
+          <h1 className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] font-bold text-[#5236FF] leading-[120%] tracking-[0%] mb-3 sm:mb-4 text-left font-lato">
             {mainText}
           </h1>
 
-          <p className="font-lato font-semibold text-[18px] sm:text-[20px] md:text-[22px] leading-[26px] sm:leading-[28px] md:leading-[30.8px] tracking-[0] text-[#000000] mb-6 sm:mb-8 text-left align-middle">
+          <p className="font-lato font-semibold text-[18px] sm:text-[20px] md:text-[22px] leading-[26px] sm:leading-[28px] md:leading-[30.8px] tracking-[0] text-[#000000] mb-4 sm:mb-6 text-left align-middle">
             {tagline}
           </p>
 
-          <p className="text-[14px] sm:text-[15px] md:text-[16px] font-normal text-[#4D4D4D] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0%] mb-6 sm:mb-8 text-left font-lato">
+          <p className="text-[14px] sm:text-[15px] md:text-[16px] font-normal text-[#4D4D4D] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0%] mb-4 sm:mb-6 text-left font-lato">
             {subText}
           </p>
 
           {/* CTA Buttons */}
           {(isBtn || secondButtonText) && (
-            <div className="mt-4 sm:mt-6 flex flex-wrap gap-4">
+            <div className="mt-3 sm:mt-4 flex flex-wrap gap-4">
               {/* First Button */}
               {isBtn && buttonRoute && (
                 <Link href={buttonRoute} passHref>
@@ -73,40 +73,40 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
 
               {/* Second Button */}
               {secondButtonText && secondButtonRoute && (
-  <Link href={secondButtonRoute} passHref>
-    <button className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-white border !border-[#5236FF] text-[#5236FF] font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#f0f0ff] focus:outline-none">
-      {secondButtonText}
-    </button>
-  </Link>
-)}
-
+                <Link href={secondButtonRoute} passHref>
+                  <button className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-white border !border-[#5236FF] text-[#5236FF] font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#f0f0ff] focus:outline-none">
+                    {secondButtonText}
+                  </button>
+                </Link>
+              )}
             </div>
           )}
 
           {/* Feature List - Safe Check */}
-          {Array.isArray(featureAssuranceList) && featureAssuranceList.length > 0 && (
-            <ul className="space-y-2 sm:space-y-3 text-left mt-4 sm:mt-6">
-              {featureAssuranceList.map((item, index) => (
-                <li
-                  key={index}
-                  className="flex items-center gap-2 sm:gap-3 text-black text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0] align-middle font-lato font-normal"
-                >
-                  <Image
-                    src={tickIcon}
-                    alt="tick"
-                    width={16}
-                    height={16}
-                    className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0"
-                  />
-                  <span className="flex-1">{item}</span>
-                </li>
-              ))}
-            </ul>
-          )}
+          {Array.isArray(featureAssuranceList) &&
+            featureAssuranceList.length > 0 && (
+              <ul className="space-y-1.5 sm:space-y-2 text-left mt-3 sm:mt-4">
+                {featureAssuranceList.map((item, index) => (
+                  <li
+                    key={index}
+                    className="flex items-center gap-2 sm:gap-3 text-black text-[13px] sm:text-[14px] md:text-[15px] lg:text-[16px] leading-[140%] sm:leading-[145%] md:leading-[150%] tracking-[0] align-middle font-lato font-normal"
+                  >
+                    <Image
+                      src={tickIcon}
+                      alt="tick"
+                      width={16}
+                      height={16}
+                      className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0"
+                    />
+                    <span className="flex-1">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
         </div>
 
         {/* Right Side Image */}
-        <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl h-[250px] sm:h-[300px] md:h-[350px] lg:h-[407px] mx-auto mt-8 lg:mt-0">
+        <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl h-[200px] sm:h-[250px] md:h-[300px] lg:h-[350px] mx-auto mt-6 lg:mt-0">
           {imageSrc && (
             <Image
               src={imageSrc}

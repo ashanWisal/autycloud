@@ -477,12 +477,12 @@ a {
   background-repeat: no-repeat;
   background-size: cover;
 }
-.backgound-img-features {
+/* .backgound-img-features {
   background-image: url(../public/home-images/dashboard-bg.svg);
   background-position: center -700px;
   background-repeat: no-repeat;
   background-size: cover;
-}
+} */
 .bg-community-frame {
   background-image: url("../public/Pricing-Images/CommunityEdition_Frame.png");
   background-size: cover;

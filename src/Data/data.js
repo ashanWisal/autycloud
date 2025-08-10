@@ -7,6 +7,9 @@ import carDealershipOfferingRentals from "../public/Features-images/CarDealershi
 import CompanySettingsCustomizationIcon from "../public/Features-images/Company Settings Customization.svg";
 import ComprehensiveReportingToolsIcon from "../public/Features-images/Comprehensive Reporting Tools.svg";
 import customerManagement from "../public/Features-images/customer-dashboard.png";
+import aboutus from "../public/about-us-images/about-us.jpg";
+import aboutusmanagment from "../public/about-us-images/aboutusmanagment.png";
+import aboutusrevenue from "../public/about-us-images/about-us-reverse.png";
 import customer from "../public/Features-images/Customerfriendlydashboard.png";
 import CustomerSelfServicePortalIcon from "../public/Features-images/CustomerSelf-ServicePortal.svg";
 import CustomizableRateManagementIcon from "../public/Features-images/Customizable Rate Management.svg";
@@ -292,6 +295,14 @@ export const featuresHeroSections = [
     secondButtonText: "Book a Demo",
     secondButtonRoute: "/features",
   },
+  {
+    id: "featuresHero8",
+    mainText: "About Us",
+    subText:
+      "At AutyCloud, we deliver smart digital solutions driven by a passion for innovation and efficiency in the vehicle rental industry.",
+    isBtn: true,
+    imageSrc: aboutus,
+  },
 ];
 
 // Define feature item type
@@ -493,6 +504,12 @@ export const featuresSectionContent = [
       },
     ],
   },
+  {
+    id: 8,
+    heading: "AutyCloud transforms the car and van rental industry with smart digital innovation and strategic business solutions.",
+    description:
+      "We are committed to helping car rental businesses thrive with smarter software, seamless automation, and ongoing Innovation",
+  }
 ];
 // Dynamic Features Management Data
 export const featuresManagementDataArray = [
@@ -642,6 +659,22 @@ AutyCloud simplifies car rental reservation management by streamlining booking, 
     buttonText: "Know More",
     buttonRoute: "/car-rental-reservation-management",
   },
+  {
+    id: 10,
+    heading: "For Car and Van Rental Companies",
+    description: `
+ AutyCloud is an all-in-one vehicle rental system that helps rental businesses manage tiger fleet and operations digitally using smart technologyd.
+  `,
+  image: aboutusmanagment,
+  },
+  {
+    id: 11,
+    heading: "Who we are",
+    description: `
+AutyCloud is developed by a team of industry experts and software engineers passionate about solving real-world problems for vehicle rental companies across Australia, the USA, and Du.bai
+  `,
+  image: vehicleManagement,
+  },
 ];
 
 // Dynamic Features Revenue Data
@@ -785,7 +818,14 @@ AutyCloud's reporting feature provides real-time insights into revenue, reservat
     buttonText: "Know More",
     buttonRoute: "/car-rental-reports",
   },
-
+  {
+    id: 10,
+    heading: "For Businesses and Holiday Travellers",
+    description: `
+    Auty Cloud is an all-in-one vehicle rental system designed to simplify bookings and fleet management for businesses and holiday travelers using smart technology.
+    `,
+    image: aboutusrevenue,
+  },
 ];
 // Features CTA Data
 export const featuresCTAData = [

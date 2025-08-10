@@ -20,14 +20,14 @@ export const metadata: Metadata = {
 function Pricing() {
   return (
     <div>
-      <div className="backgound-img relative">
+      <div className="relative">
         <Navbar />
         <HeroSection sectionId="heroSection2" />
       </div>
       <PricingProducts />
       <CommunityEdition />
-      <NewTestimonial />
-      <CTA />
+      {/* <NewTestimonial />
+      <CTA /> */}
       <div className="mt-10">
         <Footer />
       </div>

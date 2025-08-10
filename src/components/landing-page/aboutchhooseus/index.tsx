@@ -1,0 +1,31 @@
+import React from "react";
+import ButtonLink from "../button";
+
+const AboutChooseUs: React.FC = () => {
+  return (
+    <section className="bg-[#EBEFFF] py-8 sm:py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto max-w-4xl text-center">
+        {/* Main Heading */}
+        <h2 className="font-lato font-bold text-[24px] sm:text-[28px] md:text-[32px] leading-[33.6px] sm:leading-[39.2px] md:leading-[44.8px] text-[#5236FF] mb-4 sm:mb-6 text-center">
+          Why Choose Us
+        </h2>
+        
+        {/* Description Text */}
+        <p className="font-lato font-normal text-[13px] sm:text-[14px] md:text-[15px] leading-[18.2px] sm:leading-[19.6px] md:leading-[21px] text-[#4D4D4D] mb-6 sm:mb-8 px-2 sm:px-4 md:px-8 text-center">
+          We offer an all-in-one platform that is easy to use and tailored to the needs of car rental businesses. No Complicated Setup, no longer contracts, Just Results
+        </p>
+        
+        {/* Call-to-Action Button */}
+        <div className="flex justify-center">
+          <ButtonLink
+            buttonTitle="Sign Up "
+            buttonRoute="/signup"
+            className="w-[160px] h-[40px] bg-[#5236FF] hover:bg-[#4A2FE6] text-white font-medium px-3 py-2 rounded-md shadow-sm transition-all duration-200 hover:shadow-md text-sm flex items-center justify-center gap-1"
+          />
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default AboutChooseUs;

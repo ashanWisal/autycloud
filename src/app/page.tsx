@@ -49,7 +49,7 @@ const Home = async () => {
         </div>
 
         {/* Growing Community Section - Now properly positioned outside the background container */}
-        <div className="w-full bg-white py-16">
+        <div className="w-full bg-white">
           <GrowingCommunity />
         </div>
 

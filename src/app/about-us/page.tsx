@@ -9,7 +9,10 @@ import Footer from "@/components/landing-page/footer";
 import Navbar from "@/components/landing-page/navbar";
 import SmartFeatures from "@/components/landing-page/smartfeatures";
 import { Metadata } from "next";
-export const metadata: Metadata = {
+import Image from "next/image";
+import Heroseccorner from "../../public/home-images/herocornerimg.png";
+
+  export const metadata: Metadata = {
   title: "Our Features - AutyCloud",
   description:
     "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
@@ -25,12 +28,17 @@ function AboutUs() {
     <div className="au-base bg-white text-black relative img-Wrapper">
     <div className=" relative h-[400px]">
         <Navbar />
-
-        {/* <div>
-          <FeaturesHeroSection sectionId="featuresHero8" />
-        </div> */}
-        <div className="w-full bg-white relative overflow-hidden home-page-bg">
-            <FeaturesHeroSection sectionId="featuresHero8"  />
+          <div className="w-full bg-white relative overflow-hidden home-page-bg">
+          <FeaturesHeroSection sectionId="featuresHero8"  />
+            <div className="absolute bottom-0 left-0 px-4 sm:px-6 md:px-10 z-0 hidden sm:block">
+              <Image
+                src={Heroseccorner}
+                alt="Decorative Arc"
+                width={120}
+                height={120}
+                className="transform"
+              />
+            </div>
           </div>
 
         <div>

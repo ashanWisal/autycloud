@@ -77,13 +77,13 @@ function ArticleCards() {
         <Navbar />
       </div>
 
-      <div className="flex justify-center">
+      <div className="flex justify-center px-4 md:px-6 lg:px-8">
         <div
-          className="relative h-[616px] w-[1333px] bg-cover bg-center rounded-3xl"
+          className="relative h-[616px] w-full max-w-[1333px] bg-cover bg-center rounded-3xl"
           style={{
             backgroundImage: newData?.img
               ? `url("${process.env.NEXT_PUBLIC_SERVER_URL}/${newData?.img}")`
-              : `url(${blogs_bg.src})`
+              : `url(${blogs_bg.src})`,
           }}
         >
           <div className="absolute bottom-0 left-0 p-6 backdrop-blur-xl rounded-[25px] w-full">
@@ -125,14 +125,14 @@ function ArticleCards() {
         </div>
       </div>
 
-      <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mt-[60px]">
+      <div className="container px-5 md:px-8 lg:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 lg:gap-8 mt-[60px]">
           {mydata?.data?.map((item, index) => (
             <Card
               className={`${styles.blogCard} border border-[#E4E8EE]`}
               key={index}
             >
-              <div key={index} className="w-full md:w-[48%] lg:w-[100%]">
+              <div key={index} className="w-full">
                 <div className="rounded-xl h-auto">
                   <div
                     className={`mb-[32px] md:!mt-[-30px] md:!mx-[-30px] ${styles.blogImage}`}

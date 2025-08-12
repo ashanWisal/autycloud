@@ -42,8 +42,15 @@ const PricingProducts: React.FC = () => {
             key={plan.id}
             className="p-6 rounded-[24px] shadow-lg w-[320px] h-[700px] border-[1px] 
       bg-white text-gray-900 hover:bg-[linear-gradient(180deg,#5236FF_0%,#312099_100%)] 
-      hover:text-white group transition-none"
+      hover:text-white group transition-none relative"
           >
+            {/* 20% Off Tag - Only show when annual is selected and plan has pricing */}
+            {!isMonthly && (plan.id === "basic" || plan.id === "premium" || plan.id === "professional") && (
+              <div className="absolute -top-3 -right-3 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg z-10">
+                20% OFF
+              </div>
+            )}
+
             <div className="relative w-[24px] h-[24px] mb-4">
               <Doticon className="absolute inset-0 group-hover:hidden" />
               <WhiteBullet className="absolute inset-0 hidden group-hover:block" />

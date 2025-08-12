@@ -69,7 +69,7 @@ export default function ArticlesDetail() {
     .sort(
       (a, b) =>
         new Date(b?.createdAt || 0).getTime() -
-        new Date(a?.createdAt || 0).getTime()
+        new Date(a?.createdAt || 0).getTime(),
     )
     .slice(0, 5);
 
@@ -118,7 +118,7 @@ export default function ArticlesDetail() {
             __html:
               article?.main_description?.replace(
                 /<p[^>]*>(\s|&nbsp;|<strong>\s*(&nbsp;)*\s*<\/strong>)*<\/p>/g,
-                ""
+                "",
               ) || "",
           }}
           className="font-titillium text-lg text-gray-500 mt-5 article-content my-blog"

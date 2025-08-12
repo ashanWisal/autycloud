@@ -25,7 +25,9 @@ const AdvantagesColum: React.FC<AdvantagesProps> = ({ Coloumn }) => {
             <div className="extra-content mt-3">
               {!!Coloumn?.additionals?.length && (
                 <ul className="list-disc">
-                  {Coloumn?.additionals?.map((v, i) => <li key={i}> {v} </li>)}
+                  {Coloumn?.additionals?.map((v, i) => (
+                    <li key={i}> {v} </li>
+                  ))}
                 </ul>
               )}
               <p>{Coloumn?.advantagesPara}</p>

@@ -1,26 +1,20 @@
-import CTA from "@/components/landing-page/CTA";
-import CustomerAccountManagement from "@/components/landing-page/CustomerAaccountManagement";
+import Accordion from "@/components/landing-page/Accordion";
+import FeaturesManagement from "@/components/landing-page/features-managment";
+import FeaturesRevenue from "@/components/landing-page/features-revenue";
+import FeaturesHeroSection from "@/components/landing-page/FeaturesHeroSection/FeaturesHerosection";
 import Footer from "@/components/landing-page/footer";
 import GrowingCommunity from "@/components/landing-page/growingcommunity";
-import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
-import ButtonSection from "@/components/landing-page/HomeButton";
-import ManageReservations from "@/components/landing-page/ManageReservation";
 import Navbar from "@/components/landing-page/navbar";
-import NewTestimonial from "@/components/landing-page/NewTestimonial";
-import WhySelectAutyCloud from "@/components/landing-page/Select-AutyCloud";
+import TestimonialsSection from "@/components/landing-page/testimonials-section";
+import WhySmartOperators from "@/components/landing-page/WhySmartOperators";
 import type { Metadata } from "next";
 import Image from "next/image";
-import dashboard from "../../public/home-images/Hero Section Image.png";
-import rocket from "../../public/home-images/rocket.svg";
-
-const RocketIcon: React.FC = () => (
-  <Image src={rocket} alt="rocket image" width={20} height={20} />
-);
+import Heroseccorner from "../../public/home-images/herocornerimg.png";
 
 export const metadata: Metadata = {
   title: "AutyCloud - Car Rental Management & CRM Solutions",
   description:
-    "Boost your car rental business with AutyCloud’s all-in-one management software and CRM. Streamline operations, manage reservations, and grow faster.",
+    "Boost your car rental business with AutyCloud's all-in-one management software and CRM. Streamline operations, manage reservations, and grow faster.",
   alternates: {
     canonical: "https://www.autycloud.com/home",
   },
@@ -31,22 +25,73 @@ export const metadata: Metadata = {
 const Home = async () => {
   return (
     <>
-      <div className=" au-base bg-white text-black">
-        <div className="backgound-img  relative text-center">
+      <div className="au-base bg-white text-black relative">
+        {/* Hero Section with Background */}
+        <div className="backgound-img-features relative">
           <Navbar />
-          <HeroSection sectionId="heroSection1" />
-          <ButtonSection />
-          <div className="flex justify-center mt-20">
-            <Image src={dashboard} alt="My Image" width={1100} />
+          <div className="w-full bg-white relative overflow-hidden home-page-bg">
+            <FeaturesHeroSection sectionId="featuresHero7" />
+            <div className="absolute bottom-0 left-0 px-4 sm:px-6 md:px-10 z-0 hidden sm:block">
+              <Image
+                src={Heroseccorner}
+                alt="Decorative Arc"
+                width={120}
+                height={120}
+                className="transform"
+              />
+            </div>
+          </div>
+
+          {/* Dashboard Image Section */}
+          <div className="flex bg-[#FAFAFA] justify-center  mb-20">
+            <WhySmartOperators />
           </div>
         </div>
-        <GrowingCommunity />
-        <WhySelectAutyCloud />
-        <ManageReservations />
-        <CustomerAccountManagement />
-        <NewTestimonial />
-        <CTA />
-        <div className="mt-10">
+
+        {/* Growing Community Section - Now properly positioned outside the background container */}
+        <div className="w-full bg-white py-10">
+          <GrowingCommunity />
+        </div>
+
+        <div>
+          <FeaturesManagement managementId={7} />
+        </div>
+
+        <div>
+          <FeaturesRevenue revenueId={7} />
+        </div> 
+        <div>
+          <FeaturesManagement managementId={8} />
+        </div> 
+        <div>
+          <FeaturesRevenue revenueId={8} />
+        </div> 
+        <div>
+          <FeaturesManagement managementId={9} />
+        </div> 
+        <div>
+          <FeaturesRevenue revenueId={9} />
+        </div> 
+        <div>
+          <TestimonialsSection />
+        </div>
+        <div className="px-4 bg-[#EBEFFF] sm:px-6 lg:px-8">
+          <div className=" !bg-[#EBEFFF]">
+            <h1 className="font-lato pt-10 font-bold text-[28px] sm:text-[36px] lg:text-[48px] text-center leading-[120%] text-[#5236FF] capitalize mb-4 sm:mb-6 px-4 sm:px-6 lg:px-8">
+              Frequently Asked Questions
+            </h1>
+            <p className="font-lato font-normal text-[14px] sm:text-[16px] leading-[140%] sm:leading-[120%] text-[#1E1E1E] text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+              Have questions or need assistance? We&apos;re here to help! Reach
+              out to us for inquiries, bookings, or support, and our team will
+              get back to you as soon as possible
+            </p>
+          </div>
+          <div className="px-4  sm:px-6 lg:px-8">
+            <Accordion />
+          </div>
+        </div>
+        {/* Footer */}
+        <div className="w-full bg-white">
           <Footer />
         </div>
       </div>

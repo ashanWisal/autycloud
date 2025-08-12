@@ -1,6 +1,7 @@
 // src/app/layout.tsx
 import "./globals.css";
 import "bootstrap/dist/css/bootstrap.min.css";
+import "../../styles/font.css";
 import Script from "next/script";
 import Image from "next/image";
 import type { Metadata } from "next";

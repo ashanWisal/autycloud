@@ -6,11 +6,13 @@ import Accordion from "@/components/landing-page/Accordion";
 import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "FAQ's - AutyCloud",
-  description: "Find answers to common questions about AutyCloud’s car rental management features, support, bookings, and more on our FAQ page.",
+  description:
+    "Find answers to common questions about AutyCloud’s car rental management features, support, bookings, and more on our FAQ page.",
   alternates: {
     canonical: "https://www.autycloud.com/FAQ",
   },
-  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots:
+    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
 };
 
 function Faq() {
@@ -20,11 +22,10 @@ function Faq() {
         <Navbar />
         <HeroSection sectionId="heroSection5" />
       </div>
-      
-      
-        <div className="mt-[-250px] mb-16">
+
+      <div className="mt-[-250px] mb-16">
         <Accordion />
-        </div>
+      </div>
       <div className="mt-10">
         <Footer />
       </div>

@@ -31,6 +31,7 @@ export const generateMetadata = async ({
     title: `${article.meta_title} - AutyCloud`,
     description:
       article.meta_descrption || "Explore this article on AutyCloud.",
+    keywords: "primary keyword, secondary keyword, Autycloud blog",
     alternates: {
       canonical: canonicalUrl,
     },

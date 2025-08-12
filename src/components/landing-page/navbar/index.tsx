@@ -288,7 +288,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
               <Button
                 buttonTitle="Book a Demo"
                 className="w-full text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-lg text-base font-medium py-3 transition-all duration-300"
-                buttonRoute="/demo"
+                buttonRoute="https://app.autycloud.com/signup"
               />
             </div>
           </div>

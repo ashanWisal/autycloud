@@ -13,11 +13,12 @@ import StreamlineFeature from "@/components/landing-page/streamline-feature";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Our Features - AutyCloud",
+  title: "Auty Cloud | Car Rental Software Dashboard for Smarter Fleet Management",
   description:
-    "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
+    "Monitor reservations, track vehicles, and manage earnings in real time with Auty Cloud's smart car rental software dashboard.",
+  keywords: "car rental software dashboard, vehicle rental dashboard, car booking dashboard, fleet management system, rental management dashboard, car rental analytics, car rental reporting tools, rental software admin panel, Auty Cloud dashboard, car hire dashboard",
   alternates: {
-    canonical: "https://www.autycloud.com/features",
+    canonical: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

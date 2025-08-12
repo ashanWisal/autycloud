@@ -7,9 +7,10 @@ import NewTestimonial from "@/components/landing-page/NewTestimonial";
 import { Metadata } from "next";
 import PricingProducts from "../../components/landing-page/Pricing-Products";
 export const metadata: Metadata = {
-  title: "Our Pricing - AutyCloud",
+  title: "Auty Cloud | Pricing",
   description:
-    "Explore AutyCloud flexible pricing plans for car rental businesses. Select the right package to enhance vehicle management, reporting, and customer service.",
+    "Explore Auty Cloud's flexible and affordable pricing plans designed for car rental businesses of all sizes. Start your free trial today—no credit card needed.",
+  keywords: "car rental software pricing, Auty Cloud pricing, rental software cost, car hire software plans, vehicle rental software pricing, affordable car rental management software, car rental software subscription",
   alternates: {
     canonical: "https://www.autycloud.com/pricing",
   },

@@ -16,11 +16,12 @@ import Accordion from "@/components/landing-page/Accordion";
 import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 
 export const metadata: Metadata = {
-  title: "Our Features - AutyCloud",
+  title: "Auty Cloud | Customer Car Rental Software for Easy Bookings & Management",
   description:
-    "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
+    "Auty Cloud's Customer Car Rental Software helps manage customer data, track rental history, and deliver a seamless booking experience.",
+  keywords: "customer car rental software, car rental CRM, car rental customer management, rental customer software, Auty Cloud, car hire CRM, car rental booking system, customer database rental software",
   alternates: {
-    canonical: "https://www.autycloud.com/features",
+    canonical: "https://www.autycloud.com/Customer-Management-Car-Rental-Software",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

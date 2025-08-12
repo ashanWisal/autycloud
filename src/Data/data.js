@@ -298,11 +298,11 @@ export const featuresHeroSections = [
     subText:
       "Grow your car Rental business with easy and smart management. Handles Booking, Automate Tasks, and improve customer service all in one place ",
     buttonText: "Start a Free Trial",
-    buttonRoute: "https://app.autycloud.com/signup",
+    buttonRoute: "https://www.autycloud.com/Contact-us",
     isBtn: true,
     imageSrc: dashboardPreview,
     secondButtonText: "Book a Demo",
-    secondButtonRoute: "/features",
+    secondButtonRoute: "https://app.autycloud.com/signup",
   },
   {
     id: "featuresHero8",
@@ -310,7 +310,7 @@ export const featuresHeroSections = [
     subText:
       "At AutyCloud, we deliver smart digital solutions driven by a passion for innovation and efficiency in the vehicle rental industry.",
       buttonText: "Start a Free Trial",
-      buttonRoute: "https://app.autycloud.com/signup",
+      buttonRoute: "https://www.autycloud.com/Contact-us",
     isBtn: true,
     imageSrc: aboutus,
   },

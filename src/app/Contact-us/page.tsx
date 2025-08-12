@@ -5,9 +5,10 @@ import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 import Navbar from "@/components/landing-page/navbar";
 import { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Contact Us - AutyCloud",
+  title: "Contact Autycloud – Get in Touch for Cloud Solutions",
   description:
-    "Get in touch with AutyCloud for inquiries, support, or bookings. Reach us via email or phone, and we'll respond promptly to assist you.",
+    "Have questions or need help? Contact Autycloud's expert team for fast support, cloud solutions, and personalized service. Reach out today!",
+  keywords: "Autycloud contact, cloud support, cloud solutions, get in touch, Autycloud help",
   alternates: {
     canonical: "https://www.autycloud.com/Contact-us",
   },

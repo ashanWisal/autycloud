@@ -9,11 +9,12 @@ import FeaturesRevenue from "@/components/landing-page/features-revenue";
 import FeaturesManagement from "@/components/landing-page/features-managment";
 
 export const metadata: Metadata = {
-  title: "Vehicle Management - AutyCloud",
+  title: "Auty Cloud | Vehicle Management Car Rental Software",
   description:
-    "Streamline your vehicle fleet management with AutyCloud's comprehensive vehicle management system. Track vehicles, manage owners, and optimize fleet operations.",
+    "Auty Cloud offers advanced car rental management solutions to streamline your fleet, reservations, and customer interactions with ease and efficiency.",
+  keywords: "vehicle management, car rental software, fleet management software, car rental vehicle tracking, rental vehicle management system, vehicle maintenance software, car rental fleet software, Auty Cloud vehicle management, car hire fleet software",
   alternates: {
-    canonical: "https://www.autycloud.com/vehicle-management",
+    canonical: "https://www.autycloud.com/Vechicle-Car-Rental-Software",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

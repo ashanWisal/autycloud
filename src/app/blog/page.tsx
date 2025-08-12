@@ -1,9 +1,10 @@
 import { Metadata } from "next";
 import ArticleCards from "../../components/landing-page/ArticleCards/page";
 export const metadata: Metadata = {
-  title: "Blogs - AutyCloud",
+  title: "Your Blog Title Here – Autycloud",
   description:
-    "Explore the latest insights, tips, and trends on AutyCloud. Stay informed and inspired with our expertly crafted blogs!",
+    "Write a compelling summary of your blog post here. Keep it between 150–160 characters to improve SEO and CTR.",
+  keywords: "primary keyword, secondary keyword, Autycloud blog",
   alternates: {
     canonical: "https://www.autycloud.com/blog",
   },

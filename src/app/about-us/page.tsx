@@ -13,11 +13,12 @@ import Image from "next/image";
 import Heroseccorner from "../../public/home-images/herocornerimg.png";
 
   export const metadata: Metadata = {
-  title: "Our Features - AutyCloud",
+  title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
   description:
-    "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
+    "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+  keywords: "car rental reservation software, car rental software Australia, car rental software free, car rental software small business, free car rental software, best car rental management software, best rental car software, car rental reservation system software, car rental software demo, car rental software for small business, car rental software solutions, car rental software system",
   alternates: {
-    canonical: "https://www.autycloud.com/features",
+    canonical: "https://www.autycloud.com/about-us",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

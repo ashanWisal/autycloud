@@ -8,11 +8,12 @@ import Accordion from "@/components/landing-page/Accordion";
 import FeaturesRevenue from "@/components/landing-page/features-revenue";
 import FeaturesManagement from "@/components/landing-page/features-managment";2
 export const metadata: Metadata = {
-  title: "Reservation Management - AutyCloud",
+  title: "Auty Cloud | Car Rental Reservation Management Software",
   description:
     "Book smarter, not harder with AutyCloud's reservation management system. Automate bookings, track reservations in real-time, and optimize your car rental operations.",
+  keywords: "car rental reservation software, car rental booking system, rental reservation management, car hire software, vehicle reservation software, car rental CRM, car rental scheduling software, rental fleet reservation, online car booking software, Auty Cloud reservation system",
   alternates: {
-    canonical: "https://www.autycloud.com/reservation-management",
+    canonical: "https://www.autycloud.com/Reservation-Car-Rental-Software",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

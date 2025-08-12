@@ -16,11 +16,12 @@ import Accordion from "@/components/landing-page/Accordion";
 import HeroSection from "@/components/landing-page/HeroSection/HeroSection";
 
 export const metadata: Metadata = {
-  title: "Our Features - AutyCloud",
+  title: "Auty Cloud | Car Owner Rental Software for Smarter Fleet Management",
   description:
-    "Explore AutyCloud's rental management features, including real-time booking, automated maintenance alerts, dynamic pricing, and a self-service portal.",
+    "Auty Cloud's Car Owner Rental Software helps rental businesses efficiently manage vehicle owners, track ownership data, and streamline fleet operations from one platform.",
+  keywords: "car owner rental software, vehicle owner management, car rental owner tracking, rental fleet owner software, car rental software, Auty Cloud, car rental management, car hire owner software, owner dashboard rental system, rental business software",
   alternates: {
-    canonical: "https://www.autycloud.com/features",
+    canonical: "https://www.autycloud.com/Car-Owner-Rental-Software",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

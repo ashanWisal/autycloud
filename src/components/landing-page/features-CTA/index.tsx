@@ -11,7 +11,7 @@ export default function FeaturesCTA({ ctaId = 1 }: FeaturesCTAProps) {
     featuresCTAData.find((item) => item.id === ctaId) || featuresCTAData[0];
 
   return (
-    <div className="w-full bg-[#5236FF] py-6 sm:py-10">
+    <div className="w-full py-6 sm:py-10" style={{ background: 'linear-gradient(170deg, #003DA7 0%, #A4BBDB 100%)' }}>
       <div className="max-w-[1328px] mx-auto px-4">
         <div className="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-8">
           {/* Text (centered box, left-aligned content) */}

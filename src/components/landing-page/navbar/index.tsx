@@ -20,12 +20,12 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
   const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   const featuresMenuItems = [
-    { name: "Dashboard", href: "/Car-Rental-Software-Dashboard" },
-    { name: "Owner Page", href: "/Car-Owner-Rental-Software" },
-    { name: "Customer Page", href: "/Customer-Management-Car-Rental-Software" },
-    { name: "Vehicles", href: "/Vechicle-Car-Rental-Software" },
-    { name: "Reservation", href: "/Reservation-Car-Rental-Software" },
-    { name: "Report", href: "/Reports-Car-Rental-Software" },
+    { name: "Car Rental Software Dashboard ", href: "/Car-Rental-Software-Dashboard" },
+    { name: "Car Owner Rental Software", href: "/Car-Owner-Rental-Software" },
+    { name: "Customer Car Rental Software", href: "/Customer-Management-Car-Rental-Software" },
+    { name: "Vehicle Management Car Rental Software", href: "/Vechicle-Car-Rental-Software" },
+    { name: "Car Rental Reservation Management System", href: "/Reservation-Car-Rental-Software" },
+    { name: "Reports Car Rental Software", href: "/Reports-Car-Rental-Software" },
   ];
 
   useEffect(() => {

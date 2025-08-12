@@ -1,16 +1,15 @@
+import Accordion from "@/components/landing-page/Accordion";
 import FeaturesManagement from "@/components/landing-page/features-managment";
 import FeaturesRevenue from "@/components/landing-page/features-revenue";
 import FeaturesHeroSection from "@/components/landing-page/FeaturesHeroSection/FeaturesHerosection";
 import Footer from "@/components/landing-page/footer";
 import GrowingCommunity from "@/components/landing-page/growingcommunity";
 import Navbar from "@/components/landing-page/navbar";
+import TestimonialsSection from "@/components/landing-page/testimonials-section";
 import WhySmartOperators from "@/components/landing-page/WhySmartOperators";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Heroseccorner from "../../public/home-images/herocornerimg.png";
-import testimonialBg from "../../public/home-images/testimonial-bg.png";
-import TestimonialsSection from "@/components/landing-page/testimonials-section";
-import Accordion from "@/components/landing-page/Accordion";
 
 export const metadata: Metadata = {
   title: "AutyCloud - Car Rental Management & CRM Solutions",
@@ -50,7 +49,7 @@ const Home = async () => {
         </div>
 
         {/* Growing Community Section - Now properly positioned outside the background container */}
-        <div className="w-full bg-white py-16">
+        <div className="w-full bg-white py-10">
           <GrowingCommunity />
         </div>
 

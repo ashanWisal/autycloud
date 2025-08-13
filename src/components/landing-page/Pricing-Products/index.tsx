@@ -70,14 +70,18 @@ const PricingProducts: React.FC = () => {
               <p className="text-sm mt-4">Contact us for pricing</p>
             )}
 
-            <Link href="/">
+            <a 
+              href="https://app.autycloud.com/signup" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
               <button
                 className="w-[283px] h-[49px] gap-[10px] rounded-[12px] border-[1.5px] px-[14px] font-bold transition-none 
-          bg-white text-[#5236FF] border-[#5236FF] hover:bg-purple-200"
+        bg-white text-[#5236FF] border-[#5236FF] hover:bg-purple-200"
               >
-                {plan.isContactPlan ? "Contact Us" : "Get Started"}
+                Get Started
               </button>
-            </Link>
+            </a>
 
             {/* Features */}
             <div className="mt-6">

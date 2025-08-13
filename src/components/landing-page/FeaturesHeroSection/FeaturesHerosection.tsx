@@ -64,7 +64,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
             <div className="mt-3 sm:mt-4 flex flex-wrap gap-4">
               {/* First Button */}
               {isBtn && buttonRoute && (
-                <Link href={buttonRoute} passHref>
+                <Link href={buttonRoute} passHref target="_blank" rel="noopener noreferrer">
                   <button className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC] focus:outline-none">
                     {buttonText}
                   </button>
@@ -73,7 +73,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
 
               {/* Second Button */}
               {secondButtonText && secondButtonRoute && (
-                <Link href={secondButtonRoute} passHref>
+                <Link href={secondButtonRoute} passHref target="_blank" rel="noopener noreferrer">
                   <button className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-white border !border-[#5236FF] text-[#5236FF] font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#f0f0ff] focus:outline-none">
                     {secondButtonText}
                   </button>

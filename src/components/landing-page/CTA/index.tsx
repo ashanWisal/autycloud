@@ -41,11 +41,15 @@ export default function CTA() {
           </p>
 
           <div className="flex items-start">
-            <Link href="/Contact-us" passHref>
+            <a 
+              href="https://app.autycloud.com/signup" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
               <button className="mt-3 w-[150px] sm:w-[170px] md:w-[180px] h-[44px] sm:h-[50px] md:h-[55px] rounded-[14px] bg-white text-[#5236FF] font-lato text-[16px] sm:text-[17px] leading-[24px] sm:leading-[26px] text-center hover:bg-[#4129CC] hover:text-white transition duration-300">
                 Book your Demo
               </button>
-            </Link>
+            </a>
           </div>
         </div>
       </div>

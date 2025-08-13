@@ -23,14 +23,20 @@ const CommunityEdition = () => {
             platform provides an extensive suite of tools designed specifically
             for rental companies of any size.
           </p>
-          <button className="w-full sm:w-[250px] h-[61px] bg-[#5236FF] hover:bg-[#312099] text-white font-semibold rounded-[16px] shadow-lg transition-all px-6 py-3 mt-6">
-            Get Community Edition
-          </button>
+          <a 
+            href="https://www.autycloud.com/Contact-us" 
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            <button className="w-full sm:w-[250px] h-[61px] bg-[#5236FF] hover:bg-[#312099] text-white font-semibold rounded-[16px] shadow-lg transition-all px-6 py-3 mt-6">
+             Contact Us
+            </button>
+          </a>
         </div>
 
         {/* Right Section */}
         <div className="lg:w-1/2 flex justify-center lg:justify-end items-end mt-10 lg:mt-0">
-          <Image
+          <Image  
             src={DashboardCar}
             alt="Dashboard and Car"
             className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto drop-shadow-lg"

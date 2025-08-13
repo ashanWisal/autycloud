@@ -144,7 +144,6 @@ export const pricingPlans = [
     "Unlimited Vehicles & Users",
     "Open Source Code",
   ],
-    isContactPlan: true,
   },
 ];
 

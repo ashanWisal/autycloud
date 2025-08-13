@@ -106,10 +106,7 @@ export default function GrowingCommunity() {
               <p className="text-[32px] sm:text-[36px] lg:text-[30px] font-bold text-[#151418] transition-all duration-500 ease-out">
                 {counts[index]}{stat.suffix}
               </p>
-              {/* Professional highlight effect during animation */}
-              {isAnimating && (
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-[#5236FF]/10 to-transparent opacity-100 animate-pulse" />
-              )}
+              {/* Removed the professional highlight effect during animation */}
             </div>
             <p className="text-sm sm:text-base lg:text-[14px] text-[#4D4D4D] mt-1">
               {stat.label}

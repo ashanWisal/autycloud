@@ -36,19 +36,16 @@ const FooterLargeScreen = () => {
         <div>
           <ul className="text-sm font-normal flex flex-wrap gap-4 justify-start w-full text-[#8F9FA3] md:text-[#FFFFFF]">
             <li>
-              <Link href={"/features"}>Features</Link>
+              <Link href={"/about-us"}>About Us</Link>
             </li>
             <li>
               <Link href={"/pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"/FAQ"}>FAQs</Link>
+              <Link href={"/blog"}>Blog</Link>
             </li>
             <li>
               <Link href={"/Contact-us"}>Contact Us</Link>
-            </li>
-            <li>
-              <Link href={"/blog"}>Blog</Link>
             </li>
           </ul>
 
@@ -71,15 +68,27 @@ const FooterLargeScreen = () => {
             </div>
 
             <div className="flex flex-col space-y-3 mt-4 md:mt-0">
-              <Link href="https://www.facebook.com/autycloud">
+              <a
+                href="https://www.facebook.com/autycloud"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FacebookIcon />
-              </Link>
-              <Link href="https://www.instagram.com/autycloud/">
+              </a>
+              <a
+                href="https://www.instagram.com/autycloud/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <InstaIcon />
-              </Link>
-              <Link href="https://www.linkedin.com/company/autycloud">
+              </a>
+              <a
+                href="https://www.linkedin.com/company/autycloud"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <LinkedInIcon />
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -117,19 +126,16 @@ const FooterSmallScreen = () => {
         <div className="flex flex-col items-center text-center">
           <ul className="text-sm font-normal flex flex-wrap gap-3 justify-center text-[#8F9FA3]">
             <li>
-              <Link href={"/features"}>Features</Link>
+              <Link href={"/about-us"}>About Us</Link>
             </li>
             <li>
               <Link href={"/pricing"}>Pricing</Link>
             </li>
             <li>
-              <Link href={"/FAQ"}>FAQs</Link>
+              <Link href={"/blog"}>Blog</Link>
             </li>
             <li>
               <Link href={"/Contact-us"}>Contact Us</Link>
-            </li>
-            <li>
-              <Link href={"#blog"}>Blog</Link>
             </li>
           </ul>
 

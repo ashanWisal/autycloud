@@ -23,7 +23,7 @@ export default function FeaturesCTA({ ctaId = 1 }: FeaturesCTAProps) {
 
           {/* Button with right margin */}
           <div className="w-full sm:w-auto flex justify-center lg:justify-start">
-            <Link href={ctaData.buttonLink} passHref>
+            <Link href={ctaData.buttonLink} passHref target="_blank" rel="noopener noreferrer">
               <button className="bg-white px-4 py-2 sm:px-5 sm:py-2.5 mr-20 rounded-md transition-all duration-300 hover:bg-gray-100 hover:shadow-md transform hover:scale-[1.02]">
                 <span className="font-lato font-normal text-[14px] sm:text-[15px] leading-[24px] text-[#5236FF] text-center">
                   {ctaData.buttonText}

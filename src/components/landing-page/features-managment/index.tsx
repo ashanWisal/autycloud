@@ -51,7 +51,7 @@ const FeaturesManagement: React.FC<FeaturesManagementProps> = ({
 
           {buttonText && buttonRoute && (
             <div className="mt-5">
-              <Link href={buttonRoute} passHref>
+              <Link href={buttonRoute} passHref target="_blank" rel="noopener noreferrer">
                 <button className="w-[130px] sm:w-[140px] md:w-[150px] h-[40px] sm:h-[44px] md:h-[48px] rounded-[10px] bg-[#5236FF] border border-[#5236FF] text-[#ffffff] font-lato font-normal text-[13px] sm:text-[14px] md:text-[15px] leading-[18px] sm:leading-[20px] md:leading-[22px] text-center transition duration-300 hover:bg-[#f4f2ff] focus:outline-none">
                   {buttonText}
                 </button>

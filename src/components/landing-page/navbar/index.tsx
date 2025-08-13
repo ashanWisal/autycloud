@@ -178,6 +178,8 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
         <div className="hidden lg:flex items-center space-x-4 z-10">
           <Link
             href="https://app.autycloud.com/login"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-gray-700 text-base font-medium hover:text-[#5236FF] transition-colors duration-200"
           >
             Login
@@ -185,7 +187,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
           <Button
             buttonTitle="Book a Demo"
             className="text-white bg-gradient-to-r from-[#5236FF] to-[#4129CC] hover:from-[#4129CC] hover:to-[#5236FF] rounded-lg text-base font-medium px-3 py-3 transition-all duration-300 transform hover:scale-105"
-            buttonRoute="/demo"
+            buttonRoute="https://app.autycloud.com/signup"
           />
         </div>
 
@@ -280,6 +282,8 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
             <div className="pt-4 border-t border-gray-200 space-y-3">
               <Link
                 href="https://app.autycloud.com/login"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMobileShow(false)}
                 className="block w-full text-center py-3 text-gray-700 font-medium hover:text-[#5236FF] transition-colors duration-200"
               >

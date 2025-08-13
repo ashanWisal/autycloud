@@ -19,8 +19,8 @@ const AboutChooseUs: React.FC = () => {
         <div className="flex justify-center">
           <ButtonLink
             buttonTitle="Sign Up "
-            buttonRoute="/signup"
-            className="w-[160px] h-[40px] bg-[#5236FF] hover:bg-[#4A2FE6] text-white font-medium px-3 py-2 rounded-md shadow-sm transition-all duration-200 hover:shadow-md text-sm flex items-center justify-center gap-1"
+            buttonRoute="https://app.autycloud.com/signup"
+            className="w-[140px] sm:w-[160px] md:w-[180px] lg:w-[184px] h-[44px] sm:h-[50px] md:h-[55px] lg:h-[61px] rounded-[12px] sm:rounded-[14px] md:rounded-[16px] bg-[#5236FF] text-white font-lato font-normal text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-[20px] sm:leading-[22px] md:leading-[24px] lg:leading-[28px] text-center transition duration-300 hover:bg-[#4129CC] focus:outline-none"
           />
         </div>
       </div>

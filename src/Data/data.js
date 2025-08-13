@@ -632,7 +632,7 @@ Real-time status updates provide instant visibility into vehicle availability, r
   `,
   image: vehicleManagement,
   buttonText: "Know More",
-  buttonRoute: "/car-rental-dashboard",
+  buttonRoute: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
   },
   {
     id: 8,
@@ -651,7 +651,7 @@ Real-time status updates provide instant visibility into vehicle availability, r
   `,
   image: customer,
   buttonText: "Know More",
-  buttonRoute: "/car-rental-customer-management",
+  buttonRoute: "https://www.autycloud.com/Customer-Management-Car-Rental-Software",
   },
   {
     id: 9,
@@ -668,7 +668,7 @@ AutyCloud simplifies car rental reservation management by streamlining booking, 
 `,
     image: RealTimeReservation,
     buttonText: "Know More",
-    buttonRoute: "/car-rental-reservation-management",
+    buttonRoute: "https://www.autycloud.com/Reservation-Car-Rental-Software",
   },
   {
     id: 10,
@@ -792,7 +792,7 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
   `,
   image: usercentric,
   buttonText: "Know More",
-  buttonRoute: "/car-rental-owner-management",
+  buttonRoute: "https://www.autycloud.com/Car-Owner-Rental-Software",
   },
   {
     id: 8,
@@ -810,7 +810,7 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
   `,
   image: vehicleManagement,
   buttonText: "Know More",
-  buttonRoute: "/car-rental-vehicle-management",
+  buttonRoute: "https://www.autycloud.com/Vechicle-Car-Rental-Software",
   },
   {
     id: 9,
@@ -827,7 +827,7 @@ AutyCloud's reporting feature provides real-time insights into revenue, reservat
 `,
     image: ReportDashboard, // Reusing the report-related image as instructed
     buttonText: "Know More",
-    buttonRoute: "/car-rental-reports",
+    buttonRoute: "https://www.autycloud.com/Reports-Car-Rental-Software",
   },
   {
     id: 10,

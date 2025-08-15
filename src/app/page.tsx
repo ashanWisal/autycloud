@@ -10,12 +10,14 @@ import WhySmartOperators from "@/components/landing-page/WhySmartOperators";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Heroseccorner from "../public/home-images/herocornerimg.png";
+import CarRentalModal from "@/components/landing-page/carmodal";
 
 export const metadata: Metadata = {
   title: "Auty Cloud | Smart Car Rental Management & CRM Software",
   description:
     "Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform.",
-  keywords: "car rental software, car rental software Australia, car hire rental software, software for car rental companies, car rental software reviews, car rental business software, best car rental software, car rental booking software, car rental fleet management software, car rental management software",
+  keywords:
+    "car rental software, car rental software Australia, car hire rental software, software for car rental companies, car rental software reviews, car rental business software, best car rental software, car rental booking software, car rental fleet management software, car rental management software",
   alternates: {
     canonical: "https://www.autycloud.com/",
   },
@@ -27,6 +29,7 @@ const Home = async () => {
   return (
     <>
       <div className="au-base bg-white text-black relative">
+        <CarRentalModal />
         {/* Hero Section with Background */}
         <div className="backgound-img-features relative">
           <Navbar />
@@ -60,19 +63,19 @@ const Home = async () => {
 
         <div>
           <FeaturesRevenue revenueId={7} />
-        </div> 
+        </div>
         <div>
           <FeaturesManagement managementId={8} />
-        </div> 
+        </div>
         <div>
           <FeaturesRevenue revenueId={8} />
-        </div> 
+        </div>
         <div>
           <FeaturesManagement managementId={9} />
-        </div> 
+        </div>
         <div>
           <FeaturesRevenue revenueId={9} />
-        </div> 
+        </div>
         <div>
           <TestimonialsSection />
         </div>

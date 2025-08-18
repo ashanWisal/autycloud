@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   description:
     "Transform your car rental business with comprehensive reporting tools, real-time analytics, and data-driven insights to optimize operations and drive growth.",
   alternates: {
-    canonical: "https://www.autycloud.com/reports",
+    canonical: "https://www.autycloud.com/Reports-Car-Rental-Software",
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",

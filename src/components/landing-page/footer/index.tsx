@@ -18,6 +18,7 @@ const FooterLargeScreen = () => {
               <Image
                 src={AutCloud}
                 width={180}
+                height={60}
                 alt="AutCloud Logo"
                 className="cursor-pointer"
               />
@@ -72,6 +73,7 @@ const FooterLargeScreen = () => {
                 href="https://www.facebook.com/autycloud"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Facebook"
               >
                 <FacebookIcon />
               </a>
@@ -79,6 +81,7 @@ const FooterLargeScreen = () => {
                 href="https://www.instagram.com/autycloud/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Instagram"
               >
                 <InstaIcon />
               </a>
@@ -86,6 +89,7 @@ const FooterLargeScreen = () => {
                 href="https://www.linkedin.com/company/autycloud"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="LinkedIn"
               >
                 <LinkedInIcon />
               </a>
@@ -109,6 +113,7 @@ const FooterSmallScreen = () => {
             <Image
               src={AutCloud}
               width={180}
+              height={60}
               alt="AutCloud Logo"
               className="mx-auto cursor-pointer"
             />
@@ -161,13 +166,15 @@ const FooterSmallScreen = () => {
               href="https://www.facebook.com/autycloud"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Facebook"
             >
               <FacebookIcon />
             </a>
             <a
-              href="https://www.instagram.com/codeupscale"
+              href="https://www.instagram.com/autycloud/"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Instagram"
             >
               <InstaIcon />
             </a>
@@ -175,6 +182,7 @@ const FooterSmallScreen = () => {
               href="https://www.linkedin.com/company/autycloud"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="LinkedIn"
             >
               <LinkedInIcon />
             </a>

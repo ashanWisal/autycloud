@@ -1,10 +1,10 @@
 import { Metadata } from "next";
 import ArticleCards from "../../components/landing-page/ArticleCards/page";
 export const metadata: Metadata = {
-  title: "Your Blog Title Here – Autycloud",
+  title: "Blog | AutyCloud",
   description:
-    "Write a compelling summary of your blog post here. Keep it between 150–160 characters to improve SEO and CTR.",
-  keywords: "primary keyword, secondary keyword, Autycloud blog",
+    "AutyCloud Blog shares tips, insights, and strategies to grow your car rental business, streamline operations, and boost bookings with smart software.",
+  keywords: "car rental software, car rental management system, fleet management software, rental booking software, online car rental platform, AutyCloud software, how to manage a car rental business, car rental software for small businesses, fleet tracking software for rentals, best software for car rental management, automate car rental bookings, car rental business growth tips",
   alternates: {
     canonical: "https://www.autycloud.com/blog",
   },

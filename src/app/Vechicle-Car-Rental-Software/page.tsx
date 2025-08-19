@@ -18,6 +18,28 @@ export const metadata: Metadata = {
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  openGraph: {
+    url: "https://www.autycloud.com/Vechicle-Car-Rental-Software",
+    type: "website",
+    title: "Auty Cloud | Vehicle Management Car Rental Software",
+    description: "Auty Cloud offers advanced car rental management solutions to streamline your fleet, reservations, and customer interactions with ease and efficiency.",
+    images: [
+      {
+        url: "https://opengraph.b-cdn.net/production/images/ef9e3b2b-dab2-456f-abc7-fb07b60b8be8.jpg?token=rbDxpAisuMi5tKA2BZSwF5oB733VUKeva8-95QZrpqg&height=696&width=1200&expires=33291586865",
+        width: 1200,
+        height: 696,
+        alt: "Vehicle Management Car Rental Software - Auty Cloud",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Auty Cloud | Vehicle Management Car Rental Software",
+    description: "Auty Cloud offers advanced car rental management solutions to streamline your fleet, reservations, and customer interactions with ease and efficiency.",
+    images: [
+      "https://opengraph.b-cdn.net/production/images/ef9e3b2b-dab2-456f-abc7-fb07b60b8be8.jpg?token=rbDxpAisuMi5tKA2BZSwF5oB733VUKeva8-95QZrpqg&height=696&width=1200&expires=33291586865",
+    ],
+  },
 };
 
 function vechicle() {

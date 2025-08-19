@@ -22,6 +22,28 @@ import Heroseccorner from "../../public/home-images/herocornerimg.png";
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  openGraph: {
+    url: "https://www.autycloud.com/about-us",
+    type: "website",
+    title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
+    description: "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    images: [
+      {
+        url: "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
+        width: 624,
+        height: 351,
+        alt: "About Us - Auty Cloud",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
+    description: "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    images: [
+      "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
+    ],
+  },
 };
 
 function AboutUs() { 

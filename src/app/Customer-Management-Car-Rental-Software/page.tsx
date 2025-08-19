@@ -25,6 +25,28 @@ export const metadata: Metadata = {
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  openGraph: {
+    url: "https://www.autycloud.com/Customer-Management-Car-Rental-Software",
+    type: "website",
+    title: "Auty Cloud | Customer Car Rental Software for Easy Bookings & Management",
+    description: "Auty Cloud's Customer Car Rental Software helps manage customer data, track rental history, and deliver a seamless booking experience.",
+    images: [
+      {
+        url: "https://opengraph.b-cdn.net/production/images/389d9b9e-81fd-4171-9ce8-3550b3acfad2.png?token=khLQz54foVQtLc1ThI6ZPwr6bHg0E_yr5xZRDHSwcNQ&height=725&width=1200&expires=33291586662",
+        width: 1200,
+        height: 725,
+        alt: "Customer Management Car Rental Software - Auty Cloud",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Auty Cloud | Customer Car Rental Software for Easy Bookings & Management",
+    description: "Auty Cloud's Customer Car Rental Software helps manage customer data, track rental history, and deliver a seamless booking experience.",
+    images: [
+      "https://opengraph.b-cdn.net/production/images/389d9b9e-81fd-4171-9ce8-3550b3acfad2.png?token=khLQz54foVQtLc1ThI6ZPwr6bHg0E_yr5xZRDHSwcNQ&height=725&width=1200&expires=33291586662",
+    ],
+  },
 };
 
 function Features() {

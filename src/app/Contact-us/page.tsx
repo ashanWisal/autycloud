@@ -14,6 +14,28 @@ export const metadata: Metadata = {
   },
   robots:
     "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  openGraph: {
+    url: "https://www.autycloud.com/Contact-us",
+    type: "website",
+    title: "Contact Autycloud – Get in Touch for Cloud Solutions",
+    description: "Have questions or need help? Contact Autycloud's expert team for fast support, cloud solutions, and personalized service. Reach out today!",
+    images: [
+      {
+        url: "https://opengraph.b-cdn.net/production/images/beee017d-f906-4216-980b-776e5d429dd9.png?token=VwkJUZ6EpdMDrbfDh2o3CPUnTlpnmYg9RtZShLZBALk&height=475&width=445&expires=33291587391",
+        width: 445,
+        height: 475,
+        alt: "Contact Autycloud - Get Support",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Autycloud – Get in Touch for Cloud Solutions",
+    description: "Have questions or need help? Contact Autycloud's expert team for fast support, cloud solutions, and personalized service. Reach out today!",
+    images: [
+      "https://opengraph.b-cdn.net/production/images/beee017d-f906-4216-980b-776e5d429dd9.png?token=VwkJUZ6EpdMDrbfDh2o3CPUnTlpnmYg9RtZShLZBALk&height=475&width=445&expires=33291587391",
+    ],
+  },
 };
 
 function ContactUs() {

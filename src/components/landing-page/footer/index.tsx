@@ -39,9 +39,9 @@ const FooterLargeScreen = () => {
             <li>
               <Link href={"/about-us"}>About Us</Link>
             </li>
-            <li>
+            {/* <li>
               <Link href={"/pricing"}>Pricing</Link>
-            </li>
+            </li> */}
             <li>
               <Link href={"/blog"}>Blog</Link>
             </li>
@@ -133,9 +133,9 @@ const FooterSmallScreen = () => {
             <li>
               <Link href={"/about-us"}>About Us</Link>
             </li>
-            <li>
+            {/* <li>
               <Link href={"/pricing"}>Pricing</Link>
-            </li>
+            </li> */}
             <li>
               <Link href={"/blog"}>Blog</Link>
             </li>

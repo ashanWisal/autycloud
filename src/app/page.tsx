@@ -21,9 +21,37 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
+  openGraph: {
+    type: "website",
+    url: "https://www.autycloud.com/",
+    title: "Auty Cloud | Smart Car Rental Management & CRM Software",
+    description:
+      "Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform.",
+    images: [
+      {
+        url: "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?height=1200&width=1200",
+        width: 1200,
+        height: 1200,
+        alt: "Auty Cloud",
+      },
+    ],
+  },
+
+  // 👇 Twitter
+  twitter: {
+    card: "summary_large_image",
+    title: "Auty Cloud | Smart Car Rental Management & CRM Software",
+    description:
+      "Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform.",
+    images: [
+      "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?height=1200&width=1200",
+    ],
+  },
 };
+
 
 const Home = async () => {
   return (

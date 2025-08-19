@@ -46,7 +46,6 @@ const Home = async () => {
             </div>
           </div>
 
-          {/* Dashboard Image Section */}
           <div className="flex bg-[#FAFAFA] justify-center  mb-20">
             <WhySmartOperators />
           </div>

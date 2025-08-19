@@ -23,13 +23,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/Car-Owner-Rental-Software",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/Car-Owner-Rental-Software",
     type: "website",
+    url: "https://www.autycloud.com/Car-Owner-Rental-Software",
     title: "Auty Cloud | Car Owner Rental Software for Smarter Fleet Management",
-    description: "Auty Cloud's Car Owner Rental Software helps rental businesses efficiently manage vehicle owners, track ownership data, and streamline fleet operations from one platform.",
+    description:
+      "Auty Cloud's Car Owner Rental Software helps rental businesses efficiently manage vehicle owners, track ownership data, and streamline fleet operations from one platform.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/389d9b9e-81fd-4171-9ce8-3550b3acfad2.png?token=khLQz54foVQtLc1ThI6ZPwr6bHg0E_yr5xZRDHSwcNQ&height=725&width=1200&expires=33291586662",
@@ -39,10 +41,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "Auty Cloud | Car Owner Rental Software for Smarter Fleet Management",
-    description: "Auty Cloud's Car Owner Rental Software helps rental businesses efficiently manage vehicle owners, track ownership data, and streamline fleet operations from one platform.",
+    description:
+      "Auty Cloud's Car Owner Rental Software helps rental businesses efficiently manage vehicle owners, track ownership data, and streamline fleet operations from one platform.",
     images: [
       "https://opengraph.b-cdn.net/production/images/389d9b9e-81fd-4171-9ce8-3550b3acfad2.png?token=khLQz54foVQtLc1ThI6ZPwr6bHg0E_yr5xZRDHSwcNQ&height=725&width=1200&expires=33291586662",
     ],

@@ -12,7 +12,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Heroseccorner from "../../public/home-images/herocornerimg.png";
 
-  export const metadata: Metadata = {
+export const metadata: Metadata = {
   title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
   description:
     "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
@@ -20,13 +20,15 @@ import Heroseccorner from "../../public/home-images/herocornerimg.png";
   alternates: {
     canonical: "https://www.autycloud.com/about-us",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/about-us",
     type: "website",
+    url: "https://www.autycloud.com/about-us",
     title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
-    description: "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    description:
+      "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
@@ -36,10 +38,13 @@ import Heroseccorner from "../../public/home-images/herocornerimg.png";
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
-    description: "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    description:
+      "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
     images: [
       "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
     ],

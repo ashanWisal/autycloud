@@ -15,13 +15,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/Reservation-Car-Rental-Software",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/Reservation-Car-Rental-Software",
     type: "website",
+    url: "https://www.autycloud.com/Reservation-Car-Rental-Software",
     title: "Auty Cloud | Car Rental Reservation Management Software",
-    description: "Book smarter, not harder with AutyCloud's reservation management system. Automate bookings, track reservations in real-time, and optimize your car rental operations.",
+    description:
+      "Book smarter, not harder with AutyCloud's reservation management system. Automate bookings, track reservations in real-time, and optimize your car rental operations.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/1d8f560f-9d36-43f2-b867-a93fcf9d6c84.png?token=mN-yAyNuZW-TGP89msWqVOrYT4XqDPsTICKTm0zROLw&height=725&width=1200&expires=33291586979",
@@ -31,10 +33,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "Auty Cloud | Car Rental Reservation Management Software",
-    description: "Book smarter, not harder with AutyCloud's reservation management system. Automate bookings, track reservations in real-time, and optimize your car rental operations.",
+    description:
+      "Book smarter, not harder with AutyCloud's reservation management system. Automate bookings, track reservations in real-time, and optimize your car rental operations.",
     images: [
       "https://opengraph.b-cdn.net/production/images/1d8f560f-9d36-43f2-b867-a93fcf9d6c84.png?token=mN-yAyNuZW-TGP89msWqVOrYT4XqDPsTICKTm0zROLw&height=725&width=1200&expires=33291586979",
     ],

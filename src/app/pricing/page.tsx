@@ -14,13 +14,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/pricing",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/pricing",
     type: "website",
+    url: "https://www.autycloud.com/pricing",
     title: "Auty Cloud | Pricing",
-    description: "Explore Auty Cloud's flexible and affordable pricing plans designed for car rental businesses of all sizes. Start your free trial today—no credit card needed.",
+    description:
+      "Explore Auty Cloud's flexible and affordable pricing plans designed for car rental businesses of all sizes. Start your free trial today—no credit card needed.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/b8088264-6861-437a-93fd-388be3e916d5.png?token=mNnUu4a3h1J3Jmy78t4lCJkMQFL7R3JHyjhXQKkgJdQ&height=680&width=1200&expires=33291587228",
@@ -30,10 +32,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "Auty Cloud | Pricing",
-    description: "Explore Auty Cloud's flexible and affordable pricing plans designed for car rental businesses of all sizes. Start your free trial today—no credit card needed.",
+    description:
+      "Explore Auty Cloud's flexible and affordable pricing plans designed for car rental businesses of all sizes. Start your free trial today—no credit card needed.",
     images: [
       "https://opengraph.b-cdn.net/production/images/b8088264-6861-437a-93fd-388be3e916d5.png?token=mNnUu4a3h1J3Jmy78t4lCJkMQFL7R3JHyjhXQKkgJdQ&height=680&width=1200&expires=33291587228",
     ],

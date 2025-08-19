@@ -20,13 +20,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
     type: "website",
+    url: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
     title: "Auty Cloud | Car Rental Software Dashboard for Smarter Fleet Management",
-    description: "Monitor reservations, track vehicles, and manage earnings in real time with Auty Cloud's smart car rental software dashboard.",
+    description:
+      "Monitor reservations, track vehicles, and manage earnings in real time with Auty Cloud's smart car rental software dashboard.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/224866f3-9a4a-4473-bd09-b97b199872cc.png?token=RFpXEVNxVUJhFkVDTM2wzSBDV5PuncD-YM8poGf_Ai0&height=725&width=1200&expires=33291586475",
@@ -36,10 +38,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "Auty Cloud | Car Rental Software Dashboard for Smarter Fleet Management",
-    description: "Monitor reservations, track vehicles, and manage earnings in real time with Auty Cloud's smart car rental software dashboard.",
+    description:
+      "Monitor reservations, track vehicles, and manage earnings in real time with Auty Cloud's smart car rental software dashboard.",
     images: [
       "https://opengraph.b-cdn.net/production/images/224866f3-9a4a-4473-bd09-b97b199872cc.png?token=RFpXEVNxVUJhFkVDTM2wzSBDV5PuncD-YM8poGf_Ai0&height=725&width=1200&expires=33291586475",
     ],
@@ -50,7 +55,7 @@ function Features() {
   return (
     <div className="au-base bg-white text-black relative img-Wrapper">
       <div className=" relative h-[700px]">
-        <Navbar />
+        <Navbar/>
 
         <div>
           <FeaturesHeroSection sectionId="featuresHero1" />

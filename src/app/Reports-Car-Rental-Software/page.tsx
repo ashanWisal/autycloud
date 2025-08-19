@@ -22,13 +22,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.autycloud.com/Reports-Car-Rental-Software",
   },
-  robots:
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+
+  // 👇 Facebook / Open Graph
   openGraph: {
-    url: "https://www.autycloud.com/Reports-Car-Rental-Software",
     type: "website",
+    url: "https://www.autycloud.com/Reports-Car-Rental-Software",
     title: "Reports & Analytics - AutyCloud",
-    description: "Transform your car rental business with comprehensive reporting tools, real-time analytics, and data-driven insights to optimize operations and drive growth.",
+    description:
+      "Transform your car rental business with comprehensive reporting tools, real-time analytics, and data-driven insights to optimize operations and drive growth.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/3a5a42ac-6ec9-466c-a59f-7a8186fe2a64.png?token=BjYmLK151ChKi4gJoelA6KDTZ2LBVYRDaURI14mUBH8&height=725&width=1200&expires=33291587131",
@@ -38,10 +40,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+
+  // 👇 Twitter
   twitter: {
     card: "summary_large_image",
     title: "Reports & Analytics - AutyCloud",
-    description: "Transform your car rental business with comprehensive reporting tools, real-time analytics, and data-driven insights to optimize operations and drive growth.",
+    description:
+      "Transform your car rental business with comprehensive reporting tools, real-time analytics, and data-driven insights to optimize operations and drive growth.",
     images: [
       "https://opengraph.b-cdn.net/production/images/3a5a42ac-6ec9-466c-a59f-7a8186fe2a64.png?token=BjYmLK151ChKi4gJoelA6KDTZ2LBVYRDaURI14mUBH8&height=725&width=1200&expires=33291587131",
     ],

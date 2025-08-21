@@ -20,21 +20,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Facebook Meta Tags */}
-        <meta property="og:url" content="https://www.autycloud.com/" />
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content="Auty Cloud | Smart Car Rental Management & CRM Software" />
-        <meta property="og:description" content="Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform." />
-        <meta property="og:image" content="https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?token=sD8mzcAPY-yLNiUXGqUQ6DG61yNPPprh4-KCISQ66CQ&height=1200&width=1200&expires=33291585650" />
-        
-        {/* Twitter Meta Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta property="twitter:domain" content="autycloud.com" />
-        <meta property="twitter:url" content="https://www.autycloud.com/" />
-        <meta name="twitter:title" content="Auty Cloud | Smart Car Rental Management & CRM Software" />
-        <meta name="twitter:description" content="Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform." />
-        <meta name="twitter:image" content="https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?token=sD8mzcAPY-yLNiUXGqUQ6DG61yNPPprh4-KCISQ66CQ&height=1200&width=1200&expires=33291585650" />
-        
         {/* Google Tag Manager */}
         <Script id="gtm-script" strategy="afterInteractive">
           {`
@@ -119,7 +104,7 @@ export default function RootLayout({
             n.callMethod.apply(n,arguments):n.queue.push(arguments)};
             if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
             n.queue=[];t=b.createElement(e);t.async=!0;
-            t.src=v;s=b.getElementsByTagName(e)[0];
+            t.src=v;s=b.getElementsByTagName(s)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
             fbq('init', '1182855123861391');

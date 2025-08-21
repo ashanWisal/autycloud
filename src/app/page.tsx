@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       "Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform.",
     images: [
       {
-        url: "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?height=1200&width=1200",
+        url: "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?token=sD8mzcAPY-yLNiUXGqUQ6DG61yNPPprh4-KCISQ66CQ&height=1200&width=1200&expires=33291585650",
         width: 1200,
         height: 1200,
         alt: "Auty Cloud",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description:
       "Auty Cloud offers smart car rental management and CRM solutions to streamline bookings, monitor fleets, and enhance customer experience—all in one platform.",
     images: [
-      "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?height=1200&width=1200",
+      "https://opengraph.b-cdn.net/production/images/8cf7ad56-994b-487d-9ad3-4346a0b9a382.png?token=sD8mzcAPY-yLNiUXGqUQ6DG61yNPPprh4-KCISQ66CQ&height=1200&width=1200&expires=33291585650",
     ],
   },
 };

@@ -52,7 +52,7 @@ function Pricing() {
         <Navbar />
         <HeroSection sectionId="heroSection2" />
       </div>
-      <PricingProducts />
+      {/* <PricingProducts /> */}
       <CommunityEdition />
       {/* <NewTestimonial />
       <CTA /> */}

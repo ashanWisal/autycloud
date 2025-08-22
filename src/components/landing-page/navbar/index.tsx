@@ -144,7 +144,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
                 </div>
               )}
             </li>
-            <li>
+            {/* <li>
               <Link 
                 href="/pricing" 
                 className="relative group transition-colors duration-200 hover:text-[#5236FF]"
@@ -152,7 +152,7 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
                 Pricing
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5236FF] transition-all duration-300 group-hover:w-full"></span>
               </Link>
-            </li>
+            </li> */}
             <li>
               <Link 
                 href="/blog" 
@@ -252,15 +252,6 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
 
               <li>
                 <Link 
-                  href="/pricing" 
-                  onClick={() => setMobileShow(false)}
-                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
-                >
-                  Pricing
-                </Link>
-              </li>
-              <li>
-                <Link 
                   href="/blog" 
                   onClick={() => setMobileShow(false)}
                   className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
@@ -268,6 +259,15 @@ const Navbar: React.FC<NavbarProps> = ({ bgColor }) => {
                   Blog
                 </Link>
               </li>
+              {/* <li>
+                <Link 
+                  href="/pricing" 
+                  onClick={() => setMobileShow(false)}
+                  className="block py-2 hover:text-[#5236FF] transition-colors duration-200"
+                >
+                  Pricing
+                </Link>
+              </li> */}
               <li>
                 <Link 
                   href="/Contact-us" 

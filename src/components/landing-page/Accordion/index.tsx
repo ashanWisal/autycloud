@@ -87,7 +87,7 @@ const Accordion = () => {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="relative max-w-[1328px] z-[9999] container flex flex-col sm:flex-row rounded-lg p-4 space-y-4 sm:space-y-0 sm:space-x-4"
+      className="relative max-w-[1328px] container flex flex-col sm:flex-row rounded-lg p-4 space-y-4 sm:space-y-0 sm:space-x-4"
     >
       {/* Categories Section */}
       <motion.div 

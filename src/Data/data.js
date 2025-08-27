@@ -9,6 +9,7 @@ import ComprehensiveReportingToolsIcon from "../public/Features-images/Comprehen
 import customerManagement from "../public/Features-images/customer-dashboard.png";
 import aboutus from "../public/about-us-images/about-us.jpg";
 import aboutusmanagment from "../public/about-us-images/aboutusmanagment.png";
+import referral from "../public/referring-images/Referring.png";
 import aboutusrevenue from "../public/about-us-images/about-us-reverse.png";
 import customer from "../public/Features-images/Customerfriendlydashboard.png";
 import CustomerSelfServicePortalIcon from "../public/Features-images/CustomerSelf-ServicePortal.svg";
@@ -312,6 +313,16 @@ export const featuresHeroSections = [
       buttonRoute: "https://www.autycloud.com/Contact-us",
     isBtn: true,
     imageSrc: aboutus,
+  },
+  {
+    id: "featuresHero9",
+    mainText: "Earn Rewards by Referring to AutyCloud!",
+    subText:
+      "Invite other businesses to AutyCloud and enjoy exclusive rewards: 30% discount for 1 referral, free software for 10 referrals!",
+      buttonText: "Get My Referral Link",
+      buttonRoute: "https://www.autycloud.com/Contact-us",
+    isBtn: true,
+    imageSrc: referral,
   },
 ];
 

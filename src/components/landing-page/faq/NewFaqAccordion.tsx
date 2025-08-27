@@ -95,9 +95,9 @@ const NewFaqAccordion = () => {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
-      className="py-16 px-4 bg-[#FAFAFA]"
+      className="py-16 px-4 bg-[#EBEFFF]"
     >
-      <div className="max-w-4xl mx-auto">
+      <div className=" max-w-4xl mx-auto">
         {/* Main Title */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -115,7 +115,7 @@ const NewFaqAccordion = () => {
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="bg-white rounded-[10px] shadow-lg p-6 md:p-8 border border-[#F1F1F4]"
+          className="bg-[#EBEFFF] rounded-[10px]  p-6 md:p-8"
         >
           {faqData.map((item, index) => (
             <motion.div
@@ -140,11 +140,7 @@ const NewFaqAccordion = () => {
                     animate={{ rotate: openItem === item.id ? 90 : 0 }}
                     transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
                   >
-                    {openItem === item.id ? (
-                      <FiChevronDown className="w-5 h-5 text-[#5236FF] transition-all duration-200" />
-                    ) : (
-                      <FiChevronRight className="w-5 h-5 text-gray-400 transition-all duration-200" />
-                    )}
+                    <FiChevronRight className="w-5 h-5 text-[#5236FF] transition-all duration-200" />
                   </motion.div>
                 </motion.div>
                 

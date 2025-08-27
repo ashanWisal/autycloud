@@ -44,7 +44,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
         isHomePage ? "home-page-BG" : ""
       } bg-white`}
     >
-      <div className="flex mb-96 flex-col lg:flex-row items-center gap-4 sm:gap-6 md:gap-8 lg:gap-16 max-w-7xl mx-auto mt-8 sm:mt-12 md:mt-16  sm:mb-12 md:mb-16">
+      <div className="flex flex-col lg:flex-row items-center gap-4 sm:gap-6 md:gap-8 lg:gap-16 max-w-7xl mx-auto mt-8 sm:mt-12 md:mt-16 mb-8 sm:mb-12 md:mb-16">
         {/* Left Side */}
         <div className="flex-1 text-left w-full lg:w-auto">
           <h1 className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] font-bold text-[#5236FF] leading-[120%] tracking-[0%] mb-3 sm:mb-4 text-left font-lato">
@@ -106,7 +106,7 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
         </div>
 
         {/* Right Side Image */}
-        <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl h-[200px] sm:h-[250px] md:h-[300px] lg:h-[350px] mx-auto mt-6 lg:mt-0">
+        <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl h-[150px] sm:h-[200px] md:h-[250px] lg:h-[350px] mx-auto mt-4 sm:mt-6 lg:mt-0">
           {imageSrc && (
             <Image
               src={imageSrc}

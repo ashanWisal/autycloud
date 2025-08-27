@@ -15,6 +15,7 @@ import Heroseccorner from "../../public/home-images/herocornerimg.png";
 import EarnReward from "@/components/landing-page/Earn-Reward";
 import ReferralRewards from "@/components/landing-page/Referral-Rewards";
 import ShareReferralLink from "@/components/landing-page/Share-Referral-Link";
+import BenifitingReferring from "@/components/landing-page/Benifiting-referring";
 import NewFaqAccordion from "@/components/landing-page/faq/NewFaqAccordion";
 
 // Then use it in your JSX
@@ -75,11 +76,15 @@ function Referring() {
           <div>
           <ShareReferralLink />
         </div>
-        
-        <div className=" bg-[#EBEFFF] ">
+              
+        <div className="bg-[#EBEFFF]">
           <NewFaqAccordion />
         </div>
 
+        <div className="bg-[#FAFAFA] py-16 px-4 " >
+        <BenifitingReferring />
+        </div>
+        
         <div>
           <Footer />
         </div>

@@ -92,9 +92,16 @@ const TestimonialsSection = () => {
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
             Ready to Start Referring
           </h3>
-          <button className="bg-white text-[#5236FF] px-8 py-4 rounded-[12px] font-semibold text-lg hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl">
-            Get My Referral Link
-          </button>
+          <a 
+            href="https://app.autycloud.com/signup" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="inline-block"
+          >
+            <button className="bg-white text-[#5236FF] px-8 py-4 rounded-[12px] font-semibold text-lg hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl">
+              Get My Referral Link
+            </button>
+          </a>
         </motion.div>
       </div>
     </section>

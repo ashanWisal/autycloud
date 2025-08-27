@@ -110,7 +110,7 @@ const PrivacyPolicyCTA = () => {
             Need help? Contact Support
           </h3>
           <p className="text-white">
-            We're here to help with privacy questions, data requests, or account issues.
+            We&apos;re here to help with privacy questions, data requests, or account issues.
           </p>
         </div>
 

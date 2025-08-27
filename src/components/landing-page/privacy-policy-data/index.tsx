@@ -198,7 +198,7 @@ const PrivacyPolicyData = () => {
                 8. Changes To This Privacy Policy
               </h2>
               <p className="text-gray-700">
-                We may update this policy from time to time. Changes will be posted on this page with a revised "Last Updated" date.
+                We may update this policy from time to time. Changes will be posted on this page with a revised &ldquo;Last Updated&rdquo; date.
               </p>
             </section>
           </div>

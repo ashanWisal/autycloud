@@ -81,7 +81,7 @@ function Referring() {
           <NewFaqAccordion />
         </div>
 
-        <div className="bg-[#FAFAFA] py-16 px-4 " >
+        <div className=" py-16 px-4 " >
         <BenifitingReferring />
         </div>
         

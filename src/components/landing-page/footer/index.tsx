@@ -48,6 +48,12 @@ const FooterLargeScreen = () => {
             <li>
               <Link href={"/Contact-us"}>Contact Us</Link>
             </li>
+            <li>
+              <Link href={"/privacy-policy"}>Privacy Policy</Link>
+            </li>
+            <li>
+              <Link href={"/referral"}>Referral</Link>
+            </li>
           </ul>
 
           <div className="flex flex-col md:flex-row items-center justify-between pl-4 md:pl-6 w-full mt-8 md:mt-20">
@@ -141,6 +147,12 @@ const FooterSmallScreen = () => {
             </li>
             <li>
               <Link href={"/Contact-us"}>Contact Us</Link>
+            </li>
+            <li>
+              <Link href={"/privacy-policy"}>Privacy Policy</Link>
+            </li>
+            <li>
+              <Link href={"/referral"}>Referral</Link>
             </li>
           </ul>
 

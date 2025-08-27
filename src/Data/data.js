@@ -320,7 +320,7 @@ export const featuresHeroSections = [
     subText:
       "Invite other businesses to AutyCloud and enjoy exclusive rewards: 30% discount for 1 referral, free software for 10 referrals!",
       buttonText: "Get My Referral Link",
-      buttonRoute: "https://www.autycloud.com/Contact-us",
+      buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: referral,
   },

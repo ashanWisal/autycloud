@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import { CallIcon, MailIcon } from "../../../../svg";
+import Link from "next/link";
 
 interface FormData {
   firstName: string;
@@ -238,9 +239,12 @@ const ContactUsForm = () => {
                 />
                 <label htmlFor="privacy" className="text-gray-700">
                   I agree to the{" "}
-                  <span className="text-blue-500 underline">
+                  <Link 
+                    href="/privacy-policy" 
+                    className="text-blue-500 underline"
+                  >
                     Privacy Policy
-                  </span>{" "}
+                  </Link>{" "}
                   *
                 </label>
               </div>
@@ -403,9 +407,12 @@ const ContactUsForm = () => {
                 />
                 <label htmlFor="privacy-mobile" className="text-gray-700">
                   I agree to the{" "}
-                  <span className="text-blue-500 underline">
+                  <Link 
+                    href="/privacy-policy" 
+                    className="text-blue-500 underline"
+                  >
                     Privacy Policy
-                  </span>{" "}
+                  </Link>{" "}
                   *
                 </label>
               </div>

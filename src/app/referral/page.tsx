@@ -21,28 +21,26 @@ import NewFaqAccordion from "@/components/landing-page/faq/NewFaqAccordion";
 // Then use it in your JSX
 
 export const metadata: Metadata = {
-  title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
-  description:
-    "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
-  keywords: "car rental reservation software, car rental software Australia, car rental software free, car rental software small business, free car rental software, best car rental management software, best rental car software, car rental reservation system software, car rental software demo, car rental software for small business, car rental software solutions, car rental software system",
+  title: "AutyCloud - Referral Program",
+  description: "Join the AutyCloud Referral Program and earn rewards for every new customer you bring. Share AutyCloud with car rental businesses and grow together.",
+  keywords: "AutyCloud referral program, referral rewards, car rental software referral, earn with referrals, AutyCloud partners, car rental business software, customer referral program",
   alternates: {
-    canonical: "https://www.autycloud.com/about-us",
+    canonical: "https://www.autycloud.com/referral",
   },
   robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
 
   // 👇 Facebook / Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.autycloud.com/about-us",
-    title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
-    description:
-      "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    url: "https://www.autycloud.com/referral",
+    title: "AutyCloud - Referral Program",
+    description: "Join the AutyCloud Referral Program and earn rewards for every new customer you bring. Share AutyCloud with car rental businesses and grow together.",
     images: [
       {
         url: "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
         width: 624,
         height: 351,
-        alt: "About Us - Auty Cloud",
+        alt: "AutyCloud Referral Program",
       },
     ],
   },
@@ -50,9 +48,8 @@ export const metadata: Metadata = {
   // 👇 Twitter
   twitter: {
     card: "summary_large_image",
-    title: "About Us | Auty Cloud – Smart Car Rental Management & CRM Software",
-    description:
-      "Learn about Auty Cloud — a smart car rental management and CRM platform built for rental businesses in Australia. Discover our mission, values, and vision.",
+    title: "AutyCloud - Referral Program",
+    description: "Join the AutyCloud Referral Program and earn rewards for every new customer you bring. Share AutyCloud with car rental businesses and grow together.",
     images: [
       "https://opengraph.b-cdn.net/production/images/139a034d-c850-4548-9244-dad6ae83da1b.jpg?token=hfAQwILyOpGlg1voPGIs19G9ZbEW3T9Yp8AzhNAMtoM&height=351&width=624&expires=33291586336",
     ],

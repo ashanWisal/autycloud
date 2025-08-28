@@ -14,7 +14,7 @@ const TestimonialsSection = () => {
   const testimonials: Testimonial[] = [
     {
       id: 1,
-      quote: "I referred 3 friends and got 30% off - it&apos;s amazing!",
+      quote: "I referred 3 friends and got 30% off - its amazing!",
       author: "Michael",
       title: "Senior Fleet Manager"
     },
@@ -32,7 +32,7 @@ const TestimonialsSection = () => {
     },
     {
       id: 4,
-      quote: "Referring AutyCloud was simple. Within weeks, I earned free access after 10 referrals. It&apos;s saving me money and helping others too.",
+      quote: "Referring AutyCloud was simple. Within weeks, I earned free access after 10 referrals. Its saving me money and helping others too.",
       author: "Robert",
       title: "Operations Director"
     }

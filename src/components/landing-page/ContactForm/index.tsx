@@ -278,7 +278,7 @@ const ContactUsForm = () => {
                 <p className="text-gray-600">
                   Contact us by email, and we will respond shortly.
                 </p>
-                <p className="text-blue-600 font-medium">contact@company.com</p>
+                <p className="text-blue-600 font-medium">info@autycloud.com</p>
               </div>
             </div>
 
@@ -287,7 +287,7 @@ const ContactUsForm = () => {
               <div>
                 <h1 className="text-lg font-semibold">Call Us</h1>
                 <p className="text-gray-600">
-                  Call us on weekdays from 9 AM to 5 PM.
+                  Call us anytime.
                 </p>
                 <p className="text-green-600 font-medium">+971 56 559 6329</p>
               </div>

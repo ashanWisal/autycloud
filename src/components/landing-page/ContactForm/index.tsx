@@ -127,7 +127,7 @@ const ContactUsForm = () => {
               <div>
                 <h1 className="text-lg font-semibold">Call Us</h1>
                 <p className="text-gray-700">
-                  Call us on weekdays from 9 AM to 5 PM
+                  Call us anytime.
                 </p>
                 <p className="text-blue-500 font-medium">+971 56 559 6329‬</p>
               </div>

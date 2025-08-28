@@ -1,14 +1,55 @@
 "use client";
 
-import React from "react";
-import { FiCopy, FiFacebook, FiLinkedin, FiTwitter } from "react-icons/fi";
+import React, { useState } from "react";
+import { FiCopy, FiFacebook, FiLinkedin, FiTwitter, FiCheck } from "react-icons/fi";
 
 const ShareReferralLink = () => {
-  const referralLink = "https://autycloud.com/r/your-code";
+  const referralLink = "https://app.autycloud.com/signup";
+  const signupLink = "https://app.autycloud.com/signup";
+  const [copied, setCopied] = useState(false);
 
-  const handleCopyLink = () => {
-    navigator.clipboard.writeText(referralLink);
-    // You can add a toast notification here
+  const handleCopyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(signupLink);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch (err) {
+      console.error('Failed to copy: ', err);
+      // Fallback for older browsers
+      const textArea = document.createElement('textarea');
+      textArea.value = signupLink;
+      document.body.appendChild(textArea);
+      textArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textArea);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }
+  };
+
+  // Handle social media sharing
+  const handleSocialShare = (platform: string) => {
+    const encodedUrl = encodeURIComponent(signupLink);
+    const encodedText = encodeURIComponent(`Check out AutyCloud! Sign up here: ${signupLink}`);
+    
+    let shareUrl = '';
+    
+    switch (platform) {
+      case 'facebook':
+        shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
+        break;
+      case 'twitter':
+        shareUrl = `https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`;
+        break;
+      case 'linkedin':
+        shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+        break;
+      default:
+        return;
+    }
+    
+    // Open sharing dialog in a popup window
+    window.open(shareUrl, '_blank', 'width=600,height=400,scrollbars=yes,resizable=yes');
   };
 
   const socialButtons = [
@@ -17,18 +58,21 @@ const ShareReferralLink = () => {
       icon: <FiFacebook />,
       bgColor: "bg-blue-600",
       hoverColor: "hover:bg-blue-700",
+      platform: "facebook"
     },
     {
       name: "Share on Linkedin",
       icon: <FiLinkedin />,
       bgColor: "bg-blue-600",
       hoverColor: "hover:bg-blue-700",
+      platform: "linkedin"
     },
     {
       name: "Share on X",
       icon: <FiTwitter />,
       bgColor: "bg-black",
       hoverColor: "hover:bg-gray-800",
+      platform: "twitter"
     },
   ];
 
@@ -55,10 +99,14 @@ const ShareReferralLink = () => {
           </div>
           <button
             onClick={handleCopyLink}
-            className="bg-[#5236FF] text-white px-8 py-3 rounded-lg font-semibold hover:bg-[#4A2FD8] transition-colors duration-300 flex items-center justify-center gap-2 min-w-[140px]"
+            className={`${
+              copied 
+                ? 'bg-green-600 hover:bg-green-700' 
+                : 'bg-[#5236FF] hover:bg-[#4A2FD8]'
+            } text-white px-8 py-3 rounded-lg font-semibold transition-colors duration-300 flex items-center justify-center gap-2 min-w-[140px]`}
           >
-            <FiCopy />
-            Copy Link
+            {copied ? <FiCheck /> : <FiCopy />}
+            {copied ? 'Copied!' : 'Copy Link'}
           </button>
         </div>
 
@@ -67,7 +115,8 @@ const ShareReferralLink = () => {
           {socialButtons.map((button, index) => (
             <button
               key={index}
-              className={`${button.bgColor} ${button.hoverColor} text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300 flex items-center gap-2`}
+              onClick={() => handleSocialShare(button.platform)}
+              className={`${button.bgColor} ${button.hoverColor} text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300 flex items-center gap-2 cursor-pointer`}
             >
               {button.icon}
               {button.name}

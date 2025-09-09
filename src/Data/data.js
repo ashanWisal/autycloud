@@ -210,7 +210,7 @@ export const featuresHeroSections = [
     tagline: "Insight | Automation | Control",
     subText:
       "Auto Cloud's is your All in one control center for managing rentals fleet and finances. Get real time insights, automate routine tasks, and monitor performance across locations. Designed for simplicity and speed.",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: dashboardPreview,
@@ -225,7 +225,7 @@ export const featuresHeroSections = [
     // tagline: "Insight | Automation | Control",
     subText:
       "Auty Cloud Car Rental Software simplifies customer interactions with a seamless workflow, helping you make faster decisions, improve service, and grow your rental operations effortlessly.",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: customerManagement, // make sure this is imported at the top
@@ -237,7 +237,7 @@ export const featuresHeroSections = [
     tagline: "Smooth | Quick | Integrated",
     subText:
       "Maintain accurate and organized owner records with a centralized system designed to support seamless data management and operational efficiency.",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: ownerManagement, // make sure this is imported at the top
@@ -252,7 +252,7 @@ export const featuresHeroSections = [
     tagline: "Performance | Reporting | Dashboard",
     subText:
       "AutyCloud Reporting Dashboard delivers real-time insights and key metrics to optimize fleet management and boost rental performance. All in one easy-to-use platform",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: ReportDashboard,
@@ -267,7 +267,7 @@ export const featuresHeroSections = [
     tagline: "Booking | Planning | Managing",
     subText:
       "Drive Your Booking Process Forward with Auty Cloud's Smart Reservation System. Automate, manage, and optimize every reservation with speed and precision.",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: reservationDashboard,
@@ -282,7 +282,7 @@ export const featuresHeroSections = [
     tagline: "Simplified | Vehicle | Control",
     subText:
       "Easily manage your fleet with smart search, quick vehicle entry details, including profiles, registration ownership, and condition reports. Instantly view status updates like Available or Reserved to keep your operations efficient and up-to-date",
-    buttonText: "Get a Free Trial",
+    buttonText: "Sign up for free Trial ",
     buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: vehicleManagement,
@@ -297,20 +297,23 @@ export const featuresHeroSections = [
     tagline: "Manage Bookings | Vehicles | Cutomers Satisfaction | Reports",
     subText:
       "Grow your car Rental business with easy and smart management. Handles Booking, Automate Tasks, and improve customer service all in one place ",
-    buttonText: "Start a Free Trial",
-    buttonRoute: "https://www.autycloud.com/Contact-us",
+    buttonText: "Sign up for free Trial ",
+    buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: dashboardPreview,
-    secondButtonText: "Book a Demo",
-    secondButtonRoute: "https://app.autycloud.com/signup",
+    featureAssuranceList: [
+      "No Credit Card Required",
+    ],
+    // secondButtonText: "Book a Demo",
+    // secondButtonRoute: "https://app.autycloud.com/signup",
   },
   {
     id: "featuresHero8",
     mainText: "About Us",
     subText:
       "At AutyCloud, we deliver smart digital solutions driven by a passion for innovation and efficiency in the vehicle rental industry.",
-      buttonText: "Start a Free Trial",
-      buttonRoute: "https://www.autycloud.com/Contact-us",
+      buttonText: "Sign up for free Trial ",
+      buttonRoute: "https://app.autycloud.com/signup",
     isBtn: true,
     imageSrc: aboutus,
   },
@@ -641,7 +644,7 @@ Real-time status updates provide instant visibility into vehicle availability, r
   * Export Reports  
   `,
   image: vehicleManagement,
-  buttonText: "Know More",
+  buttonText: "Learn More",
   buttonRoute: "https://www.autycloud.com/Car-Rental-Software-Dashboard",
   },
   {
@@ -660,7 +663,7 @@ Real-time status updates provide instant visibility into vehicle availability, r
   * Export Customer Data  
   `,
   image: customer,
-  buttonText: "Know More",
+  buttonText: "Learn More",
   buttonRoute: "https://www.autycloud.com/Customer-Management-Car-Rental-Software",
   },
   {
@@ -677,7 +680,7 @@ AutyCloud simplifies car rental reservation management by streamlining booking, 
 * Reservation Status  
 `,
     image: RealTimeReservation,
-    buttonText: "Know More",
+    buttonText: "Learn More",
     buttonRoute: "https://www.autycloud.com/Reservation-Car-Rental-Software",
   },
   {
@@ -801,7 +804,7 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
   * Responsive Design  
   `,
   image: usercentric,
-  buttonText: "Know More",
+  buttonText: "Learn More",
   buttonRoute: "https://www.autycloud.com/Car-Owner-Rental-Software",
   },
   {
@@ -819,7 +822,7 @@ Experience smooth booking management with Auty Cloud’s intuitive platform that
   * User-Friendly Interface  
   `,
   image: vehicleManagement,
-  buttonText: "Know More",
+  buttonText: "Learn More",
   buttonRoute: "https://www.autycloud.com/Vechicle-Car-Rental-Software",
   },
   {
@@ -836,7 +839,7 @@ AutyCloud's reporting feature provides real-time insights into revenue, reservat
 * Exports Data to Excel or CSV  
 `,
     image: ReportDashboard, // Reusing the report-related image as instructed
-    buttonText: "Know More",
+    buttonText: "Learn More",
     buttonRoute: "https://www.autycloud.com/Reports-Car-Rental-Software",
   },
   {
@@ -856,62 +859,62 @@ export const featuresCTAData = [
       "Start Your Journey today and unlock full access to all features with a 30 Days free trial - No Payment Required",
 
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 2,
     mainText:
       "Digitally manage customer data to save time and cut hundreds of sheets of paperwork monthly",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 3,
     mainText:
       "Get Started Today and Explore All Features Free For 30 Days - No Cost Required",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 4,
     mainText:
       "One Smart Solution for all vehicle rental operators in one place",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 5,
     mainText:
       "Dive into the full power of our platform today. We are offering a 30-day free trial that grants you complete access to all premium features.",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 6,
     mainText: "Unlock Full Access with a Free Trial",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 7,
     mainText:
       "Start your journey today with full access to all features. Enjoy a 30-day free trial with no payment required. Experience the difference risk-free.",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 8,
     mainText:
       "AutyCloud’s cloud-based business software replaces manual tasks and streamlines your vehicle rental operations",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
   {
     id: 9,
     mainText:
       "Unlock the Full Potential of your fleet with Auty Cloud  – Book Your Free Demo Today ",
     buttonText: "Get a Free Trial",
-    buttonLink: "/Contact-us",
+    buttonLink: "https://app.autycloud.com/signup",
   },
 ];
 

@@ -13,8 +13,8 @@ const ButtonLink = (props: ButtonProps) => {
   const isExternal = props.buttonRoute?.startsWith("http");
 
   const buttonContent = (
-    <div className="flex items-center justify-center px-4">
-      <span className="mr-2">{props?.buttonTitle}</span>
+    <div>
+      <span >{props?.buttonTitle}</span>
       {IconComponent && <IconComponent />}
     </div>
   );

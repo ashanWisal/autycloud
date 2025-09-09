@@ -46,9 +46,9 @@ export default function CTA() {
               target="_blank" 
               rel="noopener noreferrer"
             >
-              <button className="mt-3 w-[150px] sm:w-[170px] md:w-[180px] h-[44px] sm:h-[50px] md:h-[55px] rounded-[14px] bg-white text-[#5236FF] font-lato text-[16px] sm:text-[17px] leading-[24px] sm:leading-[26px] text-center hover:bg-[#4129CC] hover:text-white transition duration-300">
-                Book your Demo
-              </button>
+               <button className="px-8 sm:px-10 md:px-12 lg:px-14 py-3 sm:py-4 md:py-5 lg:py-6 min-w-[200px] sm:min-w-[220px] md:min-w-[240px] lg:min-w-[260px] h-auto rounded-full bg-[#5236FF] text-white font-lato font-semibold text-[16px] sm:text-[17px] md:text-[18px] lg:text-[19px] leading-tight text-center transition duration-300 hover:bg-[#4129CC] focus:outline-none shadow-lg hover:shadow-xl">
+                    Start Free Trial
+                  </button>
             </a>
           </div>
         </div>

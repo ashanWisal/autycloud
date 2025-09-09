@@ -1,8 +1,10 @@
-import React from "react";
-import Image from "next/image";
-import tickIcon from "@/public/Features-images/checkboxfeatures.png";
 import { featuresHeroSections } from "@/Data/data";
+import tickIcon from "@/public/Features-images/checkboxfeatures.png";
+import CapterraBadge from "@/public/home-images/Capterra.png";
+import GoogleBadge from "@/public/home-images/Google.png";
+import Image from "next/image";
 import Link from "next/link";
+import React from "react";
 
 interface FeaturesHeroSectionProps {
   sectionId: string;
@@ -36,12 +38,12 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
     secondButtonRoute,
     featureAssuranceList,
     imageSrc,
-  } = sectionData;
+  } = sectionData as any;
 
   return (
     <div
       className={`w-full px-4 sm:px-6 md:px-10 pb-10 ${
-        isHomePage ? "home-page-BG" : ""
+        isHomePage ? "" : ""
       } bg-white`}
     >
       <div className="flex flex-col lg:flex-row items-center gap-4 sm:gap-6 md:gap-8 lg:gap-16 max-w-7xl mx-auto mt-8 sm:mt-12 md:mt-16 mb-8 sm:mb-12 md:mb-16">
@@ -103,6 +105,25 @@ const FeaturesHeroSection: React.FC<FeaturesHeroSectionProps> = ({
                 ))}
               </ul>
             )}
+               {/* Review Badges - Only show on home page */}
+           {isHomePage && (
+             <div className="mt-6 sm:mt-8 flex flex-wrap gap-4 justify-center lg:justify-start">
+               <Image
+                 src={GoogleBadge}
+                 alt="Google Review Badge"
+                 width={120}
+                 height={120}
+                 className="transform hover:scale-105 transition-transform duration-200"
+               />
+               <Image
+                 src={CapterraBadge}
+                 alt="Capterra Review Badge"
+                 width={180}
+                 height={120}
+                 className="transform hover:scale-105 transition-transform duration-200"
+               />
+             </div>
+           )}
         </div>
 
         {/* Right Side Image */}

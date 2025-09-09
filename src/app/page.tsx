@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Accordion from "@/components/landing-page/Accordion";
+import CarRentalModal from "@/components/landing-page/carmodal";
 import FeaturesManagement from "@/components/landing-page/features-managment";
 import FeaturesRevenue from "@/components/landing-page/features-revenue";
 import FeaturesHeroSection from "@/components/landing-page/FeaturesHeroSection/FeaturesHerosection";
@@ -7,10 +9,7 @@ import GrowingCommunity from "@/components/landing-page/growingcommunity";
 import Navbar from "@/components/landing-page/navbar";
 import TestimonialsSection from "@/components/landing-page/testimonials-section";
 import WhySmartOperators from "@/components/landing-page/WhySmartOperators";
-import type { Metadata } from "next";
-import Image from "next/image";
-import Heroseccorner from "../public/home-images/herocornerimg.png";
-import CarRentalModal from "@/components/landing-page/carmodal";
+
 
 export const metadata: Metadata = {
   title: "Auty Cloud | Smart Car Rental Management & CRM Software",
@@ -61,19 +60,10 @@ const Home = async () => {
         {/* Hero Section with Background */}
         <div className="backgound-img-features relative">
           <Navbar />
-          <div className="w-full bg-white relative overflow-hidden home-page-bg">
-            <FeaturesHeroSection sectionId="featuresHero7" />
-            <div className="absolute bottom-0 left-0 px-4 sm:px-6 md:px-10 z-0 hidden sm:block">
-              <Image
-                src={Heroseccorner}
-                alt="Decorative Arc"
-                width={120}
-                height={120}
-                className="transform"
-              />
-            </div>
+          <div className="w-full bg-white relative overflow-hidden">
+            <FeaturesHeroSection sectionId="featuresHero7" isHomePage={true} />
           </div>
-
+        
           <div className="flex bg-[#FAFAFA] justify-center  mb-20">
             <WhySmartOperators />
           </div>

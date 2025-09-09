@@ -14,7 +14,7 @@ const CarRentalModal = () => {
     if (!modalShownInSession) {
       const timer = setTimeout(() => {
         setIsVisible(true);
-      }, 4500);
+      }, 60000);
 
       return () => clearTimeout(timer);
     }
@@ -65,7 +65,7 @@ const CarRentalModal = () => {
             </div>
 
             <Link
-              href="https://app.autycloud.com/login"
+              href="https://app.autycloud.com/signup"
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl text-center"
@@ -82,5 +82,5 @@ const CarRentalModal = () => {
     </div>
   );
 };
-
+ 
 export default CarRentalModal;

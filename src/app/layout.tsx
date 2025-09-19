@@ -96,6 +96,12 @@ export default function RootLayout({
           `}
         </Script>
 
+        {/* Jivosite Chat Widget */}
+        <Script
+          src="//code.jivosite.com/widget/TQWDy1s3dk"
+          strategy="afterInteractive"
+        />
+
         {/* Facebook Meta Pixel */}
         
 
